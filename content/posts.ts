@@ -92,6 +92,136 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "deloitte-wa-suspended-ai-report-errors",
+    title: "Deloitte AI report errors: WA suspends the firm after wrong sums.",
+    seoTitle: "Deloitte AI Report Errors: WA Suspends Firm, Refund",
+    description:
+      "Deloitte AI report errors led Western Australia to suspend it from two panels and confirm a A$166,000 refund. How to check AI output in your own books.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-11-29",
+    dateModified: "2026-11-29",
+    lead: "A Big Four firm had an AI policy and a review process. Its report still had wrong sums and wrong citations. The Western Australian government has now suspended Deloitte from two procurement panels for up to three months, and Deloitte has apologised and confirmed a A$166,000 refund. These Deloitte AI report errors are a warning for anyone using AI in their books. Here is what was reported, and how to check AI output yourself.",
+    glance: [
+      "WA suspended Deloitte from two procurement panels for up to three months over AI-generated errors in a university merger report. Deloitte confirmed a A$166,000 refund.",
+      "The report had two basic summation errors, and its citations and references were wrong, even though Deloitte said AI outputs had a comprehensive quality assurance review.",
+      "It is the second such case: last year a A$440,000 federal report had similar errors and made-up quotes.",
+    ],
+    sections: [
+      {
+        id: "deloitte-ai-report-errors-what-happened",
+        title: "Deloitte AI report errors: what happened",
+        paragraphs: [
+          "ABC News reports that the WA government suspended Deloitte Touche Tohmatsu from most government work for up to three months. The cause was an AI-riddled report on a proposed merger of three public universities: Curtin, Murdoch and the University of Western Australia. It was a taxpayer-funded cost-benefit analysis.",
+          "The suspension covers two panels: Audit and Financial Advisory Services, and Information and Communications Technology Services. The government had earlier ordered Deloitte to refund its A$166,000 fee. The West Australian reports that Deloitte apologised, said the report fell short of standards, and confirmed the refund.",
+        ],
+      },
+      {
+        id: "the-sums-that-were-wrong",
+        title: "The sums that were wrong",
+        paragraphs: [
+          "Big4News, citing the Australian Financial Review, says the report has two basic summation errors, of A$260 million and A$311 million.",
+          "In one scenario, costs of A$514 million plus A$145 million were reported as A$399 million instead of A$659 million. In another, A$396 million plus A$116 million were reported as A$823 million instead of A$512 million.",
+          "A state government spokesperson said the errors \"do not affect the modelling or the findings\" but are \"disappointing\". Deloitte had called the errors minor. Tertiary Education Minister Tony Buti said he was \"very embarrassed\" and \"incredibly disappointed\".",
+        ],
+      },
+      {
+        id: "a-review-process-on-paper",
+        title: "A review process on paper",
+        paragraphs: [
+          "The report had a section on AI use. It told the government that all AI-assisted outputs \"underwent a comprehensive quality assurance review by Deloitte professionals\". Citations and references were still wrong.",
+          "ABC adds that this is the second case. Last year Deloitte produced an A$440,000 federal government report with similar errors and made-up quotes. It apologised, reissued the report and paid back nearly A$100,000.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "A stated review is not the same as a review that works. If this can happen at a Big Four firm, it can happen with any AI in your books or reports.",
+        "Ask your accountant or bookkeeper how AI output is checked, and by whom. Never accept totals you cannot trace. Spot check the arithmetic yourself: these were addition errors, and a calculator finds them in seconds. See our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output).",
+        "My rule is simple. AI does the first pass, and a named person checks it. Keep that human sign-off, and put it in writing. The same idea sits behind [AI agents and human approval](/blog/ai-agents-spending-money-trust-human-approval).",
+      ],
+    },
+    forYou: [
+      "Ask who checks AI output in your books, and get the answer in writing.",
+      "Trace every total back to its lines. If you cannot, do not accept it.",
+      "Spot check the arithmetic and a few citations or source documents.",
+      "Start where checking is easy, like [bank reconciliation](/use-cases/automated-bank-reconciliation), and keep a named person signing off.",
+      "Accountants: tell clients which steps AI prepares and who signs off.",
+    ],
+    source: {
+      publisher: "ABC News, Big4News and The West Australian",
+      title: "Deloitte suspended by WA government after AI report on university mergers",
+      note: "ABC News, 25 November 2026. Also Big4News, \"Deloitte Suspended From WA Government Work Over AI Errors\" (citing the Australian Financial Review, 25 November 2026), and The West Australian, 27 November 2026, on the apology and the A$166,000 refund.",
+      links: [
+        {
+          href: "https://www.abc.net.au/news/2026-11-25/deloitte-suspended-from-wa-govt-contracts-after-ai-uni-merger-/107427546",
+          label: "Read the ABC News report",
+        },
+        {
+          href: "https://www.big4news.com/p/deloitte-western-australia-government-ban-ai-errors",
+          label: "Read the Big4News report",
+        },
+        {
+          href: "https://thewest.com.au/business/accounting/deloitte-apologises-for-ai-mistakes-in-uni-merger-report-confirms-166000-refund-to-wa-government-c-23221980",
+          label: "Read The West Australian report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog/ai-agents-spending-money-trust-human-approval",
+        label: "AI agents and human approval",
+        text: "A post: why people want a copilot, not an autopilot.",
+      },
+      {
+        href: "/blog/blue-j-deloitte-canada-ai-tax-research",
+        label: "Blue J, Deloitte Canada and AI tax research",
+        text: "A post: an earlier look at Deloitte and AI.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Want AI that a named person checks?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at which parts of your books AI could draft, and who signs off each step. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/deloitte-wa-suspended-ai-report-errors-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A finance professional at night reviewing a thick printed report with a pen while a faint ember light glows from a laptop",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "the-sums-that-were-wrong",
+        image: {
+          src: "/images/blog/deloitte-wa-suspended-ai-report-errors-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "Hands checking totals on a printed financial report with a calculator beside a laptop",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "ai-agents-spending-money-trust-human-approval",
     title: "AI agents, human approval and bookkeeping: why people want a copilot.",
     seoTitle: "AI Agents, Human Approval and Bookkeeping Trust",
