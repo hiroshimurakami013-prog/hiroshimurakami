@@ -106,6 +106,11 @@ export const USE_CASE_IMAGES: Record<string, SceneImage> = {
     "use-cases/bank-reconciliation-matching-rows",
     "Bank and ledger rows matched pair by pair with threads of light, one row left for review",
   ),
+  // Reuses the receipt capture scene: the page compares ways to read invoices.
+  "ai-vs-ocr-vs-manual-invoice-entry": img(
+    "use-cases/invoice-receipt-capture-scan",
+    "Paper receipts scanned by a beam of light and turned into neat, sorted digital records",
+  ),
   "ai-expense-categorization": img(
     "use-cases/invoice-receipt-capture-scan",
     "Paper receipts scanned by a beam of light and turned into neat, sorted digital records",

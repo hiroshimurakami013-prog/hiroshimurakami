@@ -640,6 +640,11 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     seoDescription:
       "AI accounts payable: supplier invoices read, checked for duplicates and turned into draft bills with due dates for approval. People still decide payments.",
     lead: "AI accounts payable invoice capture reads each supplier invoice as it arrives, checks it against the supplier's history and any purchase order, and creates a draft bill with the right due date in your accounting software for a person to approve. Paying stays a human decision: the AI prepares the list of what is due, it never sends money.",
+    leadLink: {
+      text: "Still choosing between typing invoices, OCR templates and AI? Read",
+      slug: "ai-vs-ocr-vs-manual-invoice-entry",
+      label: "AI vs OCR vs manual invoice entry",
+    },
     problem: [
       "Imagine a wholesaler or distributor with a dozen staff and a hundred or more suppliers. Invoices arrive by email, through supplier portals and on paper with deliveries. A part-time accounts payable clerk types each one into the accounting software, then walks it around for approval, then keeps track of what is due when.",
       "Things go wrong in predictable ways. An invoice sits in a manager's inbox waiting for approval and the payment goes out late. The same invoice arrives twice, by email and by post, and gets paid twice. A supplier statement does not agree with the books and nobody knows which invoice is missing. Prices on an invoice drift from what was agreed, and nobody notices because the person entering it has no time to compare.",
@@ -1169,6 +1174,125 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
         question: "What happens without a receipt?",
         answer:
           "It suggests a category from the merchant and your history, marks the line as missing a receipt and can ask the cardholder for it.",
+      },
+    ],
+  },
+
+  "ai-vs-ocr-vs-manual-invoice-entry": {
+    seoTitle: "AI vs OCR vs Manual Invoice Entry | Hiroshi Murakami",
+    seoDescription:
+      "AI invoice capture, template OCR or manual entry: a fair comparison of setup, new layouts, messy scans, cost and review, and when OCR or typing is enough.",
+    lead: "Manual invoice entry fits very low volume, template or rules-based OCR fits a few suppliers whose layouts never change, and AI invoice capture fits a steady mix of varied layouts, messy scans and line items. All three need a person to approve bills and payments. I build AI capture, so this page also says when not to use it.",
+    keyFacts: [
+      "AI invoice capture reads invoices in layouts it has not seen before, extracts the vendor, date, line items and tax, and suggests coding for a person to approve.",
+      "Template or rules-based OCR works well for a few suppliers whose invoice layouts stay the same, and needs a new template when a layout changes.",
+      "Manual invoice entry is a sound choice at very low volume, when one careful person already knows every supplier.",
+      "With any of the three approaches, a person still approves bills, checks possible duplicates, decides unusual coding and makes payments.",
+    ],
+    stepsHeading: "The three approaches compared",
+    problem: [
+      "Imagine a small trade supplier that receives invoices from forty or so vendors. A few large suppliers send the same clean PDF every month. The rest arrive as phone photos of creased paper, scanned delivery notes with handwritten changes and emailed PDFs in a dozen layouts, some with twenty line items and tax on only part of them.",
+      "Someone types them into the accounting software in the evenings. The owner hears about OCR and about AI invoice processing, and wonders which one, if either, is worth paying for. Choosing one for everything causes trouble: templates built for suppliers who change their layout next quarter, AI paid to read the same three clean invoices, or a person retyping what software could read safely.",
+    ],
+    usualTools: [
+      "Talk of AI invoice processing vs OCR often treats AI as simply better OCR. The real difference is how each finds the fields. Template OCR turns the page into text, then looks for each field where a template says it should be. AI capture reads the document as a whole and works out which figure is the total, which date is the due date and which lines belong together, even on a layout it has not seen.",
+      "This page compares the three categories, not named products. A headline accuracy figure does not settle the choice. The useful questions are how many layouts you receive, how messy the scans are, whether you need line items, what a wrong figure would cost you and who will check the result.",
+    ],
+    steps: [
+      {
+        title: "Manual keying",
+        text: "Setup effort: none beyond a filing routine. New layouts: no problem for a person who reads them. Messy scans: handled well but slowly, and a tired person can misread a figure. Cost behaviour: rises in step with volume, because every invoice takes about the same minutes. Review effort: a second look at totals and tax, since the person entering sees what they expect. Best fit: very low volume, or a one-off cleanup of old paperwork.",
+      },
+      {
+        title: "Template or rules-based OCR",
+        text: "Setup effort: a template or rule for each supplier layout, then upkeep when one changes. New layouts: weak, because a new layout usually needs a new template or falls back to a person. Messy scans: works best on clean, typed PDFs, while photos, stamps and handwriting cause misreads. Cost behaviour: setup per supplier, then low per invoice while layouts hold. Review effort: light on stable templates, but a shifted layout can put the wrong number in a field without warning. Best fit: a few high-volume suppliers whose invoices look the same every time.",
+      },
+      {
+        title: "AI invoice capture with review",
+        text: "Setup effort: the highest of the three, with connections to the inboxes and the accounting software, past bills to learn your coding from and a test on invoices you already entered. New layouts: its main strength, because it reads the page instead of a fixed position. Messy scans: copes better with photos and uneven layouts, but faint or cropped pages still fail and should be flagged, not guessed. Cost behaviour: setup, then usage per document, plus review time. Review effort: a quick check of each draft, with closer attention to low-confidence fields, and it learns from each correction. Best fit: a steady volume from many suppliers, with line items, tax and coding to fill in.",
+      },
+      {
+        title: "Choose manual when",
+        text: "You receive a handful of invoices a month, most come from suppliers you know well, or nobody would have time to look after a system. It is also the right answer for the odd invoice that no tool reads well.",
+      },
+      {
+        title: "Choose template OCR when",
+        text: "Most of your volume comes from a few suppliers who send the same layout every time, and you only need header fields such as supplier, invoice number, date and total. Keep a list of the templates and check them when a supplier changes systems. If this covers nearly everything, stop here.",
+      },
+      {
+        title: "Choose AI capture with review when",
+        text: "Invoices come from many suppliers in changing layouts, many scans are photos, you need line items and tax split out, and coding takes real time. You also need some clean history of past bills and a person who will approve the drafts.",
+      },
+      {
+        title: "Do not use AI when",
+        text: "Volume is very low, a few templates already cover the work, nobody will review the drafts, or your terms with clients or suppliers do not allow documents to be sent to another company. AI will not fix a chart of accounts or approval rules that nobody agrees on.",
+      },
+      {
+        title: "Where a person must still decide",
+        text: "Approving each bill, deciding whether a flagged possible duplicate is real, coding anything unusual such as a new kind of cost or an equipment purchase, verifying any change to a supplier's bank details by phone, and making every payment. No approach on this page should send money on its own.",
+      },
+    ],
+    outcomes: [
+      "Each kind of invoice goes to the simplest approach that handles it.",
+      "You know whether AI adds enough over templates or careful typing to be worth its cost.",
+      "Review time is planned rather than discovered later.",
+      "Approvals, duplicates, unusual coding and payments stay with a named person.",
+    ],
+    requirements: [
+      "A typical month of invoices, sorted by supplier and by how they arrive",
+      "A rough count of distinct layouts and how often they change",
+      "The time spent on entry now, even as a rough note",
+      "A set of invoices you already entered, to test against",
+      "A named person to approve bills",
+    ],
+    humanInTheLoop:
+      "All three approaches need a person. Manual entry needs a second look, templates need an owner who notices when a layout changes, and AI drafts need approval. Start AI with nothing posted automatically, check a sample of the drafts that look certain, and move any supplier it keeps misreading back to a template or to hand entry.",
+    privacy:
+      "Invoices carry supplier names, addresses, bank details and sometimes personal data, so limit who can see the inbox and the files. Template OCR may run inside your accounting software or on another company's servers, so ask which. AI capture usually sends documents to another company: ask where they are stored, whether they train models and how they are deleted. Bank details should never appear in notes or summaries.",
+    example: {
+      title: "A worked example: 200 invoices, three approaches",
+      intro:
+        "Every figure below is an assumption made up to show how to compare. It is not a client result or a measurement of any product.",
+      assumptions: [
+        { label: "Invoices in a month", value: "200: 80 from four suppliers with fixed layouts and 120 in varied layouts or photos" },
+        { label: "Time by hand", value: "4 minutes an invoice to key, code and file" },
+        { label: "Template OCR", value: "Reads the 80 fixed-layout invoices, checked at 1 minute each, plus 30 minutes a month of template upkeep" },
+        { label: "AI capture after setup", value: "Drafts all 200, checked at 1 minute each, and 20 need a closer look of 4 more minutes each" },
+        { label: "Left out", value: "Software and usage costs, setup time and the time spent fixing wrong figures" },
+      ],
+      steps: [
+        "Manual: 200 invoices at 4 minutes is 800 minutes, about 13.3 hours.",
+        "Template OCR, with the rest by hand: 80 minutes of checks, 30 of upkeep and 480 for the 120 varied invoices is 590 minutes, about 9.8 hours.",
+        "AI capture with review: 200 minutes of checks and 80 more for the 20 closer looks is 280 minutes, about 4.7 hours.",
+      ],
+      result:
+        "In this example template OCR saves about 3.5 hours a month and AI capture about 8.7, before software, usage and setup costs. That may or may not be worth it. With 20 invoices a month instead of 200, manual entry would be the sensible choice, and if nearly all invoices came from the four fixed-layout suppliers, templates would cover most of the gain. The example also assumes the drafts are right: misread figures would add checking time.",
+    },
+    faqs: [
+      {
+        question: "What is AI invoice capture?",
+        answer:
+          "AI invoice capture reads supplier invoices in any layout and extracts the vendor, invoice number, dates, line items, tax and totals. It then suggests the account and tax code from your past bills and prepares a draft for a person to approve. When someone corrects a draft, later suggestions follow the correction.",
+      },
+      {
+        question: "What is the difference between AI invoice processing and OCR?",
+        answer:
+          "Template OCR finds each field where a template says it should be, so it works well on layouts that never change. AI invoice processing reads the whole document and works out which figure is which, so it copes better with new layouts and messy scans. Both need a person to check the result.",
+      },
+      {
+        question: "Is AI invoice capture more accurate than manual entry?",
+        answer:
+          "Not automatically. People misread figures when they are tired, and AI can fill a field confidently and wrongly, especially on faint or cropped scans. Accuracy depends on your documents and your review, so compare both on a set of invoices you have already entered.",
+      },
+      {
+        question: "When is OCR or manual entry the better choice?",
+        answer:
+          "Manual entry is fine at very low volume, when one careful person knows every supplier. Template OCR is fine when most invoices come from a few suppliers with stable layouts and you only need header fields. In both cases AI adds cost without removing much work.",
+      },
+      {
+        question: "Can AI invoice capture approve or pay invoices?",
+        answer:
+          "It should not. It prepares draft bills, flags possible duplicates and suggests coding, but a person approves each bill, decides unusual coding, verifies any change to supplier bank details and makes every payment. The free AI audit can help you see which part of invoice entry is worth changing, if any.",
       },
     ],
   },

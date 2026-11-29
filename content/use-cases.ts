@@ -56,6 +56,11 @@ export type UseCaseDetail = {
    * general information and not tax or accounting advice.
    */
   notice?: string;
+  /**
+   * Optional short link under the lead to a closely related use case,
+   * rendered as "<text> <label>." with the label linked.
+   */
+  leadLink?: { text: string; slug: string; label: string };
   /** Optional "The short version": three or four self-contained sentences. */
   keyFacts?: string[];
   /** Optional heading for the steps, when they are not how the AI works. */
@@ -212,7 +217,11 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "Supplier invoices become draft bills with due dates, checked for duplicates and routed for approval. Paying stays a person's decision.",
     relatedService: "ai-follow-ups",
     locations: ["long-beach", "torrance", "los-angeles", "inglewood"],
-    seeAlso: ["invoice-and-receipt-capture", "ai-transaction-matching-for-quickbooks"],
+    seeAlso: [
+      "invoice-and-receipt-capture",
+      "ai-transaction-matching-for-quickbooks",
+      "ai-vs-ocr-vs-manual-invoice-entry",
+    ],
   },
   {
     slug: "ai-month-end-close-checklist",
@@ -227,6 +236,7 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "bank-reconciliation-for-a-10-person-firm",
       "ai-year-end-bookkeeping-cleanup-checklist",
       "ai-payment-processor-payout-reconciliation",
+      "ai-vs-ocr-vs-manual-invoice-entry",
     ],
   },
   {
@@ -267,7 +277,26 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "Each expense gets a suggested account, tax code and job from your own coding history, so categories stay consistent without coding every line by hand.",
     relatedService: "ai-agents",
     locations: ["torrance", "long-beach", "inglewood", "glendale"],
-    seeAlso: ["invoice-and-receipt-capture", "ai-transaction-matching-for-quickbooks"],
+    seeAlso: [
+      "invoice-and-receipt-capture",
+      "ai-transaction-matching-for-quickbooks",
+      "ai-vs-ocr-vs-manual-invoice-entry",
+    ],
+  },
+  {
+    slug: "ai-vs-ocr-vs-manual-invoice-entry",
+    service: "ai-accounting",
+    title: "AI vs OCR vs manual invoice entry: which fits?",
+    summary:
+      "A fair comparison of manual keying, template OCR and AI invoice capture on setup, new layouts, messy scans, cost and review, with when each fits and where a person decides.",
+    relatedService: "custom-crm-and-workflows",
+    locations: ["los-angeles", "long-beach", "torrance", "glendale"],
+    seeAlso: [
+      "ai-accounts-payable-invoice-capture",
+      "invoice-and-receipt-capture",
+      "ai-expense-categorization",
+      "ai-vs-rules-vs-manual-bank-reconciliation",
+    ],
   },
 
   // AI Receptionist

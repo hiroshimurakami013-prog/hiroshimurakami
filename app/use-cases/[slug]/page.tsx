@@ -64,6 +64,11 @@ export default async function UseCasePage({
   const related = getService(useCase.relatedService);
   if (!service || !related) notFound();
   const sibling = siblingUseCase(useCase);
+  // A lead link must point at a real use case, or the build fails.
+  const leadLink = detail.leadLink ? getUseCase(detail.leadLink.slug) : undefined;
+  if (detail.leadLink && !leadLink) {
+    throw new Error(`Unknown leadLink "${detail.leadLink.slug}" on "${useCase.slug}"`);
+  }
   const places = useCase.locations
     .map((slug) => getLocation(slug))
     .filter((l) => l !== undefined);
@@ -139,6 +144,18 @@ export default async function UseCasePage({
               <span className="dot">{useCase.title.endsWith("?") ? "?" : "."}</span>
             </h1>
             <p className="lead mt-8 max-w-[58ch]">{detail.lead}</p>
+            {detail.leadLink && leadLink ? (
+              <p className="muted mt-5 max-w-[58ch]">
+                {detail.leadLink.text}{" "}
+                <Link
+                  href={`/use-cases/${leadLink.slug}`}
+                  className="text-link font-medium"
+                >
+                  {detail.leadLink.label}
+                </Link>
+                .
+              </p>
+            ) : null}
             <ScopeList scope={detail.scope} />
             {detail.notice ? (
               <p className="uc-disclaimer uc-notice">

@@ -74,6 +74,10 @@ export const LOS_ANGELES: LocationDetail = {
               href: "/use-cases/ai-payment-processor-payout-reconciliation",
               label: "Why card deposits never match the sales report",
             },
+            {
+              href: "/use-cases/ai-vs-ocr-vs-manual-invoice-entry",
+              label: "AI vs OCR vs manual invoice entry",
+            },
           ],
         },
       ],

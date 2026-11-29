@@ -197,6 +197,28 @@ export const POSTS: Post[] = [
         text: "Every post on the blog, newest first.",
       },
     ],
+    faqs: [
+      {
+        question: "Why did Western Australia suspend Deloitte?",
+        answer:
+          "Western Australia suspended Deloitte over AI-generated errors in a report on a proposed merger of Curtin, Murdoch and the University of Western Australia. The taxpayer-funded cost-benefit analysis had two basic summation errors and wrong citations and references. The suspension covers two procurement panels for up to three months, as ABC News reported on 25 November 2026.",
+      },
+      {
+        question: "What errors were in the Deloitte AI report?",
+        answer:
+          "The report had two basic summation errors, of A$260 million and A$311 million, according to Big4News citing the Australian Financial Review. Costs of A$514 million plus A$145 million were reported as A$399 million instead of A$659 million, and A$396 million plus A$116 million as A$823 million instead of A$512 million. Citations and references were also wrong.",
+      },
+      {
+        question: "Did Deloitte apologise and refund the fee?",
+        answer:
+          "Yes, Deloitte apologised and confirmed the refund of its A$166,000 fee, which the WA government had earlier ordered. The West Australian reports that Deloitte also said the report fell short of standards. Deloitte had called the errors minor, and a state government spokesperson said they do not affect the modelling or the findings but are disappointing.",
+      },
+      {
+        question: "Is this the first Deloitte report with AI errors?",
+        answer:
+          "No, ABC News reports that this is the second case. Last year Deloitte produced an A$440,000 federal government report with similar errors and made-up quotes. It apologised, reissued the report and paid back nearly A$100,000. In the WA report, Deloitte had said all AI-assisted outputs underwent a comprehensive quality assurance review by its professionals.",
+      },
+    ],
     cta: {
       title: "Want AI that a named person checks?",
       text: "Book a free 30 minute call or send me a message on Instagram. We can look at which parts of your books AI could draft, and who signs off each step. No obligation.",
@@ -746,7 +768,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-24",
-    dateModified: "2026-11-27",
+    dateModified: "2026-11-29",
     lead: "An AI audit is no longer a pilot idea. On 17 November 2026, KPMG announced the U.S. rollout of KPMG Clara intelligence (KCi), which it calls an \"AI-enabled, human-assured audit\". Its agents analyze 100% of transactions in selected audit areas. Here is what AI in audit could mean if your accountant or auditor works this way.",
     glance: [
       "KPMG built AI agents into its audit platform. Auditors keep responsibility for review and final judgment.",
@@ -839,8 +861,12 @@ export const POSTS: Post[] = [
     ],
     faqs: [
       {
-        question:
-          "What is KPMG Clara intelligence (KCi), and what did KPMG announce on 17 November 2026?",
+        question: "What is KPMG Clara?",
+        answer:
+          "KPMG Clara is KPMG's global smart audit platform, which brings together AI, data, workflow, collaboration and KPMG's methodology. It is the base for KPMG Clara intelligence (KCi), the AI-enabled, human-assured audit that KPMG announced for the U.S. on 17 November 2026. In 2026, KCi reached more than 125 U.S. teams and 500 teams globally.",
+      },
+      {
+        question: "What is KPMG Clara intelligence (KCi)?",
         answer:
           "KPMG Clara intelligence (KCi) is KPMG's AI-enabled, human-assured audit, built on its KPMG Clara smart audit platform. On 17 November 2026, KPMG announced its U.S. rollout. It puts specialized AI agents directly into auditor workflows, where they handle routine tasks and first-pass documentation, while auditors direct, supervise and review the work.",
       },

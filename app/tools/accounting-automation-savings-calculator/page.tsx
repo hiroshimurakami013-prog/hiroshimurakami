@@ -152,6 +152,16 @@ export default function SavingsCalculatorPage() {
                 </Link>
                 , with a one-month trial you can run on your own books.
               </p>
+              <p className="muted mt-4 max-w-[44ch]">
+                Deciding how invoices get into the books? Compare{" "}
+                <Link
+                  href="/use-cases/ai-vs-ocr-vs-manual-invoice-entry"
+                  className="text-link font-medium"
+                >
+                  AI vs OCR vs manual invoice entry
+                </Link>
+                , including when typing or OCR is enough.
+              </p>
             </div>
           </div>
         </section>

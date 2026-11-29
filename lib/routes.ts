@@ -77,22 +77,27 @@ const GROWTH_BATCH_7 = "2026-11-28";
 const growthPages7 = new Set([
   "/use-cases/ai-payment-processor-payout-reconciliation",
 ]);
+// Batch 8 dates only the new page. The pages that only gained a link keep
+// their dates. The KPMG Clara post (reworded and extended "Quick answers")
+// and the Deloitte WA post (new "Quick answers") take 2026-11-29 from their
+// own dateModified below.
+const GROWTH_BATCH_8 = "2026-11-29";
+const growthPages8 = new Set([
+  "/use-cases/ai-vs-ocr-vs-manual-invoice-entry",
+]);
+// Newest batch first: a page takes the date of the latest batch it is in.
+const BATCHES: [Set<string>, string][] = [
+  [growthPages8, GROWTH_BATCH_8],
+  [growthPages7, GROWTH_BATCH_7],
+  [growthPages6, GROWTH_BATCH_6],
+  [growthPages5, GROWTH_BATCH_5],
+  [growthPages4, GROWTH_BATCH_4],
+  [growthPages3, GROWTH_BATCH_3],
+  [growthPages2, GROWTH_BATCH_2],
+  [growthPages, GROWTH_BATCH],
+];
 const contentDate = (path: string) =>
-  growthPages7.has(path)
-    ? GROWTH_BATCH_7
-    : growthPages6.has(path)
-      ? GROWTH_BATCH_6
-      : growthPages5.has(path)
-        ? GROWTH_BATCH_5
-        : growthPages4.has(path)
-          ? GROWTH_BATCH_4
-          : growthPages3.has(path)
-            ? GROWTH_BATCH_3
-            : growthPages2.has(path)
-              ? GROWTH_BATCH_2
-              : growthPages.has(path)
-                ? GROWTH_BATCH
-                : FIRST_VERSION;
+  BATCHES.find(([pages]) => pages.has(path))?.[1] ?? FIRST_VERSION;
 const dated = (path: string): SiteRoute => ({
   path,
   lastModified: contentDate(path),
