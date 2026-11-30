@@ -1296,4 +1296,128 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
       },
     ],
   },
+
+  "chatgpt-vs-accounting-software-ai-vs-custom-automation": {
+    seoTitle: "ChatGPT vs Accounting AI vs Custom Automation",
+    seoDescription:
+      "ChatGPT by hand, AI in your accounting software or custom AI automation: a fair comparison of setup, live books, audit trail, data, review and best fit.",
+    lead: "A general AI chat assistant such as ChatGPT, used by hand, fits one-off work: drafting a client email, explaining a report or writing a formula. AI built into your accounting software fits routine coding and matching inside that system. Custom AI automation fits recurring work across your own books and bank feeds. All three need a person to approve.",
+    leadLink: {
+      text: "Choosing how invoices get into the books? Read",
+      slug: "ai-vs-ocr-vs-manual-invoice-entry",
+      label: "AI vs OCR vs manual invoice entry",
+    },
+    keyFacts: [
+      "A general AI chat assistant used by hand only sees what you paste in, and its answers have to be copied back into the books by a person.",
+      "AI features built into accounting software work on the live ledger and bank feed of that one system, inside its own approval screens.",
+      "Custom AI automation connects your own books, bank feeds and other tools, runs the same steps every time and records why it suggested each entry.",
+      "With all three, a person still approves entries, decides anything unusual and signs off the close.",
+    ],
+    stepsHeading: "The three approaches compared",
+    problem: [
+      "Imagine a small firm whose owner or office manager keeps the books in the evenings. They already ask a chat assistant to tidy up emails, and wonder whether ChatGPT for accounting could take over the bank reconciliation and invoice matching too. Their accounting software also advertises AI features, and someone has suggested a custom automation.",
+      "The three are often talked about as if they were the same thing. They are not. They differ in what data they can see, whether the work repeats the same way next month, what record they leave behind and where your data goes. Picking the wrong one means either a lot of copying and pasting, or paying for a system the business does not need.",
+    ],
+    usualTools: [
+      "This page compares three categories, not named products: a general AI chat assistant used by hand (paste data in, copy answers out), AI features built into accounting software, and custom AI automation connected to your own books and bank feeds. No category is better in every case, and the right answer can be a mix.",
+      "The line between them is moving. OpenAI's ChatGPT for Accounting, launched on 18 November 2026, adds plugins that connect to accounting apps such as QuickBooks Online and Xero, with a person approving each change. Used that way, a chat assistant is no longer only a chat window, so judge it on the same questions as the others. I build custom automation, so this page also says when it is not worth it.",
+    ],
+    steps: [
+      {
+        title: "General AI chat assistant, used by hand",
+        text: "Setup effort: almost none, you open it and type. Connects to live books: no, it sees only what you paste in. Repeatability: low, because the same request can get a different answer next month unless you save the exact prompt and check again. Audit trail: none in the books, only a chat history that is not linked to any entry. Data handling: whatever you paste leaves your systems, so the plan's data terms matter. Review effort: high, every answer is checked and then retyped or pasted into the books. Best fit: one-off questions, drafts and explanations.",
+      },
+      {
+        title: "AI built into your accounting software",
+        text: "Setup effort: low, often a setting to switch on and some rules to review. Connects to live books: yes, the ledger and bank feeds of that one system. Repeatability: good, it runs on every new bank line or bill in the same way. Audit trail: changes are recorded in the software's own history, though the reason for a suggestion may not be shown. Data handling: stays with the accounting software provider, under the terms you already accepted. Review effort: moderate, you confirm suggestions in the software. Best fit: routine coding and matching when nearly everything lives in one system.",
+      },
+      {
+        title: "Custom AI automation connected to your books",
+        text: "Setup effort: the highest of the three, with access to the books and bank feeds, rules agreed with whoever signs off, and a test on a month you already closed. Connects to live books: yes, plus the other places the work lives, such as an inbox, a payment processor report or a spreadsheet. Repeatability: high, the same steps run on a schedule. Audit trail: designed in, with a reason for each suggested match or entry and a log of who approved it. Data handling: you choose where it runs and which services see the data. Review effort: a short list of exceptions, plus spot checks of the confident matches. Best fit: recurring work across several systems that the built-in features do not cover.",
+      },
+      {
+        title: "What a general chat assistant is genuinely good for",
+        text: "Drafting a client email about a missing receipt, explaining a profit and loss line or a variance in plain words, writing a one-off spreadsheet formula, summarising a long policy or a software help page, and turning rough notes into a checklist. In each case you check the answer, and nothing it says goes into the books without a person putting it there.",
+      },
+      {
+        title: "When a chat assistant used by hand is the wrong tool",
+        text: "Recurring reconciliation, where pasting bank lines in and copying matches out every month costs more time than it saves. Anything that needs a trail, because the books show only the final entry and nothing about why it was made. And sensitive client or employee data pasted into a tool without a business agreement that covers how the data is stored and used.",
+      },
+      {
+        title: "Choose the built-in AI when",
+        text: "Almost all your transactions and bills already live in one accounting system, the suggestions it makes are mostly right on your data, and the gaps are small enough to handle by hand. If this covers nearly everything, stop here.",
+      },
+      {
+        title: "Choose custom automation when",
+        text: "The same work crosses several systems every month, such as payouts, invoices in an inbox and a bank feed, the built-in features leave a long list of unmatched lines, or you need a written reason for each suggestion for your accountant or reviewer. It also needs clean history and a named person who approves the results.",
+      },
+      {
+        title: "Where a person must still decide",
+        text: "Approving entries and matches, deciding anything unusual such as a new kind of cost or an owner payment, writing off a difference, signing off the month-end close, and making every payment. Tax treatment belongs with your accountant. No approach on this page should post to the books or move money without a person approving it.",
+      },
+    ],
+    outcomes: [
+      "Each task goes to the simplest approach that handles it, and quick questions stay in a chat window.",
+      "Recurring reconciliation runs inside the books, with a record of what was matched and who approved it.",
+      "Client data is not pasted into tools whose terms nobody has checked.",
+      "Approvals, unusual items and the close stay with a named person.",
+    ],
+    requirements: [
+      "A list of the accounting tasks you do each month and how long each takes, even as a rough note",
+      "Which systems hold your transactions: accounting software, bank and card feeds, payment processor reports, inboxes",
+      "The data terms of any AI tool you already use, read by someone in the business",
+      "A month you already closed, to test any suggestion against",
+      "A named person who approves entries and signs off the close",
+    ],
+    humanInTheLoop:
+      "All three approaches need a person. A chat assistant's answer is a draft that someone checks before anything reaches the books. Built-in suggestions are confirmed in the software. A custom automation should start with nothing posted on its own, a sample of its confident matches checked each month, and every exception decided by a named person.",
+    privacy:
+      "Before you paste anything into a chat assistant, check the current data terms of the plan you actually use: whether inputs are stored, for how long, and whether they are used to train models. This page makes no promise about any named product's terms. Remove names, account numbers, tax identification numbers and addresses where you can, and do not paste client data without a business agreement that covers it. For built-in AI and custom automation, ask which services see the data, where it is stored and how it is deleted, and keep bank details out of notes and summaries.",
+    example: {
+      title: "A worked example: 300 bank lines, three approaches",
+      intro:
+        "Every figure below is an assumption made up to show how to compare. It is not a client result or a measurement of any product.",
+      assumptions: [
+        { label: "Bank lines in a month", value: "300, from one bank account and one card" },
+        { label: "Chat assistant by hand", value: "Pasted in 6 batches of 50 at 15 minutes a batch, then 0.75 minutes a line to check each answer and enter it in the books" },
+        { label: "Built-in AI", value: "Suggests matches on 200 lines, confirmed at 0.25 minutes each, and the other 100 are matched by hand at 1.5 minutes each" },
+        { label: "Custom automation after setup", value: "Drafts matches with a reason on 260 lines, confirmed at 0.25 minutes each, and 40 exceptions take 2.5 minutes each" },
+        { label: "Left out", value: "Software, usage and setup costs, and the time spent fixing wrong suggestions" },
+      ],
+      steps: [
+        "Chat assistant by hand: 90 minutes of pasting and copying plus 225 minutes of checking and entry is 315 minutes, about 5.3 hours, with no record in the books of why each match was made.",
+        "Built-in AI: 50 minutes of confirming plus 150 minutes by hand is 200 minutes, about 3.3 hours.",
+        "Custom automation: 65 minutes of confirming plus 100 minutes on exceptions is 165 minutes, about 2.8 hours, with a reason and an approval logged for each match.",
+      ],
+      result:
+        "In this example the built-in AI saves about 1.9 hours a month over the chat assistant, and custom automation saves about 35 minutes more than the built-in AI, before setup and running costs. That extra 35 minutes may not be worth a custom build on its own. Custom automation makes more sense when the same work also crosses payout reports, inboxes or a second ledger. With far fewer lines, any of the three could be fine.",
+    },
+    faqs: [
+      {
+        question: "Can I use ChatGPT for accounting?",
+        answer:
+          "Yes, for one-off work such as drafting client emails, explaining a report, writing a formula or summarising a policy. Used by hand, it sees only what you paste in and leaves no trail in your books, so a person checks every answer and enters anything that matters. Check the plan's data terms before pasting client data.",
+      },
+      {
+        question: "Can ChatGPT do bank or invoice reconciliation?",
+        answer:
+          "It can suggest matches for lines you paste in, but done by hand each month it means exporting, pasting, copying answers back and checking each one, with no record of why a match was made. AI built into your accounting software, or a connected automation, does recurring reconciliation on the live books, with a person approving.",
+      },
+      {
+        question: "Is it safe to paste client data into an AI chat assistant?",
+        answer:
+          "Only if you have checked the data terms of the plan you use and have a business agreement that covers how the data is stored and used. Even then, remove names, account numbers, tax identification numbers and addresses where you can. This page makes no promise about any named product's terms.",
+      },
+      {
+        question: "What is the difference between accounting software AI and custom AI automation?",
+        answer:
+          "AI built into accounting software works inside that one system, on its ledger and bank feeds, and is quick to switch on. Custom AI automation connects your books with other places the work lives, such as inboxes and payout reports, runs the same steps on a schedule and records a reason for each suggestion.",
+      },
+      {
+        question: "Will any of these replace my bookkeeper or accountant?",
+        answer:
+          "No. All three prepare drafts or answers. A person still approves entries, decides unusual items, signs off the close and makes payments, and tax treatment stays with your accountant. The free AI audit can help you see which tasks suit a chat assistant, your software's AI or a custom automation, if any.",
+      },
+    ],
+  },
 };

@@ -756,7 +756,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-25",
-    dateModified: "2026-11-28",
+    dateModified: "2026-11-30",
     lead: "AI tax research is moving into the big advisory firms. On 19 November 2026, Blue J announced a multi-year enterprise agreement with Deloitte Canada. It puts AI-powered tax research in front of more than 1,500 tax and legal professionals. If you use an accountant, this is a good moment to ask how they use AI, and how it fits with [AI accounting](/services/ai-accounting) in your own business.",
     glance: [
       "Blue J and Deloitte Canada signed a multi-year deal for AI tax research across Canada, covering more than 1,500 tax and legal professionals.",
@@ -848,9 +848,9 @@ export const POSTS: Post[] = [
     ],
     faqs: [
       {
-        question: "What is Blue J, and what does it do?",
+        question: "What is Blue J?",
         answer:
-          "Blue J is an AI-powered tax research platform for tax and legal professionals. The company says its research product is used by more than 6,500 organizations worldwide, a figure that is its own claim. In November 2026, Blue J raised a US$176 million Series E led by JMI Equity and signed a multi-year deal with Deloitte Canada.",
+          "Blue J is an AI-powered tax research platform used by tax and legal professionals. The company says its research product is used by more than 6,500 organizations worldwide, a figure that is its own claim. In November 2026, Blue J raised a US$176 million Series E led by JMI Equity and signed a multi-year deal with Deloitte Canada.",
       },
       {
         question: "What did Blue J and Deloitte Canada agree on AI tax research?",
@@ -1454,7 +1454,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-20",
-    dateModified: "2026-11-28",
+    dateModified: "2026-11-30",
     lead: "OpenAI launched ChatGPT for Accounting on 18 November 2026. It is a free Accounting plugin, plus partner plugins for QuickBooks, Xero, NetSuite and more. It prepares drafts, and a person approves every change. Here is what it does, and what to do with it.",
     glance: [
       "ChatGPT for Accounting combines a free Accounting plugin from OpenAI with partner plugins for QuickBooks Online, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet and Campfire.",
@@ -1508,9 +1508,10 @@ export const POSTS: Post[] = [
       title: "My take",
       paragraphs: [
         "This part is my opinion, not a finding of the sources.",
-        "Use it for the first pass, not the last word. Let AI draft invoice entries, match bank lines and prepare the month-end report. Then a person checks each one against the original document. It prepares drafts. It does not replace the books or the accountant.",
+        "Use it for the first pass, not the last word. Let AI draft invoice entries, match bank lines and prepare the month-end report. Then a person checks each one against the original document.",
         "A clean ledger comes first, because tidy categories and complete records make better drafts. For help, see [AI accounting](/services/ai-accounting).",
         "Accountants: write down your review step. Our post on [Microsoft's accounting skills in Copilot for Excel](/blog/copilot-accounting-skills-excel) shows the same pattern. For work across several apps, [AI agents](/services/ai-agents) can help.",
+        "Before you choose, [compare a chat assistant, built-in AI and custom automation](/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation).",
       ],
     },
     forYou: [

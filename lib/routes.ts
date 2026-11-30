@@ -85,8 +85,17 @@ const GROWTH_BATCH_8 = "2026-11-29";
 const growthPages8 = new Set([
   "/use-cases/ai-vs-ocr-vs-manual-invoice-entry",
 ]);
+// Batch 9 dates only the new page. The pages that only gained a link keep
+// their dates. The ChatGPT for Accounting post (new link in "My take") and
+// the Blue J post ("What is Blue J?" question) take 2026-11-30 from their own
+// dateModified below.
+const GROWTH_BATCH_9 = "2026-11-30";
+const growthPages9 = new Set([
+  "/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages9, GROWTH_BATCH_9],
   [growthPages8, GROWTH_BATCH_8],
   [growthPages7, GROWTH_BATCH_7],
   [growthPages6, GROWTH_BATCH_6],

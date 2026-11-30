@@ -78,6 +78,10 @@ export const LOS_ANGELES: LocationDetail = {
               href: "/use-cases/ai-vs-ocr-vs-manual-invoice-entry",
               label: "AI vs OCR vs manual invoice entry",
             },
+            {
+              href: "/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation",
+              label: "ChatGPT vs accounting software AI vs custom automation",
+            },
           ],
         },
       ],

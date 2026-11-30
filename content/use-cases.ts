@@ -177,6 +177,7 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "ai-vs-rules-vs-manual-bank-reconciliation",
       "automated-bank-reconciliation",
       "ai-expense-categorization",
+      "chatgpt-vs-accounting-software-ai-vs-custom-automation",
     ],
   },
   {
@@ -237,6 +238,7 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "ai-year-end-bookkeeping-cleanup-checklist",
       "ai-payment-processor-payout-reconciliation",
       "ai-vs-ocr-vs-manual-invoice-entry",
+      "chatgpt-vs-accounting-software-ai-vs-custom-automation",
     ],
   },
   {
@@ -281,6 +283,7 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "invoice-and-receipt-capture",
       "ai-transaction-matching-for-quickbooks",
       "ai-vs-ocr-vs-manual-invoice-entry",
+      "chatgpt-vs-accounting-software-ai-vs-custom-automation",
     ],
   },
   {
@@ -296,6 +299,22 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "invoice-and-receipt-capture",
       "ai-expense-categorization",
       "ai-vs-rules-vs-manual-bank-reconciliation",
+      "chatgpt-vs-accounting-software-ai-vs-custom-automation",
+    ],
+  },
+  {
+    slug: "chatgpt-vs-accounting-software-ai-vs-custom-automation",
+    service: "ai-accounting",
+    title: "ChatGPT vs accounting software AI vs custom automation",
+    summary:
+      "A fair comparison of a general AI chat assistant used by hand, AI built into accounting software and custom AI automation connected to your books, with when each fits and where a person decides.",
+    relatedService: "custom-crm-and-workflows",
+    locations: ["los-angeles", "pasadena", "glendale", "santa-monica"],
+    seeAlso: [
+      "ai-vs-ocr-vs-manual-invoice-entry",
+      "ai-vs-rules-vs-manual-bank-reconciliation",
+      "ai-transaction-matching-for-quickbooks",
+      "ai-month-end-close-checklist",
     ],
   },
 

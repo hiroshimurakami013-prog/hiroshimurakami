@@ -111,6 +111,12 @@ export const USE_CASE_IMAGES: Record<string, SceneImage> = {
     "use-cases/invoice-receipt-capture-scan",
     "Paper receipts scanned by a beam of light and turned into neat, sorted digital records",
   ),
+  // Reuses the AI Accounting service scene: the page compares ways to bring AI
+  // into the books.
+  "chatgpt-vs-accounting-software-ai-vs-custom-automation": img(
+    "services/ai-accounting-invoices-into-ledger",
+    "Invoices and receipts flowing into a glowing AI core and coming out as tidy ledger rows and charts",
+  ),
   "ai-expense-categorization": img(
     "use-cases/invoice-receipt-capture-scan",
     "Paper receipts scanned by a beam of light and turned into neat, sorted digital records",
