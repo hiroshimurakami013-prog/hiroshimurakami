@@ -92,6 +92,139 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "xero-accountable-intelligence-jax-bookkeeping",
+    title: "Xero AI bookkeeping: JAX does the first pass, you approve.",
+    seoTitle: "Xero AI Bookkeeping: JAX and Accountable Intelligence",
+    description:
+      "Xero AI bookkeeping now means JAX reconciling bank lines, capturing receipts and chasing invoices, with you approving. What was announced and what to do.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-11-30",
+    lead: "Xero has laid out its \"Everyday AI\" push, built on what it calls \"accountable intelligence\". For Xero AI bookkeeping, the idea is simple. AI does \"the first pass and heavy lifting\", and you \"review and approve it\". Its AI, called JAX, reconciles bank transactions, captures receipts and chases overdue invoices. Here is what was reported, and what to do.",
+    glance: [
+      "Xero JAX reconciles bank transactions, captures receipts and runs collections plans for overdue invoices. A person approves.",
+      "Xero data now plugs into Claude, ChatGPT, Gemini and Microsoft 365. The Claude connector is read-only, so changes still happen in Xero.",
+      "JAX chat is available to all Xero subscribers at no extra charge currently, and Xero reserves the right to change terms and pricing.",
+    ],
+    sections: [
+      {
+        id: "xero-ai-bookkeeping-what-xero-announced",
+        title: "Xero AI bookkeeping: what Xero announced",
+        paragraphs: [
+          "CFOtech Australia reports that Xero describes its approach as \"accountable intelligence\". It uses predictive AI, generative AI and AI agents to reduce routine work with \"clear reasoning, review points, and audit trails, not by asking you to trust a black box\", in the words of Gracie Miles, Senior Education Specialist at Xero.",
+          "Predictive AI could flag a duplicate invoice. Generative AI could draft a message to a supplier.",
+        ],
+      },
+      {
+        id: "xero-jax-and-ai-bank-reconciliation",
+        title: "Xero JAX and AI bank reconciliation",
+        paragraphs: [
+          "Just Ask Xero, or JAX, answers questions about your finances, like outstanding invoices, overdue customers and payments due. It can also create a draft invoice from an existing one. You review it, edit it (for example, add a due date) and send it.",
+          "JAX also does AI bank reconciliation. It categorises and matches statement lines using your transactions, bank rules and previous reconciliation activity. When it has enough confidence in a match, it can complete the reconciliation automatically.",
+          "The reconciled view shows statement details beside accounting transactions. You can see the method used: rule, prediction, memory or matching. You can correct a line inline, and corrections improve future results.",
+        ],
+      },
+      {
+        id: "receipts-invoices-and-cash-flow",
+        title: "Receipts, invoices and cash flow",
+        paragraphs: [
+          "Smart Document Capture extracts contacts, dates, descriptions, quantities, prices and amounts from receipts, invoices and rental statements. You can upload them, email them or use the Xero accounting mobile app. You review and correct before creating a transaction.",
+          "Cash Flow Manager projects up to 180 days. It uses AI predictions of when recurring invoices and bills are likely to be paid, based on each business's payment behaviour rather than just due dates.",
+        ],
+      },
+      {
+        id: "claude-chatgpt-and-gemini-connect-to-xero",
+        title: "Claude, ChatGPT and Gemini connect to Xero",
+        paragraphs: [
+          "Xero's blog says integrations with Microsoft 365, Claude, Claude for Small Business, ChatGPT and Google Gemini bring live Xero data into the AI tool you choose. Xero stays \"the trusted financial operating system at the center\". Accountants can switch between client organisations. We covered a similar move in [ChatGPT for accounting](/blog/chatgpt-for-accounting-launch).",
+          "The Claude connector is read-only. Claude shows what is happening, but changes still happen in Xero. Xero also says bank data is read-only, and it does not make payments or transfers without your consent.",
+          "JAX only acts when opened and asked, and follows your existing Xero permissions.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "The pattern is the same across accounting software. AI does the first pass, and a person approves. That is the right shape, if the approval really happens.",
+        "Pick one repetitive job, like bank reconciliation or receipt entry. Switch the AI on for that job only. Then check the method it used on each line, and fix the wrong ones so it learns. Do not skip the review. Our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) shows why that habit matters.",
+        "Read-only connectors are a calm way to start.",
+      ],
+    },
+    forYou: [
+      "Start with one job: [bank reconciliation](/use-cases/automated-bank-reconciliation) or receipt entry.",
+      "Check the method on each matched line: rule, prediction, memory or matching.",
+      "Correct wrong matches inline so future results improve.",
+      "Try read-only questions in your AI tool first.",
+      "Want help choosing which steps to hand to AI? See [AI accounting](/services/ai-accounting).",
+    ],
+    source: {
+      publisher: "CFOtech Australia and Xero",
+      title: "Xero expands AI tools for accounting with user control",
+      note: "CFOtech Australia, 26 November 2026. Also the Xero blog, \"Everyday AI: Accountable Intelligence Meets You Wherever You Work\", and the Xero JAX product page.",
+      links: [
+        {
+          href: "https://cfotech.com.au/story/xero-expands-ai-tools-for-accounting-with-user-control",
+          label: "Read the CFOtech Australia report",
+        },
+        {
+          href: "https://blog.xero.com/news-events/everyday-ai-accountable-intelligence-meets-you-wherever-you-work/",
+          label: "Read the Xero blog post",
+        },
+        {
+          href: "https://www.xero.com/us/ai-in-accounting/jax/",
+          label: "See the Xero JAX page",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/chatgpt-for-accounting-launch",
+        label: "ChatGPT for accounting",
+        text: "A post: what the launch means for small businesses.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Want AI that does the first pass in your books?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at one repetitive job, like bank reconciliation, and who approves it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/xero-accountable-intelligence-jax-bookkeeping-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "An accountant reviewing reconciled bank transactions on a laptop in a dim office lit by warm ember light",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "xero-jax-and-ai-bank-reconciliation",
+        image: {
+          src: "/images/blog/xero-accountable-intelligence-jax-bookkeeping-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "A small business owner checking a photographed receipt on a phone beside a laptop showing bank reconciliation",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "deloitte-wa-suspended-ai-report-errors",
     title: "Deloitte AI report errors: WA suspends the firm after wrong sums.",
     seoTitle: "Deloitte AI Report Errors: WA Suspends Firm, Refund",
