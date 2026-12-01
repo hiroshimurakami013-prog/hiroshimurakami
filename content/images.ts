@@ -138,6 +138,12 @@ export const USE_CASE_IMAGES: Record<string, SceneImage> = {
     "use-cases/connecting-disconnected-tools",
     "Floating islands, each holding a different tool, joined by bridges of light so data flows between them",
   ),
+  // Reuses the Custom CRM service scene: the page is about scoping a system
+  // that fits the business and stays in its hands.
+  "questions-to-ask-before-hiring-an-ai-consultant": img(
+    "services/custom-crm-modular-system",
+    "Custom glass blocks fitted together and joined by glowing pipelines, a CRM built to fit",
+  ),
   // Reuses the AI Receptionist service scene.
   "ai-receptionist-buyer-checklist": img(
     "services/ai-receptionist-phone-answering-call",

@@ -79,7 +79,13 @@ export const PASADENA: LocationDetail = {
       points: [
         {
           title: "What the first call covers",
-          text: "The free 30 minute video call looks at which questions and tasks keep returning to your senior people or front desk, which software and documents are involved, and what must never be left to AI. If nothing is worth building yet, you hear that.",
+          text: "The free 30 minute video call looks at which questions and tasks keep returning to your senior people or front desk, which software and documents are involved, and what must never be left to AI. If nothing is worth building yet, you hear that. Bring your own checklist as well: who will own the finished automations, what they cost to run and how your firm could walk away deserve a written answer from me or anyone you compare me with.",
+          links: [
+            {
+              href: "/use-cases/questions-to-ask-before-hiring-an-ai-consultant",
+              label: "Ten questions to ask before hiring an AI consultant",
+            },
+          ],
         },
         {
           title: "What gets built first",

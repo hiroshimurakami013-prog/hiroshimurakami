@@ -1325,7 +1325,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-21",
-    dateModified: "2026-11-21",
+    dateModified: "2026-12-01",
     lead: "Which accounting software does AI recommend? If you ask ChatGPT or Google AI, the answer is often QuickBooks. A study reported by Accounting Today on 19 November 2026 puts numbers on it. Here is what it found, and how to use the answer.",
     glance: [
       "QuickBooks was named in 75.7% of AI answers to questions that did not name a brand, and it came first 48.1% of the time.",
@@ -1419,6 +1419,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Which accounting software does AI recommend most?",
+        answer:
+          "Mostly QuickBooks. In a Top Search Agency study reported by Accounting Today on 19 November 2026, QuickBooks was named in 75.7% of AI answers to questions that did not name a brand, and it was named first 48.1% of the time. Xero, Wave and Zoho Books were the next most mentioned.",
+      },
+      {
+        question: "How was the AI accounting software study done?",
+        answer:
+          "Top Search Agency, an SEO firm, asked four AI engines, ChatGPT, Gemini, Google AI Mode and Google AI Overviews, 75 real accounting software questions taken from Google searches. Each question was asked three times, giving 886 answers that named 42 brands. The accounting data was collected on 15 November 2026.",
+      },
+      {
+        question: "Why does AI recommend QuickBooks first?",
+        answer:
+          "Because AI repeats what the web already says, according to the study's founder. Usman Tauqir of Top Search Agency said QuickBooks has the largest US user base and the most reviews, comparisons and lists written about it, so it comes up first, which is not a judgment that it is the better product.",
+      },
+      {
+        question: "Should I choose the accounting software AI recommends?",
+        answer:
+          "In my opinion, use the AI's answer as a shortlist of two or three, not a decision. Then compare price, bank feeds, what your accountant already uses, whether you need free software and which country's tax rules you follow. Ask your accountant before you switch. This is my view, not a finding of the study.",
       },
     ],
     cta: {
@@ -1758,7 +1780,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-18",
-    dateModified: "2026-11-18",
+    dateModified: "2026-12-01",
     lead: "A new Rightworks survey says 71% of accounting and tax firms now use or test AI, up from 40% in 2024. But 63% of the firms using AI have no formal AI policy. If your accountant uses AI on your [books](/services/ai-accounting), here is what the survey found, what to ask, and why an AI policy for accounting firms should fit on one page.",
     glance: [
       "Rightworks says 71% of accounting and tax firms use or test AI, up from 40% in 2024.",
@@ -1855,6 +1877,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How many accounting firms use AI?",
+        answer:
+          "According to a Rightworks survey, 71% of accounting and tax firms use or test AI, up from 40% in 2024. The seven minute online survey ran in October 2026 and heard from 206 accounting and tax firms and 224 small and mid-sized businesses. Rightworks sells compliance and AI tools, so read it as a vendor's view.",
+      },
+      {
+        question: "Do accounting firms have an AI policy?",
+        answer:
+          "Most firms that use AI do not. In the Rightworks survey, 63% of AI-using accounting and tax firms lack a formal AI policy. Rightworks CEO Ian Williams said adoption has outrun governance as firms fear falling behind their peers, and that \"habit isn't policy.\" Only 40% of AI-using firms are comfortable entering client information into AI tools.",
+      },
+      {
+        question: "What worries accounting firms most about AI?",
+        answer:
+          "Data privacy and inaccuracy. In the Rightworks survey, data privacy was the top concern at 68% and inaccuracy came next at 62%, with knowledge and training a distant third at 35%. Also, 39% of AI-using firms say AI output needs review often or always, and the most common safeguard, at 61%, is checking output against original sources.",
+      },
+      {
+        question: "What should I ask my accountant about AI?",
+        answer:
+          "In my opinion, ask three questions: which AI tools do you use on my work, who checks the output, and where does my data go? They match the survey's top concerns, data privacy and inaccuracy. This is my view, not a finding of the survey, and a good accountant should answer all three plainly.",
       },
     ],
     cta: {

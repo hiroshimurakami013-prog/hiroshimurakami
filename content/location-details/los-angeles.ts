@@ -60,6 +60,10 @@ export const LOS_ANGELES: LocationDetail = {
               href: "/use-cases/first-ai-automation-projects-small-business-los-angeles",
               label: "Five first AI automation projects, ranked by effort",
             },
+            {
+              href: "/use-cases/questions-to-ask-before-hiring-an-ai-consultant",
+              label: "Questions to ask before hiring an AI consultant",
+            },
           ],
         },
         {

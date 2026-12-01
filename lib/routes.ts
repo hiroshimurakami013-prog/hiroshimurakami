@@ -93,8 +93,19 @@ const GROWTH_BATCH_9 = "2026-11-30";
 const growthPages9 = new Set([
   "/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation",
 ]);
+// Batch 10 dates the new page and Pasadena, whose "What does AI consulting
+// in Pasadena involve?" section gained a sentence. Los Angeles and the two
+// use cases that only gained a link keep their dates. The QuickBooks and
+// Rightworks posts ("Quick answers") take 2026-12-01 from their own
+// dateModified below.
+const GROWTH_BATCH_10 = "2026-12-01";
+const growthPages10 = new Set([
+  "/use-cases/questions-to-ask-before-hiring-an-ai-consultant",
+  "/locations/pasadena",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages10, GROWTH_BATCH_10],
   [growthPages9, GROWTH_BATCH_9],
   [growthPages8, GROWTH_BATCH_8],
   [growthPages7, GROWTH_BATCH_7],

@@ -49,8 +49,16 @@ export type UseCaseDetail = {
   /**
    * Optional "what it can and cannot handle" list, shown straight after the
    * lead so the first block answers the page's question with its limits.
+   * `canLabel` and `cannotLabel` replace "It can" and "It cannot" where the
+   * two lists are not about a system, such as good signs and red flags.
    */
-  scope?: { heading: string; can: string[]; cannot: string[] };
+  scope?: {
+    heading: string;
+    can: string[];
+    cannot: string[];
+    canLabel?: string;
+    cannotLabel?: string;
+  };
   /**
    * Optional prominent notice under the lead, for example that the page is
    * general information and not tax or accounting advice.
@@ -379,6 +387,7 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "appointment-booking-and-rescheduling",
       "ai-receptionist-for-accounting-firms",
       "ai-receptionist-vs-answering-service-vs-voicemail",
+      "questions-to-ask-before-hiring-an-ai-consultant",
     ],
   },
   {
@@ -555,6 +564,21 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "connecting-disconnected-tools",
       "unanswered-quote-follow-ups",
       "ai-receptionist-vs-answering-service-vs-voicemail",
+      "questions-to-ask-before-hiring-an-ai-consultant",
+    ],
+  },
+  {
+    slug: "questions-to-ask-before-hiring-an-ai-consultant",
+    service: "custom-crm-and-workflows",
+    title: "Questions to ask before hiring an AI consultant",
+    summary:
+      "A ten question checklist to use with any AI consultant, including me: scope, ownership, data, mistakes, review, running costs and the exit, with red flags and a scoping example.",
+    relatedService: "ai-agents",
+    locations: ["pasadena", "los-angeles", "santa-monica", "culver-city"],
+    seeAlso: [
+      "first-ai-automation-projects-small-business-los-angeles",
+      "ai-receptionist-buyer-checklist",
+      "connecting-disconnected-tools",
     ],
   },
 

@@ -101,8 +101,10 @@ function walkFiles(p) {
 const DASHES = new RegExp("[\\u2013\\u2014]");
 const BAD_AI = /\b(ai|Ai|aI)\b/;
 // Common token shapes: OpenAI, Anthropic, GitHub, AWS, Vercel, Slack, private keys.
+// The word boundary before "sk-" keeps slugs such as "questions-to-ask-before-..."
+// from matching, while a real key starting with "sk-" still does.
 const SECRET = new RegExp(
-  ["sk-[A-Za-z0-9_-]{20,}", "gh[pousr]_[A-Za-z0-9]{30,}", "github_pat_[A-Za-z0-9_]{30,}", "AKIA[0-9A-Z]{16}", "xox[abprs]-[A-Za-z0-9-]{10,}", "-----BEGIN [A-Z ]*PRIVATE KEY-----"].join("|"),
+  ["\\bsk-[A-Za-z0-9_-]{20,}", "gh[pousr]_[A-Za-z0-9]{30,}", "github_pat_[A-Za-z0-9_]{30,}", "AKIA[0-9A-Z]{16}", "xox[abprs]-[A-Za-z0-9-]{10,}", "-----BEGIN [A-Z ]*PRIVATE KEY-----"].join("|"),
 );
 const GENERIC_LINK = /^(click here|here|read more|learn more|more|link|this page)$/i;
 // The fallback host in lib/site.ts, the only file allowed to name it.

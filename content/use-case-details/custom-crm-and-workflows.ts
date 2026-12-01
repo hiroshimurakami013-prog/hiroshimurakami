@@ -282,4 +282,162 @@ export const CUSTOM_CRM_AND_WORKFLOWS_DETAILS: Record<string, UseCaseDetail> = {
       },
     ],
   },
+
+  // Growth batch 10. A buyer checklist for hiring any AI consultant,
+  // including this one. No clients, results, prices or timelines: the worked
+  // example is labelled as assumptions on the page.
+  "questions-to-ask-before-hiring-an-ai-consultant": {
+    seoTitle: "Questions to Ask Before Hiring an AI Consultant",
+    seoDescription:
+      "Ten questions to ask any AI consultant before you hire, from who owns the automations to what happens when the AI is wrong, plus red flags to avoid.",
+    lead: "Before hiring an AI consultant, ask what exact process will be automated and how you will know it worked, who owns the accounts afterwards, what data the tools see, what happens when the AI is wrong, what it costs to run each month and whether you can leave with everything. A good consultant answers plainly and in writing.",
+    leadLink: {
+      text: "Not sure which process to start with?",
+      slug: "first-ai-automation-projects-small-business-los-angeles",
+      label: "Five first AI automation projects, ranked by effort",
+    },
+    scope: {
+      heading: "Good signs and red flags",
+      canLabel: "Good signs",
+      cannotLabel: "Red flags",
+      can: [
+        "Names one process and how success will be measured",
+        "Sets up accounts and automations in your business's name",
+        "Builds in a review step and says who does it",
+        "Lists running costs separately from the fee",
+        "Writes down what was built in plain language",
+      ],
+      cannot: [
+        "Guarantees results, savings or revenue",
+        "Offers vague deliverables such as \"AI transformation\"",
+        "Has no review step before AI output reaches customers or the books",
+        "Asks for admin passwords by email or chat",
+        "Refuses to document what was built or how you would leave",
+      ],
+    },
+    keyFacts: [
+      "Before hiring an AI consultant, a business owner should get the exact process to be automated and the measure of success in writing.",
+      "A business should own the accounts, automations and data an AI consultant sets up, and keep them if the work ends.",
+      "Guaranteed results, vague deliverables and no human review step are red flags when hiring an AI consultant.",
+      "Hiroshi Murakami serves businesses in Pasadena, Los Angeles and across Los Angeles County remote-first, and these ten questions apply to him too.",
+    ],
+    stepsHeading: "Ten questions to ask any AI consultant, including me",
+    problem: [
+      "Picture the owner of a twelve person firm in Pasadena, or a service business anywhere in Los Angeles County, who has decided to get help with AI. Three consultants send proposals. One promises to transform operations, one sends a long list of tools, and one quotes a monthly fee without saying what gets built. All three sound confident.",
+      "The owner cannot compare them, because they describe different things. So the choice comes down to who presented best, and the important questions surface months later: who holds the passwords, why there is a second monthly bill for the AI tools, and what happens to the automations if the relationship ends.",
+      "None of this needs technical knowledge to prevent. It needs the right questions asked before anyone is given access to the business's systems.",
+    ],
+    usualTools: [
+      "A demo shows a tidy example the consultant chose, not your data, your exceptions or your staff. A referral tells you someone was pleased, but not whether their project looked anything like yours. A proposal full of tool names says what will be installed, not what will change on an ordinary Tuesday.",
+      "Comparing fees fails for the same reason: a lower fee can hide running costs, a missing review step or work that only the consultant can maintain. The questions below put every option, including me, on the same footing.",
+    ],
+    steps: [
+      {
+        title: "1. What exact process will be automated, and how will we know it worked?",
+        text: "Ask for one named process, such as replying to web leads or matching bank lines, with a before and after in plain words. Then ask how success will be measured: hours, response time or errors found in review. If the answer is \"efficiency\" or \"transformation\", the project is not defined yet. Agree the measure before work starts.",
+      },
+      {
+        title: "2. Who owns the accounts and automations afterwards?",
+        text: "The software accounts, automations, prompts and data should sit in your business's name, with the consultant invited as a user. Ask whether anything will run on the consultant's own accounts, and what happens to it if you stop working together. If the honest answer is that it switches off, you need to know before you depend on it.",
+      },
+      {
+        title: "3. What data will the tools see, and where does it go?",
+        text: "Ask for a list: which systems the AI reads, which it can change, which outside companies process the data and where it is stored. Ask whether any of it is used to train AI models and how long it is kept. Customer, payroll and health details deserve a specific answer, not a general assurance.",
+      },
+      {
+        title: "4. What happens when the AI is wrong or unsure?",
+        text: "Every AI system makes mistakes, so the useful question is what this one does about them. Ask how it signals low confidence, whether it can say it does not know, and where an uncertain case goes: a person, a queue or a log. Ask to see a wrong answer being caught during testing.",
+      },
+      {
+        title: "5. Who reviews the outputs, and for how long?",
+        text: "Name the person on your side who checks the AI's work, what they check and how much of their time it takes in the first weeks. A plan with no review step, or one where the consultant only reviews their own system, leaves you trusting a report instead of the work. Review can shrink once mistakes are rare and understood.",
+      },
+      {
+        title: "6. How are changes and failures handled?",
+        text: "Ask how you request a change, whether it is included or billed, and who makes it. Then ask what happens when something breaks: who is alerted, how you find out and whether a failure can go unnoticed. A connection that stops at night should produce a message to a person, not an empty inbox noticed a week later.",
+      },
+      {
+        title: "7. What will it cost to run each month, beyond the fee?",
+        text: "AI tools, phone numbers, automation platforms and usage charges are often billed separately from a consultant's fee. Ask for every running cost, who pays it and what makes it go up, such as more calls, more documents or more users. A written monthly range is better than a surprise on the card statement.",
+      },
+      {
+        title: "8. Can we leave and keep everything?",
+        text: "Ask what you would receive if you ended the work tomorrow: account access, exports of your data, the automations themselves and notes on how they work. Ask whether anything depends on a licence only the consultant holds. A good answer makes leaving dull and simple, which is exactly what you want.",
+      },
+      {
+        title: "9. Which references or demos can we verify?",
+        text: "Ask for a demo on a sample of your own data, or a realistic copy, and for anything you can check yourself, such as a public profile, published writing or a system you may try. Be careful with results you cannot verify. A small first project with a measure agreed in advance can tell you more than a reference.",
+      },
+      {
+        title: "10. When would you say no to a project?",
+        text: "Ask what kind of work the consultant turns down, and when they last told a business that AI was not the answer. Low volume, answers that change every day and nobody with time to review are all good reasons to wait. A consultant who never says no is selling, not advising.",
+      },
+    ],
+    outcomes: [
+      "Proposals can be compared on the same ten points instead of on presentation.",
+      "Ownership, running costs and the exit are agreed before anyone gets access.",
+      "The first project has a measure of success written down in advance.",
+      "A named person on your team knows what to review and for how long.",
+      "Waiting, or deciding not to use AI yet, stays an acceptable answer.",
+    ],
+    requirements: [
+      "One process you want help with, described in a few sentences",
+      "A list of the software you use and who holds the admin login for each",
+      "Your rules for customer, payroll and other sensitive data",
+      "A budget range for both the fee and the running costs",
+      "Someone on your team with time to review the first weeks",
+    ],
+    humanInTheLoop:
+      "Whoever you hire, some decisions stay with the owner: which process comes first, what the AI may say to customers, what counts as a mistake, who reviews the work, when access is widened and when to stop. A consultant can recommend, test and explain, but those calls are yours, and a good one will ask you to make them in writing.",
+    privacy:
+      "Never send admin passwords by email or chat. Invite the consultant as a named user with the least access the work needs, through accounts your business owns, and remove that access when the work ends. Ask where any test data goes and have it deleted afterwards. Customer data should not be used to train public AI models.",
+    example: {
+      title: "A worked example: scoping one small first project",
+      intro:
+        "The details below are assumptions chosen to show how the ten questions turn into a scope. They are not a client result, a quote or a promise of any outcome.",
+      assumptions: [
+        { label: "Business", value: "An assumed eight person accounting practice in Pasadena" },
+        { label: "Process", value: "First replies to new enquiries from the website form, an assumed 10 a week" },
+        { label: "Today", value: "An assumed reply within one working day, written by a partner" },
+        { label: "Measure", value: "Share of enquiries answered within an hour, and replies a person had to correct" },
+        { label: "Review", value: "The office manager approves every reply for an assumed first four weeks" },
+        { label: "Running costs", value: "Listed separately in the proposal and paid on the practice's own accounts" },
+      ],
+      steps: [
+        "Question 1 narrows the work to one process: first replies to web enquiries, with no tax advice in any reply.",
+        "Questions 2, 3 and 8 put the form tool and the AI account in the practice's name, with the consultant invited as a user and client details kept out of prompts.",
+        "Questions 4 and 5 send any enquiry the AI is unsure about to the office manager, who approves every draft during the review period.",
+        "Questions 6 and 7 add an alert if the form connection fails, and list each running cost on one page.",
+      ],
+      result:
+        "In this example the scope fits on one page: one process, one measure, one reviewer, one list of costs and a written exit. If corrected replies stay few and the measure moves, the practice can widen the work. If not, it stops with everything still in its own name. Both outcomes are assumptions to test, not a promise.",
+    },
+    faqs: [
+      {
+        question: "What questions should I ask an AI consultant?",
+        answer:
+          "Ask what exact process will be automated and how success is measured, who owns the accounts and automations, what data the tools see, what happens when the AI is wrong, who reviews outputs, how changes and failures are handled, the monthly running costs, how you leave, what you can verify and when they say no.",
+      },
+      {
+        question: "What are red flags when hiring an AI consultant?",
+        answer:
+          "Guaranteed results or savings, vague deliverables such as \"AI transformation\", no review step before AI output reaches customers or the books, requests for admin passwords by email, and a refusal to document what was built. Any one of them is a reason to slow down and ask more questions.",
+      },
+      {
+        question: "Does AI consulting in Pasadena need someone on site?",
+        answer:
+          "Usually not, because AI automation work happens inside your software. I serve businesses in Pasadena, Los Angeles and across Los Angeles County remote-first, with calls, setup and reviews held online, and there is no office to visit. If your project truly needs someone on site, ask any consultant about that directly.",
+      },
+      {
+        question: "How can I check an AI consultant's claims?",
+        answer:
+          "Ask for things you can check yourself: a demo on a sample of your own data, published writing or a system you may try. Treat figures you cannot verify with care. A small first project with a measure agreed in advance tells you more than any claim.",
+      },
+      {
+        question: "Do these questions apply to you too?",
+        answer:
+          "Yes. I offer AI consulting and AI automation, so I have an interest in the answer: ask me all ten. The free AI audit is a 30 minute call to scope one process, and it can end with the advice that AI is not worth it for you yet.",
+      },
+    ],
+  },
 };
