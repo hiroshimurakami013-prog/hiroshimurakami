@@ -46,6 +46,10 @@ export const LOS_ANGELES: LocationDetail = {
               href: "/use-cases/ai-receptionist-vs-answering-service-vs-voicemail",
               label: "AI receptionist, answering service or voicemail",
             },
+            {
+              href: "/use-cases/ai-receptionist-for-accounting-firms",
+              label: "AI receptionist for accountants",
+            },
           ],
         },
         {
@@ -85,6 +89,10 @@ export const LOS_ANGELES: LocationDetail = {
             {
               href: "/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation",
               label: "ChatGPT vs accounting software AI vs custom automation",
+            },
+            {
+              href: "/use-cases/why-bank-reconciliation-does-not-balance",
+              label: "Why your bank reconciliation does not balance",
             },
           ],
         },

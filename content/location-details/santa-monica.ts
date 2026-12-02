@@ -36,6 +36,12 @@ export const SANTA_MONICA: LocationDetail = {
         {
           title: "Month-end without the scramble",
           text: "AI accounting keeps transactions categorised during the month, so the close is a review rather than a weekend project, and the numbers for an investor update are ready when you need them. Your accountant still signs off.",
+          links: [
+            {
+              href: "/use-cases/why-bank-reconciliation-does-not-balance",
+              label: "When the bank reconciliation will not balance",
+            },
+          ],
         },
         {
           title: "Competitor and market notes on a schedule",

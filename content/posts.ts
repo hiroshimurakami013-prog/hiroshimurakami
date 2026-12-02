@@ -509,7 +509,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-27",
-    dateModified: "2026-11-27",
+    dateModified: "2026-12-02",
     lead: "Will AI costs change your accounting software pricing? Nobody knows yet. Accounting Today reports that accounting tech vendors are paying far more for AI than a year ago, but say they do not plan to pass compute costs on to customers. One expert still expects small firms to see higher subscription bills. If you use [AI accounting](/services/ai-accounting) tools, here is what is known and what to check.",
     glance: [
       "Accounting tech vendors report dramatically higher AI costs than last year, but say they do not plan to pass compute costs on to customers.",
@@ -602,6 +602,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Will AI costs raise accounting software prices?",
+        answer:
+          "Nobody knows yet. Accounting Today reports that accounting tech vendors are paying dramatically more for AI than last year, but say they do not plan to pass compute costs on to customers. Rebecca Driscoll, founder of AI Lab for Accountants, still expects smaller firms to see higher monthly subscription costs on regular software that now has AI features.",
+      },
+      {
+        question: "Do accounting software vendors plan to pass AI costs on to customers?",
+        answer:
+          "No, not according to what they told Accounting Today. Vendors said they do not plan to pass compute costs on to customers, and that their own AI spend is not a factor when setting prices or the pace of their roadmap. They expect commoditization to push baseline compute costs toward zero, which is an expectation, not a certainty.",
+      },
+      {
+        question: "Why are AI costs rising for accounting firms?",
+        answer:
+          "Mainly because model providers changed how they charge. Accounting Today reports that AI spending at accounting firms has risen dramatically compared with last year, primarily, but not completely, because many model providers moved from subscription-based to consumption-based pricing. Philip Comerford, CFO of PKF O'Connor Davies, compared it to Netflix charging by the minutes you watched.",
+      },
+      {
+        question: "What should I check before my accounting software renews?",
+        answer:
+          "In my opinion, read your renewal terms first: the price, the notice period and any wording on price changes. Ask whether AI features are bundled or an add-on, and whether any pricing is usage based. Keep a short list of alternatives. This is my view, not a finding of Accounting Today.",
       },
     ],
     cta: {
@@ -1647,7 +1669,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-19",
-    dateModified: "2026-11-19",
+    dateModified: "2026-12-02",
     lead: "TaxDome's 2026 Accounting Client Satisfaction Report says 74% of clients who use AI have checked, or would consider checking, their accountant's work with AI. And 93% of clients want to know if their accountant uses AI on their return. So AI accounting clients are now a real group. Here is what the survey found, and what to ask your accountant.",
     glance: [
       "TaxDome says 74% of clients who use AI have checked, or would consider checking, their accountant's work with AI.",
@@ -1695,7 +1717,7 @@ export const POSTS: Post[] = [
         "This part is my opinion, not a finding of the report.",
         "Do not fear this. AI-checked work should make everyone more accurate, and openness wins trust. The best answer to a client with an AI tool is an accountant who uses AI openly and keeps a human reviewing.",
         "If you own a business, ask your accountant three questions. Do you use AI on my books? Who reviews it? How fast do you reply? Our post on [AI policy for accounting firms](/blog/accounting-firms-ai-adoption-no-policy) shows why a clear answer matters.",
-        "If you are an accountant, tell clients where you use AI. Reply fast, because replies matter more than speed of work. Use AI to stay close to the client, for example with [AI follow-ups](/services/ai-follow-ups) that keep people informed. For the books themselves, see [AI accounting](/services/ai-accounting).",
+        "If you are an accountant, tell clients where you use AI. Reply fast, because replies matter more than speed of work. In busy season, an [AI receptionist for accountants](/use-cases/ai-receptionist-for-accounting-firms) can answer the calls your team cannot take. Use AI to stay close to the client, for example with [AI follow-ups](/services/ai-follow-ups) that keep people informed. For the books themselves, see [AI accounting](/services/ai-accounting).",
       ],
     },
     forYou: [
@@ -1744,6 +1766,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do clients check their accountant's work with AI?",
+        answer:
+          "Many clients who use AI say they have, or would. TaxDome's 2026 Accounting Client Satisfaction Report says 74% of clients who use AI have checked, or would consider checking, their accountant's work with AI. CPA Practice Advisor adds that 1 in 5 clients, 20%, have already used AI to review work their accountant completed.",
+      },
+      {
+        question: "Do clients want to know if their accountant uses AI?",
+        answer:
+          "Yes. In TaxDome's survey, 93% of clients want to know if their accountant uses AI on their return. And 60% would be comfortable with a service that uses AI if a human reviews all the work. Clients who checked their accountant's work with AI are 5 times as likely to feel more confident knowing their accountant uses AI.",
+      },
+      {
+        question: "What do accounting clients care about most?",
+        answer:
+          "A quick response. In TaxDome's survey, 94% of clients say it is very or extremely important that their accountant responds quickly, against 62% for completing work faster. Among clients who have considered leaving their accountant, 52% rank slow responses in their top three reasons. TaxDome sells software to accounting firms, so read it as a vendor's view.",
+      },
+      {
+        question: "How should accountants respond to clients who check their work with AI?",
+        answer:
+          "In my opinion, use AI openly and keep a human reviewing the work. Tell clients where AI is used, and reply fast, because in the survey replies mattered more than speed of work. AI-checked work should make everyone more accurate, and openness wins trust. This is my view, not a finding of the TaxDome report.",
       },
     ],
     cta: {

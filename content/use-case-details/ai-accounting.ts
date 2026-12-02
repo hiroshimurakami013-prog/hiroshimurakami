@@ -1090,6 +1090,186 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     ],
   },
 
+  "why-bank-reconciliation-does-not-balance": {
+    seoTitle: "Why Your Bank Reconciliation Does Not Balance",
+    seoDescription:
+      "Bank reconciliation does not balance or is off by a small amount? Find the difference step by step, and see where AI helps and a person decides.",
+    lead: "When a bank reconciliation does not balance, the difference usually has an ordinary cause: a timing item such as an outstanding check or a deposit in transit, a duplicate, transposed digits, a missing fee or interest line, the wrong statement period, or a changed opening balance. Check the opening balance first, then work through the causes in order.",
+    notice:
+      "General information only, not tax or accounting advice. Agree any adjusting entry, and any change to a period you already reconciled, with your bookkeeper or accountant.",
+    leadLink: {
+      text: "If the gap comes from card processor deposits, see",
+      slug: "ai-payment-processor-payout-reconciliation",
+      label: "how to reconcile card processor payouts",
+    },
+    scope: {
+      heading: "Where AI helps and where a person decides",
+      can: [
+        "Flag likely duplicates, such as two lines with the same amount, payee and date, or a feed line imported twice",
+        "Find near-amount matches, such as a figure with two digits swapped or a deposit short by a fee",
+        "Rank the likely causes of the difference, with the lines behind each one",
+        "List outstanding checks and deposits in transit, and point out any that have been open for an unusually long time",
+      ],
+      cannot: [
+        "Accept or write off a difference nobody can explain: a person decides",
+        "Post an adjusting entry: a person approves it, with the accountant where needed",
+        "Change a period that was already reconciled: only with your accountant's agreement",
+        "Delete a line it believes is a duplicate: a person checks the source first",
+      ],
+    },
+    keyFacts: [
+      "A bank reconciliation compares the statement's ending balance, adjusted for timing items, with the cash balance in the books on the same date.",
+      "Outstanding checks and deposits in transit are timing differences: they explain a gap without being errors, and they should clear on a later statement.",
+      "A difference that divides evenly by 9 can point to transposed digits, and a difference equal to one transaction can point to a missing or duplicated line.",
+      "AI can flag likely duplicates, find near-amount matches and rank likely causes, while a person decides on anything unexplained and on every adjusting entry.",
+    ],
+    stepsHeading: "How to find the difference, step by step",
+    problem: [
+      "Picture an owner or a part-time bookkeeper at the end of the month. The bank statement says one figure, the accounting software says another, and the reconciliation screen shows a difference that will not go away. Sometimes it is large. Often it is small and irritating, a few dollars or a few cents, which feels too little to matter and too odd to ignore.",
+      "The usual reaction is to scroll up and down the register looking for that exact number. It rarely works, because the difference is often the net of two or three separate problems, and none of them equals the total. An evening goes by, and the temptation grows to post a small adjustment and move on.",
+      "A difference left unexplained does not disappear. It rolls into next month's opening balance, and by year end someone has to unpick several months to find it.",
+    ],
+    usualTools: [
+      "Accounting software shows the difference and lists cleared and uncleared lines, which is a real help. It does not say why the two figures disagree, and the bank feed can cause the problem itself, for example when one line is imported twice or a statement upload overlaps the feed.",
+      "Generic advice to recheck everything is correct but slow. Without an order of checks, people search the current month for a problem that started in an earlier period, or test every line when a simple count of lines would have pointed to the gap.",
+    ],
+    steps: [
+      {
+        title: "Confirm the account, statement and date",
+        text: "Make sure you are reconciling the right account against the right statement, with its ending date and ending balance typed exactly. A reconciliation run to the wrong date, or a balance copied from the wrong page, will not balance however long you search.",
+      },
+      {
+        title: "Check the opening balance",
+        text: "The opening balance should equal the ending balance of the last completed reconciliation. If it does not, something in an earlier period was edited, deleted or marked uncleared afterwards. Find that change first, because no work in the current month will fix it.",
+      },
+      {
+        title: "Write down the exact difference",
+        text: "Note the amount and which side is higher, the bank or the books. Then test it. Does it equal one transaction, or twice one? Does it divide evenly by 9? Is it a round figure, or a few cents? Each answer narrows the search.",
+      },
+      {
+        title: "List the timing items",
+        text: "Mark checks you wrote that the bank has not paid yet and deposits you recorded that the bank has not received yet. They are expected differences, not errors. Confirm that each one is real and recent, and that none has in fact cleared and been missed.",
+      },
+      {
+        title: "Compare counts and totals",
+        text: "Count the deposits and the withdrawals on the statement and in the reconciliation. A different count points to a missing or extra line. Then compare totals week by week, so the search shrinks to a few days instead of a whole month.",
+      },
+      {
+        title: "Work through the common causes",
+        text: "Look for duplicates, transposed digits, missing fees and interest, deposits split or merged by a payment processor, and lines posted to the wrong account. The list below says how to spot each one. AI can run these checks across every line and rank what it finds.",
+      },
+      {
+        title: "Fix the source, then reconcile again",
+        text: "Correct the entry where the mistake was made rather than forcing the reconciliation to agree. Run it again and confirm the difference is zero. If an amount still cannot be explained, stop and take it to your bookkeeper or accountant instead of booking it to a catch-all account.",
+      },
+    ],
+    causes: {
+      heading: "Common causes and how to spot each",
+      intro:
+        "A difference is often more than one cause at once. After you find one, work out what is left over and keep going.",
+      items: [
+        {
+          title: "Outstanding checks and deposits in transit",
+          text: "Payments and deposits in the books that the bank has not processed by the statement date. Spot them: they appear in the books but not on this statement, and they clear on a later one. One that never clears needs a person to follow it up.",
+        },
+        {
+          title: "Duplicates",
+          text: "The same transaction recorded twice, often a feed line that was matched and also entered by hand. Spot them: two lines with the same amount and date, or a difference that equals one transaction.",
+        },
+        {
+          title: "Transposed digits",
+          text: "Two digits swapped when an amount was typed, such as 472 entered as 427. Spot them: the difference divides evenly by 9, and one line in the books differs from its bank line by exactly that amount.",
+        },
+        {
+          title: "Missing fees or interest",
+          text: "Service charges, card fees and interest that the bank applied but nobody recorded. Spot them: read the fee and interest lines on the statement and look for each one in the books.",
+        },
+        {
+          title: "Wrong period",
+          text: "A statement date that does not match the reconciliation date, or a transaction dated in the wrong month. Spot it: lines close to the statement date that appear on one side only.",
+        },
+        {
+          title: "Split or merged deposits from a payment processor",
+          text: "Several sales paid out as one deposit, or one payout recorded as several entries. Spot them: one bank deposit that equals the sum of several book entries, or the reverse. The processor's payout report explains the grouping.",
+        },
+        {
+          title: "Posted to the wrong account",
+          text: "A transaction entered against savings, a card or another bank account instead of the account you are reconciling. Spot it: a bank line with no entry here, and an extra entry of the same amount in another account.",
+        },
+        {
+          title: "Opening balance changed",
+          text: "A transaction from a reconciled period was edited, deleted or marked uncleared. Spot it: the opening balance no longer equals last period's reconciled ending balance. Check your software's reconciliation history or audit log, if it keeps one.",
+        },
+      ],
+    },
+    outcomes: [
+      "The search follows an order instead of scrolling the register for one number.",
+      "Each difference is traced to a cause and corrected where the mistake was made.",
+      "Timing items are listed and followed up rather than carried forward for months.",
+      "No plug entries hide errors from your accountant.",
+      "Next month starts from an opening balance you can trust.",
+    ],
+    requirements: [
+      "The bank statement for the period, with its ending date and ending balance",
+      "Last period's completed reconciliation report",
+      "Access to the bank register in your accounting software",
+      "Source documents for anything in question: bills, deposit records and payout reports",
+      "A person who decides on corrections, and your accountant for anything unexplained",
+    ],
+    humanInTheLoop:
+      "AI suggests where to look and in what order, and drafts a short note for each likely cause. A person checks the source document, makes or approves every correction and decides what to do with anything unexplained. Adjusting entries, write-offs and changes to a reconciled period are agreed with your accountant and never posted by the AI.",
+    privacy:
+      "Bank statements show balances, payees and sometimes account numbers, so share them only with the people who need them. Use read-only access or exports, never share bank logins, keep account numbers out of AI notes, and ask any vendor where the data is stored, whether it trains models and how it is deleted.",
+    example: {
+      title: "A worked example: a $60.00 difference with two causes",
+      intro:
+        "The figures below are made-up assumptions chosen to show how a difference is traced. They are an illustration, not a client result.",
+      assumptions: [
+        { label: "Statement ending balance", value: "An assumed $18,420.35" },
+        { label: "Outstanding check", value: "An assumed $1,250.00, written near the end of the month" },
+        { label: "Deposit in transit", value: "An assumed $600.00, recorded on the last day of the month" },
+        { label: "Cash balance in the books", value: "An assumed $17,830.35 on the same date" },
+      ],
+      steps: [
+        "The opening balance agrees with last month's reconciled ending balance, so earlier periods are ruled out.",
+        "The two timing items are real and recent. The adjusted bank balance is $18,420.35 less $1,250.00 plus $600.00, which is $17,770.35.",
+        "The books are $60.00 higher. No single transaction is $60.00, and 60 does not divide evenly by 9, a hint that more than one cause is involved.",
+        "AI lists a $15.00 monthly service fee on the statement with no entry in the books.",
+        "That leaves $45.00, which does divide evenly by 9. AI points to a supplier payment entered as $427.00 that cleared the bank as $472.00.",
+        "The bookkeeper checks the supplier bill, corrects the payment to $472.00 and records the $15.00 fee. The reconciliation now shows a difference of zero.",
+      ],
+      result:
+        "In this made-up example the $60.00 difference came from two causes: a $15.00 bank fee nobody recorded and a $45.00 transposition. Searching for $60.00 would not have found either. The order of checks found them, and a person made both corrections.",
+    },
+    faqs: [
+      {
+        question: "Why does my bank reconciliation not balance?",
+        answer:
+          "Usually because of an ordinary cause: an outstanding check or deposit in transit not listed, a duplicate, transposed digits, a bank fee or interest not recorded, the wrong statement date, or an opening balance that changed after an earlier period was edited. Check the opening balance first, then work through the causes in order.",
+      },
+      {
+        question: "Why is my bank reconciliation off by a small amount?",
+        answer:
+          "A small difference is often a bank fee, interest or two swapped digits. Compare it with the fee and interest lines on the statement, then test whether it divides evenly by 9, which can point to a transposition. If it is a few cents, look for an amount typed with the wrong cents.",
+      },
+      {
+        question: "What does it mean if the difference divides evenly by 9?",
+        answer:
+          "It often means two digits were swapped when an amount was typed, such as 472 entered as 427, which leaves a difference of 45. It is a clue, not proof: two or more causes together can also add up to a multiple of 9, so confirm against the source document.",
+      },
+      {
+        question: "Can AI find why my bank reconciliation does not balance?",
+        answer:
+          "AI can do much of the search. It can flag likely duplicates, find amounts that nearly match, spot fees and interest missing from the books and rank the likely causes. A person still decides what to correct, approves any adjusting entry and takes anything unexplained to the accountant.",
+      },
+      {
+        question: "Should I post an adjustment to make it balance?",
+        answer:
+          "Not before you find the cause. A plug entry hides the error, and it can also hide a missing deposit or a payment that should never have been made. If an amount stays unexplained after the checks on this page, take it to your bookkeeper or accountant before anything is posted.",
+      },
+    ],
+  },
+
   "ai-expense-categorization": {
     seoTitle: "AI Expense Categorization | Hiroshi Murakami",
     seoDescription:

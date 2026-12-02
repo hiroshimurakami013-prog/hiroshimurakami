@@ -6,6 +6,7 @@ import {
   CheckCircle,
   Info,
   LockSimple,
+  MagnifyingGlass,
   UserCheck,
 } from "@phosphor-icons/react/dist/ssr";
 import { imageForUseCase } from "@/content/images";
@@ -236,6 +237,33 @@ export default async function UseCasePage({
             </ol>
           </div>
         </section>
+
+        {/* Optional list after the steps, such as common causes */}
+        {detail.causes ? (
+          <section className="block" aria-labelledby="causes-title">
+            <div className="wrap">
+              <h2 id="causes-title" className="h2 words max-w-[20ch]" data-reveal>
+                <Words text={detail.causes.heading} />
+              </h2>
+              {detail.causes.intro ? (
+                <p className="muted mt-6 max-w-[62ch]" data-reveal>
+                  {detail.causes.intro}
+                </p>
+              ) : null}
+              <ul className="check-list mt-8 max-w-[70ch]">
+                {detail.causes.items.map((c) => (
+                  <li key={c.title} data-reveal>
+                    <MagnifyingGlass size={18} weight="bold" aria-hidden="true" />
+                    <span>
+                      <strong className="text-[var(--text)]">{c.title}.</strong>{" "}
+                      {c.text}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ) : null}
 
         {/* What changes, and what is needed */}
         <section className="block" aria-label="What changes and what is needed">

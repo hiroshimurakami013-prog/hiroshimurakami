@@ -73,6 +73,11 @@ export type UseCaseDetail = {
   keyFacts?: string[];
   /** Optional heading for the steps, when they are not how the AI works. */
   stepsHeading?: string;
+  /**
+   * Optional unordered list shown after the steps, each item a title and a
+   * short text, such as common causes and how to spot each one.
+   */
+  causes?: { heading: string; intro?: string; items: UseCaseStep[] };
   /** The problem in plain business terms. */
   problem: string[];
   /** Why the usual tools and workarounds fall short. */
@@ -150,6 +155,7 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "ai-vs-rules-vs-manual-bank-reconciliation",
       "ai-year-end-bookkeeping-cleanup-checklist",
       "ai-payment-processor-payout-reconciliation",
+      "why-bank-reconciliation-does-not-balance",
     ],
   },
   {
@@ -277,6 +283,23 @@ const CARDS: Omit<UseCase, "detail">[] = [
       "ai-vs-rules-vs-manual-bank-reconciliation",
       "ai-transaction-matching-for-quickbooks",
       "ai-month-end-close-checklist",
+      "why-bank-reconciliation-does-not-balance",
+    ],
+  },
+  {
+    slug: "why-bank-reconciliation-does-not-balance",
+    service: "ai-accounting",
+    title: "Why your bank reconciliation does not balance",
+    summary:
+      "A troubleshooting guide for owners and bookkeepers: how to find the difference step by step, the common causes and how to spot each, and where AI helps and a person decides.",
+    relatedService: "custom-crm-and-workflows",
+    locations: ["los-angeles", "santa-monica", "pasadena", "glendale"],
+    seeAlso: [
+      "automated-bank-reconciliation",
+      "ai-payment-processor-payout-reconciliation",
+      "ai-vs-rules-vs-manual-bank-reconciliation",
+      "ai-reconciliation-tool-evaluation-checklist",
+      "bank-reconciliation-for-a-10-person-firm",
     ],
   },
   {

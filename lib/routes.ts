@@ -103,8 +103,17 @@ const growthPages10 = new Set([
   "/use-cases/questions-to-ask-before-hiring-an-ai-consultant",
   "/locations/pasadena",
 ]);
+// Batch 11 dates only the new page. Los Angeles, Santa Monica and the two use
+// cases that only gained a link keep their dates. The AI costs post and the
+// TaxDome post ("Quick answers", and a link on the TaxDome post) take
+// 2026-12-02 from their own dateModified below.
+const GROWTH_BATCH_11 = "2026-12-02";
+const growthPages11 = new Set([
+  "/use-cases/why-bank-reconciliation-does-not-balance",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages11, GROWTH_BATCH_11],
   [growthPages10, GROWTH_BATCH_10],
   [growthPages9, GROWTH_BATCH_9],
   [growthPages8, GROWTH_BATCH_8],
