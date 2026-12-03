@@ -65,7 +65,47 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     seoTitle: "AI Bank Reconciliation and Matching | Hiroshi Murakami",
     seoDescription:
       "AI bank reconciliation explained: transaction matching of bank lines to invoices, receipts and payouts every day, with a short exception list for a person.",
-    lead: "AI bank reconciliation matches each bank and card line to the invoice, bill, receipt or payout it belongs to, weighing amounts, dates, references and your past decisions, and leaves only the uncertain lines for a person to approve. Run every day instead of at month end, it turns reconciliation from a backlog that eats the first days of the month into a short exception list.",
+    lead: "AI bank reconciliation means AI does the matching: each bank and card line is paired with the invoice, bill, receipt or payout it belongs to, using amounts, dates, references and your past decisions, and only the uncertain lines go to a person to approve. Run every day, it turns a month-end backlog into a short exception list.",
+    guides: {
+      heading: "Which reconciliation guide should you read?",
+      items: [
+        {
+          slug: "why-bank-reconciliation-does-not-balance",
+          readIf:
+            "Read this if your reconciliation is off by an amount you cannot explain and you want the common causes and the order to check them in.",
+        },
+        {
+          slug: "ai-payment-processor-payout-reconciliation",
+          readIf:
+            "Read this if the deposits from your card processor never equal your sales report and you need to split each payout into sales, fees, refunds and holds.",
+        },
+        {
+          slug: "ai-transaction-matching-for-quickbooks",
+          readIf:
+            "Read this if you use QuickBooks Online and its bank rules cannot place lines such as bundled payouts and combined payments.",
+        },
+        {
+          slug: "bank-reconciliation-for-a-10-person-firm",
+          readIf:
+            "Read this if you run a small firm without a full-time bookkeeper and want a worked example of daily AI matching with one person reviewing the exceptions each week.",
+        },
+        {
+          slug: "ai-vs-rules-vs-manual-bank-reconciliation",
+          readIf:
+            "Read this if you are not sure you need AI at all and want a fair comparison of manual, rules and AI matching, including when not to use AI.",
+        },
+        {
+          slug: "ai-reconciliation-tool-evaluation-checklist",
+          readIf:
+            "Read this if you are choosing an AI reconciliation tool and want questions to ask a vendor and a way to test it on a month you already closed.",
+        },
+        {
+          slug: "ai-year-end-bookkeeping-cleanup-checklist",
+          readIf:
+            "Read this if it is December or January and you want every account reconciled to the last day of the year before the books go to your tax preparer.",
+        },
+      ],
+    },
     keyFacts: [
       "AI bank reconciliation matches bank and card lines to invoices, bills, receipts and payouts, and sends the lines it cannot match to a person.",
       "Transaction matching using AI compares the amount, date, reference, payer name and past matching decisions for each transaction.",

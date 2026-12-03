@@ -2,6 +2,17 @@
 
 What was changed for organic growth, when, and why. Newest first. Use it to compare Search Console data before and after each batch.
 
+## 2026-12-03: refresh two pages for people, no new page
+
+Why: Google's guide on generative AI search (see "Content pace and Google guidance (Dec 2026)" at the end of this file) asks for useful, non-commodity content and warns against separate pages for query variations. The site already has 41 use cases, seven of them about bank reconciliation, so this batch strengthens existing pages instead of adding one. Search Console: "ai bank reconciliation" at position 94 on `/use-cases/automated-bank-reconciliation`, "ai receptionist for accountants" at 55 and "ai receptionist for accounting firms" at 24 on `/use-cases/ai-receptionist-for-accounting-firms`.
+
+- **`/use-cases/automated-bank-reconciliation`** (pillar): the lead now answers "what is AI bank reconciliation" in 55 words (was about 65), with the same facts. New section "Which reconciliation guide should you read?" after the hero, listing the seven sibling pages (does not balance, card processor payouts, QuickBooks matching, 10 person firm, AI vs rules vs manual, tool evaluation checklist, year-end cleanup), each with one "Read this if ..." sentence written only from what that page already says. The rest of the page is unchanged, including `seeAlso`, so "Keep reading" still lists them too.
+- **Template**: optional `guides` on a use case (`heading`, `items: { slug, readIf }[]`), rendered by `app/components/guide-list.tsx` as its own section after the hero, in the existing `nf-links` link style. An unknown slug fails the build. Only the pillar page uses it; other pages are unchanged.
+- **`/use-cases/ai-receptionist-for-accounting-firms`**: new section "How calls are sorted, and what the caller hears" (through the existing optional `causes` list, after the steps): document drop-off, appointment request, status question, new client enquiry and anything needing a person, each saying what the caller hears. Its intro says the AI never gives tax advice and never says whether a return has been prepared, filed or accepted. Two new FAQs: whether it can tell a caller where their return is (no, the question goes to the accountant), and how it handles a caller who is upset (polite, no promises on fees, refunds or timing, offers a person, flags the message). No deadlines, thresholds, prices or results. Nothing repeated from the buyer checklist or the answering service comparison.
+- **Dates**: only the two refreshed pages take 2026-12-03 (`GROWTH_BATCH_12`). The seven guide pages keep their dates.
+- **Watch**: position for "ai bank reconciliation" and "ai in bank reconciliation" (94), clicks from the pillar to the guide pages (Clarity), and "ai receptionist for accountants" (55) and "ai receptionist for accounting firms" (24).
+- No new page, no new JSON-LD types (the FAQs use the existing FAQPage builder). Indexing logic and `lib/site.ts` were not touched.
+
 ## 2026-12-02: why a bank reconciliation does not balance, quick answers on two posts
 
 Why: Search Console (7 days) shows "ai bank reconciliation" (9 impressions, position 94), "ai in bank reconciliation" (6, position 94), "ai receptionist for accountants" (14, position 40) and "ai automation for small business los angeles" (8, position 76). `/blog/deloitte-wa-suspended-ai-report-errors` has 7 impressions at position 8, `/blog/ai-costs-accounting-software-pricing` 1 at position 4 and `/blog/clients-check-accountants-with-ai` 2 at position 6; the last two had no FAQ.
@@ -190,3 +201,15 @@ They appear on the use cases hub and their service page automatically, and are l
 ### What to watch
 - Search Console, 4 to 8 weeks after deploying: impressions and position for the six target queries and the new use case URLs; whether the calculator gets impressions for "bookkeeping automation savings" style queries.
 - Request indexing for the six new use cases and the calculator after deploying, and submit the sitemap again.
+
+## Content pace and Google guidance (Dec 2026)
+
+Source: Google Search Central, guide on optimizing for generative AI search, https://developers.google.com/search/docs/fundamentals/ai-optimization-guide . In short: make useful, non-commodity content for people; do not create separate pages for every variation of a query (that counts as scaled content abuse); there is no need to chunk content or rewrite it just for AI; Google ignores llms.txt.
+
+Rules from 2026-12-03:
+
+- **Pause new use case pages** until at least the December core update has settled.
+- **After that, at most 2 new pages a week**, and only for a genuinely distinct topic that no existing page covers.
+- **Prefer refreshing and consolidating**: improve an existing page, or merge two that overlap, before adding one.
+- **Never create pages for query variations.** A new wording of a query someone already ranks for belongs on the existing page (a sentence, a FAQ or a section), not on a new URL.
+- **llms.txt**: keep `/llms.txt` and `/llms-full.txt` as they are (they are generated and cost nothing to keep), but spend no more effort on them.

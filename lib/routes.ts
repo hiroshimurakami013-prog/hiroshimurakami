@@ -111,8 +111,19 @@ const GROWTH_BATCH_11 = "2026-12-02";
 const growthPages11 = new Set([
   "/use-cases/why-bank-reconciliation-does-not-balance",
 ]);
+// Batch 12 adds no page. It refreshes two existing pages for people: the bank
+// reconciliation pillar (shorter answer-first lead, "Which reconciliation
+// guide should you read?") and the accounting firm receptionist (how calls
+// are sorted, two FAQs). The seven pages listed in that guide keep their
+// dates, because their own copy did not change.
+const GROWTH_BATCH_12 = "2026-12-03";
+const growthPages12 = new Set([
+  "/use-cases/automated-bank-reconciliation",
+  "/use-cases/ai-receptionist-for-accounting-firms",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages12, GROWTH_BATCH_12],
   [growthPages11, GROWTH_BATCH_11],
   [growthPages10, GROWTH_BATCH_10],
   [growthPages9, GROWTH_BATCH_9],

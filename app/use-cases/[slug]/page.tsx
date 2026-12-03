@@ -20,6 +20,7 @@ import AreaBand from "../../components/area-band";
 import Breadcrumbs, { type Crumb } from "../../components/breadcrumbs";
 import { ClosingCta, PrimaryCta } from "../../components/cta";
 import FaqSection from "../../components/faq-section";
+import GuideList from "../../components/guide-list";
 import JsonLd from "../../components/json-ld";
 import KeyFacts from "../../components/key-facts";
 import LastUpdated from "../../components/last-updated";
@@ -188,6 +189,9 @@ export default async function UseCasePage({
             />
           </div>
         </section>
+
+        {/* Optional reading guide to the sibling pages, on a pillar page */}
+        <GuideList guides={detail.guides} from={useCase.slug} />
 
         {/* The problem, and why the usual tools fall short */}
         <section className="block" aria-label="The problem">

@@ -219,6 +219,33 @@ export const AI_RECEPTIONIST_DETAILS: Record<string, UseCaseDetail> = {
         text: "The firm reads call summaries in the first weeks and adjusts the approved answers before the busiest part of the season.",
       },
     ],
+    causes: {
+      heading: "How calls are sorted, and what the caller hears",
+      intro:
+        "Each call is sorted into one of five kinds. What the caller hears comes only from the answers your firm approved. The AI never gives tax advice and never says whether a return has been prepared, filed or accepted.",
+      items: [
+        {
+          title: "Document drop-off",
+          text: "The caller hears your approved instructions: where and when to bring paper documents, and how to upload them to the portal instead. If they ask whether something arrived, the AI confirms it only through a safe connection to your software and after checking who is calling. Otherwise the question goes to the team.",
+        },
+        {
+          title: "Appointment request",
+          text: "The caller is offered times from the right accountant's calendar, within your booking rules, and hears the booked time read back before the call ends. Bookings your rules do not cover become a request for a person to confirm.",
+        },
+        {
+          title: "Status question",
+          text: "A caller asking whether their return is ready hears that the AI cannot see or state the status of a return, and that their accountant will reply. The AI confirms who is calling and puts the question, with a short summary, in that accountant's queue.",
+        },
+        {
+          title: "New client enquiry",
+          text: "The caller hears, in your words, whether the firm is taking new clients and which services it offers. The AI takes their name, number, the kind of work they need and a good time to call, and sends it to whoever takes on new clients. It quotes a fee only if you approved that answer.",
+        },
+        {
+          title: "Anything needing a person",
+          text: "Questions about deductions, notices, amounts owed or filing positions, complaints, and any caller who asks for a person. The caller hears plainly that a member of the team will handle it. The call is transferred where you allow transfers, or taken as a message, and anything urgent, such as a notice with a deadline, is flagged at once.",
+        },
+      ],
+    },
     outcomes: [
       "Fewer interruptions for the people preparing returns.",
       "Clients get a helpful answer or a booked meeting instead of voicemail.",
@@ -265,6 +292,16 @@ export const AI_RECEPTIONIST_DETAILS: Record<string, UseCaseDetail> = {
         question: "Can it tell clients whether we received their documents?",
         answer:
           "Only if your practice or portal software allows a safe connection, and only after confirming who is calling. Otherwise it takes the question and passes it on.",
+      },
+      {
+        question: "Can the AI receptionist tell a caller where their return is?",
+        answer:
+          "No. It never says whether a return has been prepared, filed or accepted, because only the firm can confirm that. It confirms who is calling, takes the question and sends a summary to the accountant handling the return, so the answer comes from a person. If you approve the wording, it can say when the firm usually returns calls.",
+      },
+      {
+        question: "How does it handle a caller who is upset?",
+        answer:
+          "It stays polite, does not argue and makes no promises about fees, refunds or timing. It acknowledges the problem in a sentence, offers a person, and either transfers the call where you allow transfers or takes a message flagged for the person you name, so a complaint does not wait in the general queue.",
       },
       {
         question: "Can we use it only during tax season?",

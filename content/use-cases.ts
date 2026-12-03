@@ -78,6 +78,12 @@ export type UseCaseDetail = {
    * short text, such as common causes and how to spot each one.
    */
   causes?: { heading: string; intro?: string; items: UseCaseStep[] };
+  /**
+   * Optional reading guide on a pillar page: its sibling use cases, each with
+   * one plain "Read this if ..." sentence taken from what that page says.
+   * Rendered as its own section after the hero. Every slug must exist.
+   */
+  guides?: { heading: string; items: { slug: string; readIf: string }[] };
   /** The problem in plain business terms. */
   problem: string[];
   /** Why the usual tools and workarounds fall short. */
