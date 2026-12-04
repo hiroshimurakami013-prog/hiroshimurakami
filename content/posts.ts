@@ -92,6 +92,131 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "ai-accounting-benchmark-c-plus-to-b-minus",
+    title: "AI accounting accuracy: from a C+ to a B-, still not perfect.",
+    seoTitle: "AI Accounting Accuracy: From C+ to B- in One Year",
+    description:
+      "AI accounting accuracy rose from a C+ to a B- this year, per Accounting Today. The best model still scores 91.1%. What it means for your books.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-04",
+    lead: "AI accounting accuracy is getting better. Accounting Today reports that generalist AI models have gone from a C+ in accounting near the start of the year to a B- toward the end. That is just the class average. The grades come from the DualEntry Accounting AI Benchmark. Better is not perfect.",
+    glance: [
+      "Generalist AI models went from a C+ to a B- in accounting over the year, as a class average.",
+      "In DualEntry's current round the best model scores 91.1% accuracy, so some tasks still fail.",
+      "A far cheaper model can score close to a costly one, so the checks around it matter more than the price.",
+    ],
+    sections: [
+      {
+        id: "ai-accounting-accuracy-what-the-benchmark-found",
+        title: "AI accounting accuracy: what the benchmark found",
+        paragraphs: [
+          "Accounting Today (Chris Gaetano, Dec. 1, 2026) says generalist AI models have gone from a C+ in accounting near the beginning of the year to a B- toward the end, though this is just the class average.",
+          "The grades rest on DualEntry's benchmark. DualEntry is an AI-focused accounting ERP provider. Its public page tests models on 101 synthetic tasks across eight areas: transaction classification, journal entries, accounts payable, accounts receivable, bank reconciliation, financial reporting, month-end close and accounting knowledge. Every model gets the same books, instructions and tools, with no customer data. Grading is deterministic, so no AI model judges another. A score of 0.8 or higher on a task counts as a pass.",
+          "An earlier round looked weaker. Accounting Today reported a best of 77.3%. In a CFO.com guest post, DualEntry's CFO Woosung Chun said the best model scored 79.2% and that \"the best model in the world gets one in five accounting tasks wrong\".",
+        ],
+      },
+      {
+        id: "can-ai-do-bookkeeping-the-current-scores",
+        title: "Can AI do bookkeeping? The current scores",
+        paragraphs: [
+          "In the current round, Gemini 4 Argon leads at 91.1% accuracy, with 86.1% consistency, meaning tasks passed in all three runs. Gemini 4 Carbon, open model GLM-5.3 Flash and Grok 4.7 are at 88.1%. Kimi K3.1 Pro scores 86.1% and Claude Fable 5.1 85.1%.",
+          "Grok 4.7 ties for second on accuracy, yet passes only 74.3% of tasks in all three runs.",
+          "The kind of task matters too. Transaction classification is generally the strongest area. Month-end close and accounts receivable remain challenging for several models. Bank reconciliation ranges from Carbon's 66.7% to Kimi K3.1 Pro's 100%.",
+        ],
+      },
+      {
+        id: "price-hard-tasks-and-a-fair-warning",
+        title: "Price, hard tasks and a fair warning",
+        paragraphs: [
+          "DeepSeek V4.1 Flash scores 84.2% at $0.003 per task. Claude Fable 5.1 scores 85.1% at $1.18 per task. That is roughly 400 times the cost for under one point more.",
+          "Hard tasks (28 of the 101) are tougher. Gemini 4 Carbon leads there at 89.3%. Claude Opus 5.5 and Mistral Large 4 drop from 94.6% on easy cases to 64.3% on hard ones, a 30.3 point decline.",
+          "One caveat, stated plainly. DualEntry sells AI accounting software and runs the benchmark itself, and the tasks are synthetic. Treat it as a signal, not a guarantee. Its CFO advises asking vendors for task-level accuracy, and using validation layers, review workflows and controls between AI output and the books.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "So, can AI do bookkeeping? It can draft it. Do not leave it alone. A top score of 91.1% is good, and some tasks still fail.",
+        "The price result is the part I like most. A cheap model scored close to an expensive one. Put your effort into the checks, not the price tag. Our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) shows why review matters.",
+        "Start with drafts and keep a person on the review step. A plan for [bank reconciliation](/use-cases/automated-bank-reconciliation) and a [month-end close checklist](/use-cases/ai-month-end-close-checklist) are good places to begin.",
+      ],
+    },
+    forYou: [
+      "Use AI to draft, and have a person approve before anything reaches the books.",
+      "Ask vendors for task-level accuracy, not one headline score.",
+      "Review bank reconciliation and month-end close extra closely.",
+      "Test any tool on your own work before you trust it. Want help? See [AI accounting](/services/ai-accounting).",
+    ],
+    source: {
+      publisher: "Accounting Today, DualEntry and CFO.com",
+      title: "Generalist AI goes from C+ to B- in accounting",
+      note: "Accounting Today (Chris Gaetano), Dec. 1, 2026, plus DualEntry's public benchmark page and a CFO.com guest post by DualEntry's CFO. DualEntry sells AI accounting software and runs the benchmark itself.",
+      links: [
+        {
+          href: "https://www.accountingtoday.com/news/generalist-ai-goes-from-c-to-b-in-accounting",
+          label: "Read the Accounting Today report",
+        },
+        {
+          href: "https://www.dualentry.com/accounting-ai-benchmark",
+          label: "See the DualEntry 2026 Accounting AI Benchmark",
+        },
+        {
+          href: "https://www.cfo.com/news/the-best-ai-model-still-fails-1-in-5-accounting-tasks-Claude-Opus-OpenAI-GPT/818100/",
+          label: "Read the CFO.com guest post",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog/ai-costs-accounting-software-pricing",
+        label: "AI costs and accounting software pricing",
+        text: "A post: how AI is changing what accounting software costs.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Want AI in your books with a review step built in?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at one job, how accurate it needs to be, and who approves the result. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-accounting-benchmark-c-plus-to-b-minus-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A small business owner reviewing a graded accounting report at night, with a faint ember glow of AI beside the paperwork.",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "can-ai-do-bookkeeping-the-current-scores",
+        image: {
+          src: "/images/blog/ai-accounting-benchmark-c-plus-to-b-minus-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "A person checking AI-prepared bookkeeping entries line by line on a laptop in a dim office.",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "irs-advisory-council-ai-guidance-tax-preparers",
     title: "IRS AI guidance for tax preparers: the council wants more.",
     seoTitle: "IRS AI Guidance for Tax Preparers: What the Council Said",
