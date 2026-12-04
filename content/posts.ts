@@ -100,6 +100,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
     lead: "An AI financial estimates audit is now normal. BDO's 2026 Audit Innovation Survey found that 99% of surveyed finance leaders use AI to inform at least one financial estimate their external auditor reviews. Only 49% can fully document and explain all of it. The firms are large, but every business may hear the question: how did you get this number?",
     glance: [
       "99% of surveyed finance leaders use AI to generate or inform at least one estimate their auditor reviews.",
@@ -191,6 +192,28 @@ export const POSTS: Post[] = [
         text: "Every post on the blog, newest first.",
       },
     ],
+    faqs: [
+      {
+        question: "How many companies use AI in financial estimates their auditor reviews?",
+        answer:
+          "Almost all of those surveyed. BDO's 2026 Audit Innovation Survey of 200 senior finance leaders at U.S. companies with revenues from $250 million to $10 billion found that 99% use AI to generate or inform at least one financial estimate or judgment reviewed by their external auditor. The most common uses are cash flow or earnings forecasts (62%), tax provisions or deferred tax calculations (55%) and fair value measurements (54%).",
+      },
+      {
+        question: "Can companies explain their AI-assisted estimates to auditors?",
+        answer:
+          "Only about half can fully. In BDO's survey, 49% say they have the documentation and processes to explain and substantiate all AI-assisted outputs, and another 46% can explain most outputs but still have gaps. BDO says that using AI in significant estimates without being able to fully support them can bring new risks into the audit, and auditors may need more effort on AI-related risks.",
+      },
+      {
+        question: "Does the BDO survey apply to small businesses?",
+        answer:
+          "Not directly. It is a self-reported survey of companies with $250 million to $10 billion in revenue, run by an audit firm, so it is a signal for small businesses, not a measure of them. In my opinion the question it raises still reaches anyone: a lender, an investor, a buyer or the IRS can ask where a forecast, a tax number or a valuation came from.",
+      },
+      {
+        question: "What should a small business keep when AI helps with a number?",
+        answer:
+          "In my opinion, a simple paper trail, with one page per estimate. Write down the inputs, the AI tool used, what the AI produced, what a person checked, who reviewed it and what changed. Save the data you gave it, and the date. Then ask your accountant how they want it kept. This is my view, not a finding of BDO.",
+      },
+    ],
     cta: {
       title: "Want a simple paper trail for AI in your numbers?",
       text: "Book a free 30 minute call or send me a message on Instagram. We can look at one estimate, what the AI does, and who checks it. No obligation.",
@@ -224,6 +247,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
     lead: "AI accounting accuracy is getting better. Accounting Today reports that generalist AI models have gone from a C+ in accounting near the start of the year to a B- toward the end. That is just the class average. The grades come from the DualEntry Accounting AI Benchmark. Better is not perfect.",
     glance: [
       "Generalist AI models went from a C+ to a B- in accounting over the year, as a class average.",
@@ -271,7 +295,7 @@ export const POSTS: Post[] = [
     },
     forYou: [
       "Use AI to draft, and have a person approve before anything reaches the books.",
-      "Ask vendors for task-level accuracy, not one headline score.",
+      "Ask vendors for task-level accuracy, not one headline score, as in [this checklist](/use-cases/ai-reconciliation-tool-evaluation-checklist).",
       "Review bank reconciliation and month-end close extra closely.",
       "Test any tool on your own work before you trust it. Want help? See [AI accounting](/services/ai-accounting).",
     ],
@@ -316,6 +340,28 @@ export const POSTS: Post[] = [
         text: "Every post on the blog, newest first.",
       },
     ],
+    faqs: [
+      {
+        question: "How accurate is AI at accounting?",
+        answer:
+          "Better, but not perfect. Accounting Today reports that generalist AI models went from a C+ in accounting near the start of the year to a B- toward the end, as a class average. In the current round of the DualEntry Accounting AI Benchmark, the best model, Gemini 4 Argon, scores 91.1% accuracy, so some tasks still fail.",
+      },
+      {
+        question: "How does the DualEntry benchmark test AI?",
+        answer:
+          "It tests models on 101 synthetic tasks across eight areas, from transaction classification and journal entries to bank reconciliation and month-end close. Every model gets the same books, instructions and tools, with no customer data. Grading is deterministic, so no AI model judges another, and a score of 0.8 or higher on a task counts as a pass. DualEntry sells AI accounting software and runs the benchmark itself.",
+      },
+      {
+        question: "Which accounting tasks are hardest for AI?",
+        answer:
+          "Month-end close and accounts receivable remain challenging for several models, while transaction classification is generally the strongest area. Bank reconciliation varies widely, from 66.7% for Gemini 4 Carbon to 100% for Kimi K3.1 Pro. On hard tasks, 28 of the 101, Claude Opus 5.5 and Mistral Large 4 drop from 94.6% on easy cases to 64.3%.",
+      },
+      {
+        question: "Does a more expensive AI model do better bookkeeping?",
+        answer:
+          "Not by much in this benchmark. DeepSeek V4.1 Flash scores 84.2% at $0.003 per task, and Claude Fable 5.1 scores 85.1% at $1.18 per task, roughly 400 times the cost for under one point more. In my opinion, put your effort into the checks and a person reviewing the output, not the price tag. That part is my view, not a finding of DualEntry.",
+      },
+    ],
     cta: {
       title: "Want AI in your books with a review step built in?",
       text: "Book a free 30 minute call or send me a message on Instagram. We can look at one job, how accurate it needs to be, and who approves the result. No obligation.",
@@ -349,6 +395,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
+    dateModified: "2026-12-04",
     lead: "The IRS Advisory Council, called IRSAC, says IRS AI guidance for tax preparers needs a rethink. In its annual report, released Wednesday, Nov. 18, 2026, it told the IRS to revisit and expand its AI guidance for tax practitioners, and to close a gap on AI vendors and data security. These are recommendations, not new rules. This is not legal advice.",
     glance: [
       "IRSAC recommended that the IRS revisit and expand its AI guidance, and extend it to all PTIN holders.",
@@ -438,6 +485,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What did the IRS Advisory Council say about AI?",
+        answer:
+          "In its annual report, released Nov. 18, 2026, IRSAC recommended that the IRS revisit and expand its guidance on AI use by tax practitioners, because existing standards \"were not developed with modern AI-assisted tools and workflows in mind\". It also asked the IRS to seek comments on OPR's guidance from this year, reissue it, and extend AI guidance to all PTIN holders.",
+      },
+      {
+        question: "What is the AI vendor and data security gap?",
+        answer:
+          "IRSAC warned that taxpayers and preparers may not fully understand how an AI provider receives, stores, uses or retains information submitted to the system. It said this creates a gap in the IRS's model security guidance on vendor selection, data handling, access controls, retention and other risks specific to AI-enabled systems. The AI items were among 33 proposals in the report.",
+      },
+      {
+        question: "Are these new IRS rules for tax preparers?",
+        answer:
+          "No. They are advisory recommendations, and there is no evidence yet that the IRS has acted on them. The guidance that exists is OPR Issue Number 2026-19 from June 2026, which says practitioners cannot rely solely on AI and that human review is essential. OPR's director, speaking in a personal capacity, said more AI guidance is expected. This is not legal advice.",
+      },
+      {
+        question: "What should I ask my tax preparer about AI?",
+        answer:
+          "In my opinion, ask which AI tools touch your records, where the data goes and who reviews the output. A clear answer is a good sign. If you use AI yourself, do not paste a full tax return into a public AI tool, given the confidentiality concerns raised at the AICPA session. This is my view, not legal advice.",
       },
     ],
     cta: {

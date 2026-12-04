@@ -103,6 +103,54 @@ export const PASADENA: LocationDetail = {
         },
       ],
     },
+    {
+      kind: "points",
+      heading: "What the first 30 days of an AI project look like for a Pasadena firm",
+      intro:
+        "This is a typical plan, not a promise, and it predicts no result. Scattered documents, software without a reliable connection or a reviewer buried in a filing deadline can stretch any step. What it does show is the order of decisions, so a partner or practice manager knows what they are agreeing to and when they can stop.",
+      points: [
+        {
+          title: "Days 1 to 3: the free audit call",
+          text: "A 30 minute video call about where the repeated questions and tasks land today, which systems hold the information and what must stay with a professional. The call ends with one or two candidate tasks, or with a plain no if none is worth building yet.",
+        },
+        {
+          title: "Week 1: one narrow task and its sources",
+          text: "We pick a single task with a clear edge, such as answering staff questions about the firm's own intake procedure, and list exactly which folders, templates or exports the AI may read. Everything else stays out. We also agree who will judge the answers, because that person matters more than the tool.",
+        },
+        {
+          title: "Weeks 2 and 3: build and test with sample answers",
+          text: "I build a first version on those sources only. The people who know the subject then mark a set of realistic sample questions or transactions as right, wrong or unclear. Each wrong or unclear answer leads to a fix in the sources, the instructions or the scope, and the round repeats until the reviewer is comfortable, even if that takes longer than two weeks.",
+        },
+        {
+          title: "Week 4: a limited launch with a named reviewer",
+          text: "It goes live for a small group or a single client file, not the whole firm. One named reviewer checks the output on an agreed schedule and can switch it off. Wider use comes only when that reviewer says so, and if testing showed the task is a poor fit, the project stops there.",
+        },
+      ],
+    },
+    {
+      kind: "points",
+      heading: "Data handling checklist before you share anything with an AI tool",
+      intro:
+        "Go through this list with whoever owns confidentiality at your firm or practice before a single document is connected. It is practical housekeeping, not legal advice, and it does not replace your professional rules, your engagement terms or your own counsel.",
+      points: [
+        {
+          title: "Decide what stays out",
+          text: "Privileged client files, patient details and anything under an NDA or a confidentiality clause stay out of a first project. It rarely needs them. Start with material that would cause little harm if the wrong colleague saw it: procedures, templates, checklists and office information.",
+        },
+        {
+          title: "Match access to roles",
+          text: "The assistant should show each person only what that person could already open. Set access by role, for example partners, staff, front desk and bookkeeping, in the AI tool and in the connected folders, then test it by signing in as a junior user before launch.",
+        },
+        {
+          title: "Keep a log and decide who reads it",
+          text: "Record who asked what, which sources the answer used and what the AI returned. Agree who reviews that log, how often and how long it is kept, so a question from a client, a patient or an auditor can be answered months later.",
+        },
+        {
+          title: "Know how to leave before you start",
+          text: "Write down where your data will live, how to export it, how to delete it from the tool and who holds the logins. The accounts should belong to the firm, so turning the AI off never means losing your documents or your history.",
+        },
+      ],
+    },
   ],
   serviceOrder: [
     "ai-agents",
@@ -171,6 +219,16 @@ export const PASADENA: LocationDetail = {
       question: "Our firm uses specialist practice management software. Will this work with it?",
       answer:
         "It depends on whether the software has an official connection or a reliable export. Many do. We check during the free audit and say plainly if it does not, before anything is built.",
+    },
+    {
+      question: "How long does a first AI project take?",
+      answer:
+        "A typical plan runs about 30 days from the free audit call to a limited launch: a week to choose one narrow task and its sources, two to three weeks to build and test with your reviewers, then a small launch. That is a plan, not a promise. Scattered documents, software without a reliable connection or a busy season can stretch it, and some tasks turn out not to be worth automating.",
+    },
+    {
+      question: "Do you meet in person in Pasadena?",
+      answer:
+        "No. The work is remote-first, and every meeting, from the free audit call to testing sessions and reviews, happens online by video. There is no Pasadena office and no in-person visit, so nobody at your firm or practice has to block out travel time.",
     },
   ],
   neighbours: ["glendale", "burbank", "los-angeles"],

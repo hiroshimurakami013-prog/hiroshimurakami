@@ -121,8 +121,14 @@ const growthPages12 = new Set([
   "/use-cases/automated-bank-reconciliation",
   "/use-cases/ai-receptionist-for-accounting-firms",
 ]);
+// Batch 13 adds no page. It refreshes /locations/pasadena with a typical first
+// 30 days plan, a data handling checklist and two FAQs. The BDO, DualEntry and
+// IRSAC posts ("Quick answers") take 2026-12-04 from their own dateModified.
+const GROWTH_BATCH_13 = "2026-12-04";
+const growthPages13 = new Set(["/locations/pasadena"]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages13, GROWTH_BATCH_13],
   [growthPages12, GROWTH_BATCH_12],
   [growthPages11, GROWTH_BATCH_11],
   [growthPages10, GROWTH_BATCH_10],
