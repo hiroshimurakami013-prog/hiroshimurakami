@@ -92,6 +92,130 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "ai-estimates-audit-evidence-bdo-survey",
+    title: "AI financial estimates audit: 99% use AI, only 49% can fully explain it.",
+    seoTitle: "AI Financial Estimates Audit: BDO Survey Findings",
+    description:
+      "AI financial estimates audit: BDO finds 99% of finance leaders use AI in estimates auditors review, but only 49% can fully document it. What to keep.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-04",
+    lead: "An AI financial estimates audit is now normal. BDO's 2026 Audit Innovation Survey found that 99% of surveyed finance leaders use AI to inform at least one financial estimate their external auditor reviews. Only 49% can fully document and explain all of it. The firms are large, but every business may hear the question: how did you get this number?",
+    glance: [
+      "99% of surveyed finance leaders use AI to generate or inform at least one estimate their auditor reviews.",
+      "Only 49% say they can explain and substantiate all AI-assisted outputs. Another 46% can explain most, with gaps.",
+      "The survey covers companies with $250 million to $10 billion in revenue, so read it as a signal for small businesses, not a measure of them.",
+    ],
+    sections: [
+      {
+        id: "ai-financial-estimates-audit-what-bdo-found",
+        title: "AI financial estimates audit: what BDO found",
+        paragraphs: [
+          "BDO USA released its third annual Audit Innovation Survey on Nov. 4, 2026. According to a Corporate Compliance Insights summary, it polled 200 senior finance leaders at U.S. companies with revenues from $250 million to $10 billion. Accounting Today covered it on Dec. 1, 2026 under \"AI becoming pervasive in audit\".",
+          "The headline number: 99% say their organization uses AI to generate or inform at least one financial estimate or judgment reviewed by its external auditor.",
+          "The most common uses are cash flow or earnings forecasts (62%), tax provisions or deferred tax calculations (55%), and fair value measurements or asset valuations (54%). Also credit loss allowances (50%), liability estimates (47%), revenue recognition judgments (46%) and impairment assessments (42%).",
+        ],
+      },
+      {
+        id: "ai-documentation-for-auditors-the-supportability-gap",
+        title: "AI documentation for auditors: the supportability gap",
+        paragraphs: [
+          "Only 49% say they have the documentation and processes to explain and substantiate all AI-assisted outputs. Another 46% can explain most outputs but still have gaps.",
+          "BDO says that when companies use AI in significant estimates without being able to fully support them, new risks can enter the audit. Auditors may need more effort on AI-related risks.",
+          "Ambition is moving fast. 55% report a defined finance and accounting AI roadmap with formal investment commitments and milestones. 17% say their AI ambitions are advancing faster than the data infrastructure and governance needed to support them. And 47% are already piloting or deploying agentic AI in finance, while 46% are evaluating it.",
+        ],
+      },
+      {
+        id: "what-leaders-expect-from-auditors",
+        title: "What leaders expect from auditors",
+        paragraphs: [
+          "65% expect their auditors' use of AI to deliver more rigorous audits. Yet 86% worry that overreliance on AI could reduce human judgment in the audit. On continuous auditing, only 6% say their organization is ready today.",
+          "A fair caveat: this is a self-reported survey of large and mid-sized companies, run by an audit firm. It is a signal for small businesses, not a measure.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "You do not need $250 million in revenue to be asked for your working. A lender, an investor, a buyer or the IRS can ask where a forecast, a tax number or a valuation came from. If AI helped, you should be able to show the inputs, the AI tool used and who reviewed it. That is AI governance in finance, at small business size.",
+        "Keep a simple paper trail. Write down what the AI produced, what a human checked, and what changed. One page per estimate is enough. Save the data you gave it, and the date.",
+        "Reviewing is the habit that makes the trail believable. Our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) covers why, and the one on [AI policy at accounting firms](/blog/accounting-firms-ai-adoption-no-policy) shows how often a written rule is missing. A [month-end close checklist](/use-cases/ai-month-end-close-checklist) is a good place to add the trail.",
+      ],
+    },
+    forYou: [
+      "List where AI touches a number you report: forecasts, tax figures, valuations.",
+      "For each one, keep the inputs, the tool used and the name of the person who reviewed it.",
+      "Note what changed between the AI draft and the final number.",
+      "Ask your accountant how they want this kept. Want help setting it up? See [AI accounting](/services/ai-accounting).",
+    ],
+    source: {
+      publisher: "BDO USA, Accounting Today and CPA Practice Advisor",
+      title: "BDO research: AI moves into high-stakes financial judgments, raising the bar for governance",
+      note: "BDO USA press release, Nov. 4, 2026 (Chicago), on its third annual Audit Innovation Survey. Accounting Today covered it on Dec. 1, 2026 (only the summary was readable) and CPA Practice Advisor on Nov. 5, 2026. The survey is self-reported and run by an audit firm.",
+      links: [
+        {
+          href: "https://www.bdo.com/insights/press-releases/bdo-research-ai-moves-into-high-stakes-financial-judgments-raising-the-bar-for-governance",
+          label: "Read the BDO USA press release",
+        },
+        {
+          href: "https://www.accountingtoday.com/news/ai-becoming-pervasive-in-audit",
+          label: "Read the Accounting Today report",
+        },
+        {
+          href: "https://cpapracticeadvisor.com/2026/11/05/ai-moves-into-high-stakes-financial-judgments-raising-the-bar-for-governance/193281",
+          label: "Read the CPA Practice Advisor report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog/deloitte-wa-suspended-ai-report-errors",
+        label: "Deloitte AI report errors",
+        text: "A post: what happens when AI errors reach a report unchecked.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Want a simple paper trail for AI in your numbers?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at one estimate, what the AI does, and who checks it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-estimates-audit-evidence-bdo-survey-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A finance lead and an auditor reviewing a binder of supporting documents across a boardroom table at night, with a faint ember glow of AI beside the laptop.",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "ai-documentation-for-auditors-the-supportability-gap",
+        image: {
+          src: "/images/blog/ai-estimates-audit-evidence-bdo-survey-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "Hands flipping through a binder of supporting documents next to a laptop in a dim office.",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "ai-accounting-benchmark-c-plus-to-b-minus",
     title: "AI accounting accuracy: from a C+ to a B-, still not perfect.",
     seoTitle: "AI Accounting Accuracy: From C+ to B- in One Year",
