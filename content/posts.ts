@@ -92,6 +92,130 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "irs-advisory-council-ai-guidance-tax-preparers",
+    title: "IRS AI guidance for tax preparers: the council wants more.",
+    seoTitle: "IRS AI Guidance for Tax Preparers: What the Council Said",
+    description:
+      "The IRS Advisory Council says IRS AI guidance for tax preparers needs updating, and flags an AI vendor and data security gap. What it means for you.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-04",
+    lead: "The IRS Advisory Council, called IRSAC, says IRS AI guidance for tax preparers needs a rethink. In its annual report, released Wednesday, Nov. 18, 2026, it told the IRS to revisit and expand its AI guidance for tax practitioners, and to close a gap on AI vendors and data security. These are recommendations, not new rules. This is not legal advice.",
+    glance: [
+      "IRSAC recommended that the IRS revisit and expand its AI guidance, and extend it to all PTIN holders.",
+      "The council said AI use \"creates a gap\" in the IRS's model security guidance on vendor selection, data handling, access controls and retention.",
+      "These are advisory recommendations. There is no evidence yet that the IRS has acted on them.",
+    ],
+    sections: [
+      {
+        id: "irs-ai-guidance-for-tax-preparers-what-the-council-asked",
+        title: "IRS AI guidance for tax preparers: what the council asked for",
+        paragraphs: [
+          "Journal of Accountancy reports that IRSAC wants the IRS to revisit and expand its recent guidance on AI use by tax practitioners. The reason: existing standards on preparer conduct and taxpayer information \"were not developed with modern AI-assisted tools and workflows in mind\".",
+          "The council said AI is increasingly used in ways that affect how practitioners receive, process, analyze, transmit and store taxpayer information. Yet \"there appears to be little or no direct guidance addressing these uses.\"",
+          "It also recommended that the IRS seek comments on the guidance the Office of Professional Responsibility (OPR) issued this year, then reissue it after reviewing them. And it asked the IRS to extend AI guidance to all preparer tax identification number (PTIN) holders, not only practitioners subject to Treasury Circular 230.",
+        ],
+      },
+      {
+        id: "the-ai-vendor-and-data-security-gap",
+        title: "The AI vendor and data security gap",
+        paragraphs: [
+          "The council's warning on vendors is plain. \"The taxpayer and preparer may not fully understand how an AI provider receives, stores, uses, or retains information submitted to the system.\"",
+          "IRSAC said this \"creates a gap in the IRS's model security guidance concerning vendor selection, data handling, access controls, retention, and other risks specific to AI-enabled systems.\"",
+          "The AI items were among 33 proposals in the report. IRSAC also said digital tools can improve productivity but \"does not eliminate the need for experienced employees\".",
+        ],
+      },
+      {
+        id: "what-opr-has-said-so-far",
+        title: "What OPR has said so far",
+        paragraphs: [
+          "OPR's guidance this year is Issue Number 2026-19, \"Introductory Guidelines for Responsible AI Use in Federal Tax Practice\", from June 2026. It says practitioners cannot rely solely on AI, and that human review is essential.",
+          "At the AICPA National Tax Conference, OPR director Thomas Curtin, speaking in a personal capacity, said OPR expects to issue more guidance on AI and practitioner fees in the next couple of months. The session warned taxpayers and practitioners to be careful entering tax return information into public AI tools, because of confidentiality and Sec. 7216 concerns. It said AI is not a \"person\" under Circular 230, so practitioners cannot rely on AI work as they would on another professional's. A panelist also raised \"shadow AI\", staff using unapproved AI tools outside firm controls.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "If you own a business, you do not need to wait for new rules to ask good questions. Ask your preparer which AI tools touch your records. Ask where the data goes. Ask who reviews the output. A clear answer is a good sign. Our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) shows why review matters.",
+        "If you use AI yourself, do not paste a full tax return into a public AI tool. The confidentiality warning above is reason enough.",
+        "If you run a firm, the shadow AI point is worth a look. A written policy helps, and [many firms have none](/blog/accounting-firms-ai-adoption-no-policy).",
+      ],
+    },
+    forYou: [
+      "Ask your preparer which AI tools touch your records, where the data goes, and who reviews the output.",
+      "Do not paste full tax returns into public AI tools.",
+      "Firms: list the AI tools your staff use, approved or not.",
+      "Want help choosing AI tools with a person reviewing the results? See [AI accounting](/services/ai-accounting).",
+    ],
+    source: {
+      publisher: "Journal of Accountancy and IRS OPR",
+      title: "Tax practitioners need updated AI guidance, council tells IRS",
+      note: "Journal of Accountancy (Martha Waggoner), November 2026. Also Journal of Accountancy, \"IRS official signals additional guidance on AI, practitioner fees\", and IRS OPR Issue Number 2026-19. This is not legal advice.",
+      links: [
+        {
+          href: "https://www.journalofaccountancy.com/news/2026/nov/tax-practitioners-need-updated-ai-guidance-council-tells-irs/",
+          label: "Read the Journal of Accountancy report",
+        },
+        {
+          href: "https://www.journalofaccountancy.com/news/2026/nov/irs-official-signals-additional-guidance-on-ai-practitioner-fees/",
+          label: "Read the report on OPR's next AI guidance",
+        },
+        {
+          href: "https://www.irs.gov/pub/opr-taxpros/issue-number-2026-19-introductory-guidelines-for-responsible-ai-use-in-federal-tax-practice.pdf",
+          label: "Read OPR Issue Number 2026-19 (PDF)",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog/accounting-firms-ai-adoption-no-policy",
+        label: "Accounting firms and AI without a policy",
+        text: "A post: what was reported about firms using AI with no written policy.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Want AI in your books with clear review steps?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at one job, which tool touches the data, and who approves the result. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/irs-advisory-council-ai-guidance-tax-preparers-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A tax preparer reviewing a client return at night with a faint ember glow of AI beside the paperwork.",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "the-ai-vendor-and-data-security-gap",
+        image: {
+          src: "/images/blog/irs-advisory-council-ai-guidance-tax-preparers-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "A small business owner and a tax preparer going through a printed return together in a dim office.",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "xero-accountable-intelligence-jax-bookkeeping",
     title: "Xero AI bookkeeping: JAX does the first pass, you approve.",
     seoTitle: "Xero AI Bookkeeping: JAX and Accountable Intelligence",
