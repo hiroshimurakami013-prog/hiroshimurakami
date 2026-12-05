@@ -213,3 +213,6 @@ Rules from 2026-12-03:
 - **Prefer refreshing and consolidating**: improve an existing page, or merge two that overlap, before adding one.
 - **Never create pages for query variations.** A new wording of a query someone already ranks for belongs on the existing page (a sentence, a FAQ or a section), not on a new URL.
 - **llms.txt**: keep `/llms.txt` and `/llms-full.txt` as they are (they are generated and cost nothing to keep), but spend no more effort on them.
+
+### 2026-12-05 refresh batch
+- Xero JAX post: four Quick answers (pos 35). /locations/beverly-hills (pos 46): answer-first lead, "Three calls AI should never take" section with privacy log box, one FAQ. No new page (pause stays until the December core update settles). Commit 257c7b5.
