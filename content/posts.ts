@@ -676,6 +676,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-30",
+    dateModified: "2026-12-05",
     lead: "Xero has laid out its \"Everyday AI\" push, built on what it calls \"accountable intelligence\". For Xero AI bookkeeping, the idea is simple. AI does \"the first pass and heavy lifting\", and you \"review and approve it\". Its AI, called JAX, reconciles bank transactions, captures receipts and chases overdue invoices. Here is what was reported, and what to do.",
     glance: [
       "Xero JAX reconciles bank transactions, captures receipts and runs collections plans for overdue invoices. A person approves.",
@@ -774,6 +775,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is Xero JAX?",
+        answer:
+          "Xero JAX, short for Just Ask Xero, is Xero's AI. It answers questions about your finances, like outstanding invoices, overdue customers and payments due, and can create a draft invoice from an existing one. It also reconciles bank transactions, captures receipts and runs collections plans for overdue invoices, with a person approving.",
+      },
+      {
+        question: "What does Xero say JAX does with bank transactions and receipts?",
+        answer:
+          "Xero says JAX categorises and matches bank statement lines using your transactions, bank rules and previous reconciliation activity, and can complete a reconciliation automatically when it has enough confidence in a match. Each line shows the method used: rule, prediction, memory or matching. For receipts, Smart Document Capture extracts details such as dates and amounts, and you review them before a transaction is created.",
+      },
+      {
+        question: "Does a person still approve what JAX does?",
+        answer:
+          "Yes, Xero's idea is that AI does the first pass and heavy lifting, and you review and approve it. You edit a draft invoice before sending it, correct reconciled lines inline and check captured receipts before a transaction is created. JAX only acts when opened and asked, and follows your existing Xero permissions.",
+      },
+      {
+        question: "Does connecting Xero data to ChatGPT or Claude let the AI change my books?",
+        answer:
+          "Not through Claude: Xero says its Claude connector is read-only, so Claude shows what is happening but changes still happen in Xero. The integrations with Claude, ChatGPT, Google Gemini and Microsoft 365 bring live Xero data into the AI tool you choose. Xero also says bank data is read-only, and it makes no payments or transfers without your consent.",
       },
     ],
     cta: {

@@ -10,7 +10,7 @@ export const BEVERLY_HILLS: LocationDetail = {
   seoDescription:
     "Discreet AI for Beverly Hills medical and aesthetic practices, law and wealth firms and boutiques: call screening, confirmations and polished handovers.",
   headline: "Discreet AI for Beverly Hills practices, firms and boutiques",
-  lead: "AI fits a Beverly Hills practice, firm or boutique when it raises the standard of service: answering the calls your team cannot take, confirming appointments politely and handing each client to a person with the full context, while keeping their details private. Medical, dental and aesthetic practices, law and wealth management firms, accountants and high-end boutiques here are judged on the details, and their clients notice a missed call, a clumsy hold message or a question asked twice. So the AI described on this page is discreet by design and steps aside gracefully when a person should take over.",
+  lead: "AI automation for a Beverly Hills business means discreet call answering, appointment confirmations, polite screening and handoffs to a named person, set up and run remotely, with client details kept private and anything sensitive left to your team. Medical, dental and aesthetic practices, law and wealth management firms, accountants and high-end boutiques here are judged on the details, and their clients notice a missed call, a clumsy hold message or a question asked twice. So the AI described on this page is discreet by design and steps aside gracefully when a person should take over.",
   angle:
     "Medical and aesthetic practices, law and wealth firms and luxury retail. Discretion, polish and a seamless step to a person.",
   sections: [
@@ -58,6 +58,22 @@ export const BEVERLY_HILLS: LocationDetail = {
         "Calls and messages are only recorded with notice.",
         "Data is kept only as long as you need it and is not used to train public AI models.",
         "Access is limited to the people you name.",
+      ],
+    },
+    {
+      kind: "split",
+      heading: "Three calls AI should never take, and the discreet handoff",
+      paragraphs: [
+        "Some calls carry too much weight for a script, however polished. Before launch we agree three of them with you in writing, and the AI passes each one to a person as soon as it recognises it.",
+        "First, a client in distress: a patient worried after a procedure, or a client whose matter has suddenly become urgent. Second, anything about fees, a dispute or a complaint, where one careless word can cost a long relationship. Third, a caller asking about someone else, such as a journalist, opposing counsel or a stranger asking whether a particular person is your client. The AI never confirms or denies who your clients are.",
+        "The handoff goes to a named person, not a shared inbox. The AI tells the caller who will call back, within the hours you set, then sends that person a short private note: who rang, the reason in one line and the words that triggered the handoff. If that person is away, a second name you choose receives it. The AI promises nothing your team has not agreed to.",
+      ],
+      asideHeading: "What to log for privacy",
+      aside: [
+        "The time, the caller's number and which of the three rules sent the call to a person.",
+        "Who received the handoff and when they replied.",
+        "No medical, legal or account details in the log itself, only a pointer to your own system.",
+        "A monthly look at the log with the owner, deleting entries you no longer need.",
       ],
     },
   ],
@@ -125,6 +141,11 @@ export const BEVERLY_HILLS: LocationDetail = {
       question: "Can AI confirm appointments for an aesthetic or dental practice?",
       answer:
         "Yes. A voice agent or text message confirms the next day's appointments in your practice's tone, offers to move a visit if plans have changed and frees the slot for someone on your waiting list. Anything clinical is passed to your staff.",
+    },
+    {
+      question: "What if a caller asks whether someone is our client?",
+      answer:
+        "The AI neither confirms nor denies it. It takes a name, a number and the reason for the call, says someone from the team will respond if appropriate, and sends the note to the person you named. Your team decides whether and how to reply.",
     },
     {
       question: "Do you meet clients in Beverly Hills in person?",

@@ -126,8 +126,15 @@ const growthPages12 = new Set([
 // IRSAC posts ("Quick answers") take 2026-12-04 from their own dateModified.
 const GROWTH_BATCH_13 = "2026-12-04";
 const growthPages13 = new Set(["/locations/pasadena"]);
+// Batch 14 adds no page. It refreshes /locations/beverly-hills with an
+// answer-first lead, the calls AI should never take, a discreet handoff and
+// what to log, plus one FAQ. The Xero JAX post ("Quick answers") takes
+// 2026-12-05 from its own dateModified.
+const GROWTH_BATCH_14 = "2026-12-05";
+const growthPages14 = new Set(["/locations/beverly-hills"]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages14, GROWTH_BATCH_14],
   [growthPages13, GROWTH_BATCH_13],
   [growthPages12, GROWTH_BATCH_12],
   [growthPages11, GROWTH_BATCH_11],
