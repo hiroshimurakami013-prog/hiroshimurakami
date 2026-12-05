@@ -92,6 +92,140 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "turbotax-intelligence-ai-prep-expert-sign-and-file",
+    title: "AI tax preparation: TurboTax AI preps, a named expert signs and files.",
+    seoTitle: "AI Tax Preparation: TurboTax Expert Sign-and-File",
+    description:
+      "AI tax preparation meets a human signature: TurboTax Intelligence preps returns, and an expert can review, sign and file. What to ask your preparer.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    lead: "AI tax preparation now comes with a named human attached. On Dec. 3, 2026, Intuit announced its Tax Year 2026 TurboTax lineup, built around TurboTax Intelligence. Later this tax season, for certain DIY filers, you prepare the return with AI, then a TurboTax expert reviews, signs and files it. Here is what it means for AI tax prep.",
+    glance: [
+      "TurboTax Intelligence puts agentic AI across every TurboTax service level, from DIY to Experts for Business.",
+      "Later this season, for certain DIY filers, an expert will review, sign and file an AI-prepped return and take full accountability for its accuracy.",
+      "Intuit calls this general product direction, and features are subject to change.",
+    ],
+    sections: [
+      {
+        id: "ai-tax-preparation-what-turbotax-intelligence-is",
+        title: "AI tax preparation: what TurboTax Intelligence is",
+        paragraphs: [
+          "Intuit describes TurboTax Intelligence as a new AI-native experience across all service levels: DIY, Expert Assist, Expert Full Service and Experts for Business. It combines agentic AI that removes manual tasks and finds eligible tax savings with a network of local experts.",
+          "It is built on a deterministic, IRS-certified tax calculation engine with an accuracy guarantee. With the user's permission, it pulls data from tax documents into the return.",
+          "In DIY, AI agents analyze complex tax situations to find more deductions and credits and to resolve potential errors. Intuit says filers who used the deduction-finding AI claimed a median of $173 more in covered credits and deductions. That is Intuit's own figure.",
+          "Mark Notarainni, EVP and GM of Intuit Consumer Group, said: \"By infusing TurboTax Intelligence across every single service level, ... our AI is doing the heavy lifting behind the scenes.\"",
+        ],
+      },
+      {
+        id: "expert-sign-and-file-ai-preps-a-human-signs",
+        title: "Expert sign-and-file: AI preps, a human signs",
+        paragraphs: [
+          "The new option is expert sign-and-file. The customer prepares the return with AI. Then a TurboTax expert reviews it, signs it and files it, taking full accountability for its accuracy.",
+          "Accounting Today covered the launch on Dec. 4, 2026 under the headline \"TurboTax AI will prep returns, but accountants will review and file\".",
+        ],
+      },
+      {
+        id: "what-it-means-for-small-businesses-and-the-self-employed",
+        title: "What it means for small businesses and the self-employed",
+        paragraphs: [
+          "Full Service has flat upfront pricing, federal and state included: $150 Standard (side-gig income up to $5K) and $399 Investors and Self-Employed (self-employment income over $5K).",
+          "For small businesses, TurboTax Experts for Business now has an always-on AI savings agent. It integrates directly with QuickBooks, reviews expenses year-round, builds a tax savings plan and takes uploads in Excel, PDF or CSV. It comes with a free QuickBooks subscription for 2027.",
+          "Intuit lists more than 650 expert locations, including a new flagship store opening in 2027 on 3rd St Promenade in Santa Monica, California. All services carry a Lifetime Guarantee: 100% Accuracy Guarantee and Max Refund Guarantee.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "The human sign-off is the product. AI can do the typing, the document pulling and the first look for deductions. But a return still carries a signature, and the signature is where responsibility sits. The AI can be fast because a named person answers for the result.",
+        "So ask the same questions of any preparer, at any price. Who signs my return? What did they actually review? What happens if the AI is wrong? Who pays for the fix, and who talks to the IRS?",
+        "Accountants should ask them of their own tools too. Our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) shows why review is the habit that counts, and the one on [IRS AI guidance for tax preparers](/blog/irs-advisory-council-ai-guidance-tax-preparers) shows the same theme from the regulator's side.",
+      ],
+    },
+    forYou: [
+      "Ask your preparer, in writing: who signs, what do they review, and what happens if the AI is wrong.",
+      "Keep your income and expense records tidy all year. A [year-end bookkeeping cleanup](/use-cases/ai-year-end-bookkeeping-cleanup-checklist) makes any prep faster, AI or not.",
+      "If you are self-employed, check which Full Service tier fits your income.",
+      "Want AI help with the books behind your return? See [AI accounting](/services/ai-accounting).",
+    ],
+    source: {
+      publisher: "Intuit and Accounting Today",
+      title: "Intuit advances AI and human intelligence leadership for Tax Year 2026 with TurboTax Intelligence",
+      note: "Intuit press release via Business Wire, announced Dec. 3, 2026, and Accounting Today, Dec. 4, 2026. Intuit says the release describes general product direction and features are subject to change. The $173 figure is Intuit's own, based on median amounts.",
+      links: [
+        {
+          href: "https://investors.intuit.com/news-events/press-releases/detail/1335/intuit-advances-ai-human-intelligence-leadership-for-tax-year-2026-with-turbotax-intelligence-and-expansion-of-full-service-filing-locations",
+          label: "Read the Intuit press release",
+        },
+        {
+          href: "https://www.accountingtoday.com/news/turbotax-ai-will-fill-returns-accountants-will-file-be-responsible-for-accuracy",
+          label: "Read the Accounting Today report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/irs-advisory-council-ai-guidance-tax-preparers",
+        label: "IRS AI guidance for tax preparers",
+        text: "A post: what the IRS advisory council says about AI and preparers.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is TurboTax expert sign-and-file?",
+        answer:
+          "Intuit says that later this tax season, for certain DIY filers, the customer prepares the return with AI, then a TurboTax expert reviews, signs and files it, taking full accountability for its accuracy. Intuit describes this as general product direction, and features are subject to change.",
+      },
+      {
+        question: "What should I ask a tax preparer who uses AI?",
+        answer:
+          "In my opinion: who signs the return, what they review, and what happens if the AI is wrong. Ask who fixes a mistake and who deals with the IRS. This is my view, not a finding of Intuit or Accounting Today.",
+      },
+    ],
+    cta: {
+      title: "Want AI to help with the books behind your tax return?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at your records, what AI can do, and who checks it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/turbotax-intelligence-ai-prep-expert-sign-and-file-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A tax professional's hands signing a printed return under a desk lamp, with a soft ember glow from a laptop beside it",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "expert-sign-and-file-ai-preps-a-human-signs",
+        image: {
+          src: "/images/blog/turbotax-intelligence-ai-prep-expert-sign-and-file-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "A self-employed auto shop owner reading a tablet in a dim workshop office, lit by a warm ember glow",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "ai-estimates-audit-evidence-bdo-survey",
     title: "AI financial estimates audit: 99% use AI, only 49% can fully explain it.",
     seoTitle: "AI Financial Estimates Audit: BDO Survey Findings",
