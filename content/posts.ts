@@ -92,6 +92,127 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "sec-chief-accountant-ai-financial-reporting-human-oversight",
+    title: "AI in financial reporting: the SEC says a human must stand behind the numbers.",
+    seoTitle: "AI in Financial Reporting: A Human Stands Behind Numbers",
+    description:
+      "AI in financial reporting needs human oversight, says the SEC's Chief Accountant. Three questions any owner can use to check AI in their books.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    lead: "AI in financial reporting just got a clear message from a regulator. On Dec. 3, 2026, the SEC's Chief Accountant, Kurt Hohl, said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers.",
+    glance: [
+      "SEC Chief Accountant Kurt Hohl says companies must keep human oversight of financial reporting as AI moves closer to the financial statements.",
+      "He suggested audit committees ask what AI agents can approve alone, how the systems are tested, and what the backup is if they fail.",
+      "The statement is aimed at public companies, but the same three questions work as a checklist for any owner.",
+    ],
+    sections: [
+      {
+        id: "ai-in-financial-reporting-what-the-sec-said",
+        title: "AI in financial reporting: what the SEC said",
+        paragraphs: [
+          "Hohl issued a statement titled \"Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold\". Anadolu Agency reported it under the headline \"US securities regulator warns against ceding oversight of financial reporting to AI\".",
+          "His point: AI is moving from accounting research and document review into processes that feed directly into financial statements. He said AI could help companies spot unusual transactions earlier and give investors more timely and reliable information. He also urged management to assess whether the technology could introduce errors or create opportunities for fraud.",
+        ],
+      },
+      {
+        id: "where-companies-use-ai-today-and-where-it-goes-wrong",
+        title: "Where companies use AI today, and where it goes wrong",
+        paragraphs: [
+          "Current uses are largely routine. Companies draft preliminary accounting analyses and pull information from large sets of documents. Some flag unusual contract terms, analyze changes in account balances and automate parts of closing the books and consolidating results. Others have tested AI to reconcile accounts or flag anomalies.",
+          "Hohl named the risks. Some AI systems are a \"black box\", so it can be hard to judge whether outputs are reliable. A system can give an answer that looks plausible but is wrong. And when AI agents handle successive steps, an error at one stage can spread to later stages.",
+        ],
+      },
+      {
+        id: "three-questions-for-audit-committees",
+        title: "Three questions for audit committees",
+        paragraphs: [
+          "Hohl suggested audit committees ask: which actions can AI agents initiate or approve on their own? How are the systems tested before deployment? Does the company have a backup if they fail?",
+          "Some companies review every AI output and are considering sample checks or periodic testing as the systems prove reliable.",
+          "He also said management stays responsible for assessing the controls that affect financial reporting, even when an outside provider supplies the AI or does part of the work. This builds on the Sarbanes-Oxley Act of 2002, passed after the Enron and WorldCom scandals. Section 302 requires principal executive and financial officers to certify quarterly and annual reports. Section 404 requires management to assess internal controls.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "The statement is aimed at public companies. It does not bind a small private business by law. But the three questions travel well.",
+        "What can it approve alone? Drafts and flags are fine. Payments and filed numbers should wait for a person. How was it tested? Run it on a past month where you already know the answer. What is the backup? Know how you would close the month by hand.",
+        "My view is simple: AI should draft and flag, and a person signs. Review every output first, then move to samples as trust is earned. Our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) shows why this habit matters, and the one on [AI agents spending money](/blog/ai-agents-spending-money-trust-human-approval) covers where approval limits belong.",
+      ],
+    },
+    forYou: [
+      "List every place AI touches your books, then mark what it can do without a person's approval.",
+      "Test any new tool on a past month with a known answer.",
+      "Keep a manual fallback. A written [month-end close checklist](/use-cases/ai-month-end-close-checklist) is a good start.",
+      "Name one person who signs off on the numbers.",
+      "Want AI help with the books and a person reviewing it? See [AI accounting](/services/ai-accounting).",
+    ],
+    source: {
+      publisher: "SEC.gov and Anadolu Agency",
+      title: "Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold",
+      note: "Statement by SEC Chief Accountant Kurt Hohl, Dec. 3, 2026, and Anadolu Agency, Dec. 4, 2026. The statement is aimed at public companies.",
+      links: [
+        {
+          href: "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326",
+          label: "Read the SEC statement",
+        },
+        {
+          href: "https://www.aa.com.tr/en/economy/us-securities-regulator-warns-against-ceding-oversight-of-financial-reporting-to-ai/4147390",
+          label: "Read the Anadolu Agency report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog/ai-agents-spending-money-trust-human-approval",
+        label: "AI agents spending money",
+        text: "A post: trust and human approval.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Want AI in your books with a person standing behind the numbers?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at where AI fits, what it can approve, and who checks it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/sec-chief-accountant-ai-financial-reporting-human-oversight-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A dark office at night with an accountant reviewing financial statements beside a faint ember glow representing AI.",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "where-companies-use-ai-today-and-where-it-goes-wrong",
+        image: {
+          src: "/images/blog/sec-chief-accountant-ai-financial-reporting-human-oversight-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "A person checking printed month-end figures at a desk while a warm ember light traces the numbers on a laptop screen.",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "turbotax-intelligence-ai-prep-expert-sign-and-file",
     title: "AI tax preparation: TurboTax AI preps, a named expert signs and files.",
     seoTitle: "AI Tax Preparation: TurboTax Expert Sign-and-File",
