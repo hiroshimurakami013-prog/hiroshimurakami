@@ -132,8 +132,15 @@ const growthPages13 = new Set(["/locations/pasadena"]);
 // 2026-12-05 from its own dateModified.
 const GROWTH_BATCH_14 = "2026-12-05";
 const growthPages14 = new Set(["/locations/beverly-hills"]);
+// Batch 15 adds no page. It refreshes the bank reconciliation pillar with a
+// lead that says plainly what AI powered reconciliation does, what it does
+// not do and who signs off. The Deloitte WA post (a five minute check for
+// AI-prepared numbers and one FAQ) takes 2026-12-06 from its own dateModified.
+const GROWTH_BATCH_15 = "2026-12-06";
+const growthPages15 = new Set(["/use-cases/automated-bank-reconciliation"]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages15, GROWTH_BATCH_15],
   [growthPages14, GROWTH_BATCH_14],
   [growthPages13, GROWTH_BATCH_13],
   [growthPages12, GROWTH_BATCH_12],

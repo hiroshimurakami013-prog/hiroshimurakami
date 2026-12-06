@@ -953,7 +953,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-29",
-    dateModified: "2026-11-29",
+    dateModified: "2026-12-06",
     lead: "A Big Four firm had an AI policy and a review process. Its report still had wrong sums and wrong citations. The Western Australian government has now suspended Deloitte from two procurement panels for up to three months, and Deloitte has apologised and confirmed a A$166,000 refund. These Deloitte AI report errors are a warning for anyone using AI in their books. Here is what was reported, and how to check AI output yourself.",
     glance: [
       "WA suspended Deloitte from two procurement panels for up to three months over AI-generated errors in a university merger report. Deloitte confirmed a A$166,000 refund.",
@@ -986,6 +986,18 @@ export const POSTS: Post[] = [
           "ABC adds that this is the second case. Last year Deloitte produced an A$440,000 federal government report with similar errors and made-up quotes. It apologised, reissued the report and paid back nearly A$100,000.",
         ],
       },
+      {
+        id: "five-minute-check-ai-numbers",
+        title: "A five minute check for AI-prepared numbers",
+        paragraphs: [
+          "The failures here were addition errors and wrong citations. Both are quick to catch. Run this check on any AI-assisted report or books summary:",
+          "1. Re-add the totals yourself with a calculator.",
+          "2. Trace each headline figure to a source line.",
+          "3. Open every cited source and confirm it says what is claimed.",
+          "4. Ask which named person signed off.",
+          "5. Ask what was changed after the AI pass.",
+        ],
+      },
     ],
     take: {
       id: "my-take",
@@ -993,14 +1005,13 @@ export const POSTS: Post[] = [
       paragraphs: [
         "This part is my opinion, not a finding of the sources.",
         "A stated review is not the same as a review that works. If this can happen at a Big Four firm, it can happen with any AI in your books or reports.",
-        "Ask your accountant or bookkeeper how AI output is checked, and by whom. Never accept totals you cannot trace. Spot check the arithmetic yourself: these were addition errors, and a calculator finds them in seconds. See our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output).",
+        "Ask your accountant or bookkeeper how AI output is checked, and by whom. See our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output).",
         "My rule is simple. AI does the first pass, and a named person checks it. Keep that human sign-off, and put it in writing. The same idea sits behind [AI agents and human approval](/blog/ai-agents-spending-money-trust-human-approval).",
       ],
     },
     forYou: [
       "Ask who checks AI output in your books, and get the answer in writing.",
-      "Trace every total back to its lines. If you cannot, do not accept it.",
-      "Spot check the arithmetic and a few citations or source documents.",
+      "Do not accept a total you cannot trace back to its lines.",
       "Start where checking is easy, like [bank reconciliation](/use-cases/automated-bank-reconciliation), and keep a named person signing off.",
       "Accountants: tell clients which steps AI prepares and who signs off.",
     ],
@@ -1070,6 +1081,11 @@ export const POSTS: Post[] = [
         question: "Is this the first Deloitte report with AI errors?",
         answer:
           "No, ABC News reports that this is the second case. Last year Deloitte produced an A$440,000 federal government report with similar errors and made-up quotes. It apologised, reissued the report and paid back nearly A$100,000. In the WA report, Deloitte had said all AI-assisted outputs underwent a comprehensive quality assurance review by its professionals.",
+      },
+      {
+        question: "How do I check AI-prepared numbers in my own books?",
+        answer:
+          "Re-add the totals with a calculator, trace each headline figure to a source line, and open every cited source to confirm it says what is claimed. Then ask which named person signed off and what was changed after the AI pass. The errors in the Deloitte report were addition errors and wrong citations, which this kind of check is built to catch.",
       },
     ],
     cta: {

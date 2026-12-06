@@ -216,3 +216,6 @@ Rules from 2026-12-03:
 
 ### 2026-12-05 refresh batch
 - Xero JAX post: four Quick answers (pos 35). /locations/beverly-hills (pos 46): answer-first lead, "Three calls AI should never take" section with privacy log box, one FAQ. No new page (pause stays until the December core update settles). Commit 257c7b5.
+
+### 2026-12-06 refresh batch
+- Deloitte WA post (pos 9, 27 impressions): new "A five minute check for AI-prepared numbers" section and one FAQ, dateModified 2026-12-06. Reconciliation pillar (pos 91 to 94, "ai powered reconciliation" pos 66): lead now defines AI powered bank reconciliation directly (matches, reason per match, exceptions, named sign-off). No new page (pause stays: the December core update has not started yet).

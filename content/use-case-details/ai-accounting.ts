@@ -65,7 +65,7 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     seoTitle: "AI Bank Reconciliation and Matching | Hiroshi Murakami",
     seoDescription:
       "AI bank reconciliation explained: transaction matching of bank lines to invoices, receipts and payouts every day, with a short exception list for a person.",
-    lead: "AI bank reconciliation means AI does the matching: each bank and card line is paired with the invoice, bill, receipt or payout it belongs to, using amounts, dates, references and your past decisions, and only the uncertain lines go to a person to approve. Run every day, it turns a month-end backlog into a short exception list.",
+    lead: "AI powered bank reconciliation matches each bank and card line to the invoice, bill, receipt or payout it belongs to, proposes each match with a short reason, and flags the exceptions for a person. It does not move money or decide unclear lines. A person you name reviews the exceptions and signs off the reconciliation.",
     guides: {
       heading: "Which reconciliation guide should you read?",
       items: [
