@@ -219,3 +219,6 @@ Rules from 2026-12-03:
 
 ### 2026-12-06 refresh batch
 - Deloitte WA post (pos 9, 27 impressions): new "A five minute check for AI-prepared numbers" section and one FAQ, dateModified 2026-12-06. Reconciliation pillar (pos 91 to 94, "ai powered reconciliation" pos 66): lead now defines AI powered bank reconciliation directly (matches, reason per match, exceptions, named sign-off). No new page (pause stays: the December core update has not started yet).
+
+### 2026-12-07 refresh batch
+- /services/ai-receptionist (pos 65): forwarding mode decision guide, first two weeks checklist, two FAQs, remote-first local wording. Quick answers on the SEC and tax authorities posts. No new page (December core update not started). Commit c01b94b.
