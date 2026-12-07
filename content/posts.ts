@@ -191,6 +191,28 @@ export const POSTS: Post[] = [
         text: "Every post on the blog, newest first.",
       },
     ],
+    faqs: [
+      {
+        question: "What are AI-powered tax authorities?",
+        answer:
+          "Tax authorities that use data and AI to work faster. Accounting Today reported on Dec. 4, 2026 that tax leaders are bracing for this shift by global authorities. In the U.S., Thomson Reuters Checkpoint news reported that IRS CEO Frank Bisignano said the agency plans to make aggressive use of \"super intelligence\" in 2027, framed as a major accelerant for taxpayer service and collections.",
+      },
+      {
+        question: "Are accountants ready for AI-powered tax authorities?",
+        answer:
+          "Mostly not yet, by their own account. In the EY 2026 Tax and Finance Operations Survey of 1,600 CFOs and senior finance and tax leaders across 30 jurisdictions, 63% said they are not fully prepared for the digital, real-time demands of the OECD Tax Administration 3.0, and 71% described their AI-agent maturity as non-existent or exploratory.",
+      },
+      {
+        question: "What is holding back AI in tax and finance teams?",
+        answer:
+          "Data. Only 16% of the leaders EY surveyed rate their tax function as very effective at accessing, organizing and reusing data, and 64% named insufficient AI-ready data as the greatest barrier to AI progress. EY also found AI will augment, not replace, human expertise.",
+      },
+      {
+        question: "Does this survey apply to small businesses?",
+        answer:
+          "No, the EY survey covers larger company tax and finance functions. In my opinion the direction still applies: if authorities get faster and more data-driven, messy books get riskier. Keep your books current, reconcile every month, ask your accountant what AI they use and who checks it, and name one person who signs off on your numbers.",
+      },
+    ],
     cta: {
       title: "Want your books ready for faster, data-driven tax authorities?",
       text: "Book a free 30 minute call or send me a message on Instagram. We can look at where AI can match and reconcile, and who checks it. No obligation.",
@@ -224,7 +246,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-06",
-    dateModified: "2026-12-06",
+    dateModified: "2026-12-07",
     lead: "AI in financial reporting just got a clear message from a regulator. On Dec. 3, 2026, the SEC's Chief Accountant, Kurt Hohl, said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers.",
     glance: [
       "SEC Chief Accountant Kurt Hohl says companies must keep human oversight of financial reporting as AI moves closer to the financial statements.",
@@ -310,6 +332,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What did the SEC say about AI in financial reporting?",
+        answer:
+          "On Dec. 3, 2026, SEC Chief Accountant Kurt Hohl said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers. His statement is titled \"Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold\".",
+      },
+      {
+        question: "What risks of AI in financial reporting did he name?",
+        answer:
+          "Some AI systems are a \"black box\", so it can be hard to judge whether outputs are reliable. A system can give an answer that looks plausible but is wrong. And when AI agents handle successive steps, an error at one stage can spread to later stages. He urged management to assess whether the technology could introduce errors or create opportunities for fraud.",
+      },
+      {
+        question: "What should audit committees ask about AI?",
+        answer:
+          "Hohl suggested three questions: which actions can AI agents initiate or approve on their own, how are the systems tested before deployment, and does the company have a backup if they fail. He also said management stays responsible for assessing the controls that affect financial reporting, even when an outside provider supplies the AI or does part of the work.",
+      },
+      {
+        question: "Does the SEC statement apply to a small private business?",
+        answer:
+          "No, it is aimed at public companies and does not bind a small private business by law. In my opinion the three questions still work as a checklist for any owner: decide what AI can approve alone, test a new tool on a past month where you know the answer, and know how you would close the month by hand.",
       },
     ],
     cta: {

@@ -188,6 +188,70 @@ export default async function ServicePage({
           </div>
         </section>
 
+        {service.choices ? (
+          <section className="block" aria-labelledby="choices-title">
+            <div className="wrap">
+              <h2
+                id="choices-title"
+                className="h2 words max-w-[20ch]"
+                data-reveal
+              >
+                <Words text={service.choices.title} />
+              </h2>
+              <p className="lead mt-6 max-w-[56ch]" data-reveal="blur">
+                {service.choices.intro}
+              </p>
+              <ul className="card-grid">
+                {service.choices.options.map((o, i) => (
+                  <li
+                    key={o.title}
+                    className="info-card"
+                    data-reveal
+                    style={order(i % 2)}
+                  >
+                    <span className="info-card-icon" aria-hidden="true">
+                      <Icon size={22} weight="light" />
+                    </span>
+                    <h3>{o.title}</h3>
+                    <p>{o.suits}</p>
+                    <p>
+                      <strong>The trade off:</strong> {o.tradeOff}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+              {service.choices.note ? (
+                <p className="muted mt-8 max-w-[64ch]" data-reveal>
+                  {service.choices.note}
+                </p>
+              ) : null}
+            </div>
+          </section>
+        ) : null}
+
+        {service.firstWeeks ? (
+          <section className="block" aria-labelledby="first-weeks-title">
+            <div className="wrap split">
+              <div data-reveal>
+                <h2 id="first-weeks-title" className="block-title">
+                  {service.firstWeeks.title}
+                </h2>
+                <p className="muted mt-5 max-w-[52ch]">
+                  {service.firstWeeks.intro}
+                </p>
+              </div>
+              <ul className="check-list" data-reveal style={order(1)}>
+                {service.firstWeeks.items.map((t) => (
+                  <li key={t}>
+                    <CheckCircle size={18} weight="fill" aria-hidden="true" />
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ) : null}
+
         {service.division ? (
           <section className="block" aria-labelledby="division-title">
             <div className="wrap">

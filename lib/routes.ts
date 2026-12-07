@@ -138,8 +138,16 @@ const growthPages14 = new Set(["/locations/beverly-hills"]);
 // AI-prepared numbers and one FAQ) takes 2026-12-06 from its own dateModified.
 const GROWTH_BATCH_15 = "2026-12-06";
 const growthPages15 = new Set(["/use-cases/automated-bank-reconciliation"]);
+// Batch 16 adds no page. It refreshes /services/ai-receptionist with a
+// remote-first Los Angeles opening line, which calls to forward to the AI
+// first (four forwarding modes, who each suits and the trade off), what to
+// check in the first two weeks and two FAQs. The SEC and tax authorities
+// posts ("Quick answers") take 2026-12-07 from their own dateModified.
+const GROWTH_BATCH_16 = "2026-12-07";
+const growthPages16 = new Set(["/services/ai-receptionist"]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages16, GROWTH_BATCH_16],
   [growthPages15, GROWTH_BATCH_15],
   [growthPages14, GROWTH_BATCH_14],
   [growthPages13, GROWTH_BATCH_13],

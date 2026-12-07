@@ -51,6 +51,19 @@ export type Service = {
   steps: ServiceStep[];
   /** Optional split of the work between the AI and the people reviewing it. */
   division?: { ai: string[]; people: string[] };
+  /**
+   * Optional decision guide shown after "How it works": a few options, each
+   * with who it suits and its trade off. Examples must be labelled as
+   * assumptions, never presented as facts.
+   */
+  choices?: {
+    title: string;
+    intro: string;
+    options: { title: string; suits: string; tradeOff: string }[];
+    note?: string;
+  };
+  /** Optional short checklist for the first weeks after going live. */
+  firstWeeks?: { title: string; intro: string; items: string[] };
   /** What the client provides to get started. */
   youProvide: string[];
   /** Where a person stays in the loop. */
@@ -61,7 +74,7 @@ export type Service = {
   related: ServiceSlug[];
   /** A sentence on how this service fits businesses in the Los Angeles area. */
   localNote: string;
-  /** Four to six questions, shown on the page and as FAQPage JSON-LD. */
+  /** Four to eight questions, shown on the page and as FAQPage JSON-LD. */
   faqs: ServiceFaq[];
 };
 
@@ -78,7 +91,7 @@ export const SERVICES: Service[] = [
       "An AI receptionist that answers calls day or night, books appointments and passes clear messages to your team. Built for small businesses.",
     headline: "An AI receptionist that picks up when your team cannot",
     intro:
-      "An AI receptionist is a phone assistant that answers your business calls in a natural voice, handles common questions, books appointments and sends your team a written summary of every call. It covers the calls your team cannot get to, at lunch, on another line or after hours, so fewer callers end up in voicemail.",
+      "I set up AI receptionists remotely for businesses in Los Angeles and across Los Angeles County, and you keep your existing number: calls reach the AI by call forwarding. An AI receptionist is a phone assistant that answers your business calls in a natural voice, handles common questions, books appointments and sends your team a written summary of every call. It covers the calls your team cannot get to, at lunch, on another line or after hours, so fewer callers end up in voicemail.",
     keyFacts: [
       "An AI receptionist is a phone assistant that answers business calls in a natural voice.",
       "An AI receptionist can work as a main line, as overflow when staff are busy or only outside business hours.",
@@ -137,6 +150,55 @@ export const SERVICES: Service[] = [
         text: "You get a summary of every call. We read them together in the first weeks and adjust the answers and rules where the receptionist could do better.",
       },
     ],
+    choices: {
+      title: "Which calls should go to the AI first?",
+      intro:
+        "Your phone line decides which calls reach the AI through call forwarding, and there are four common ways to set it up. Pick the one that covers your biggest gap today, not the one that covers the most calls.",
+      options: [
+        {
+          title: "Always on",
+          suits:
+            "Every call goes to the AI first. It suits a business where nobody can reliably answer during the day, such as an owner who is on site or with clients most of the time.",
+          tradeOff:
+            "Regular callers who expect a person meet the AI first, so the transfer rules and the list of calls that must reach a person need to be clear before going live.",
+        },
+        {
+          title: "When nobody answers within a set number of rings",
+          suits:
+            "Your team still answers first, and the AI picks up only the calls they miss. It suits a front desk that handles most calls but misses some at busy moments.",
+          tradeOff:
+            "Callers wait through the rings before the AI answers. Set the count too high and some hang up, too low and the AI takes calls your team would have answered. As an assumption to test, not a rule: if your desk usually picks up within a few rings, start just above that and adjust from the call summaries.",
+        },
+        {
+          title: "Only when the line is busy",
+          suits:
+            "The AI takes the second caller while your team is already on the phone. It suits a small team on one or two lines, where calls arriving at the same time are the main problem.",
+          tradeOff:
+            "It does nothing when the line is free but nobody is at the desk. And if your line has call waiting, a second caller may never get a busy signal, so check with your phone provider how busy forwarding works on your line.",
+        },
+        {
+          title: "Only outside business hours",
+          suits:
+            "People keep every call during opening hours and the AI covers evenings, weekends and holidays. It suits a team that wants the smallest change to start with.",
+          tradeOff:
+            "Calls missed during the day still go to voicemail. Forwarding has to switch on and off with your hours, either on a schedule in your phone system or by hand, and a forgotten switch sends calls the wrong way.",
+        },
+      ],
+      note:
+        "The modes can be combined, for example forwarding on no answer and on busy during the day and always on after hours. If you are unsure, start with the narrowest mode that covers your biggest gap, read the call summaries for two weeks and widen the cover only if the AI is handling those calls well.",
+    },
+    firstWeeks: {
+      title: "What to check in the first two weeks",
+      intro:
+        "There is no fixed figure to hit. The first two weeks are for seeing how the AI handles your own calls and fixing the playbook quickly.",
+      items: [
+        "Read every call summary, not a sample, and listen to any call that looks odd",
+        "Count the calls that needed a person, and note why: the caller asked for one, it was urgent or the AI could not help",
+        "Write down every question the script could not answer, in the caller's words where you can",
+        "Check that each booking and message reached the right person and matches what the caller was told",
+        "Adjust the playbook: add approved answers, tighten transfer rules and change the forwarding mode if needed",
+      ],
+    },
     youProvide: [
       "Your business phone number and the hours you want the AI to cover",
       "Your services, the prices you are happy to share and your booking rules",
@@ -160,7 +222,7 @@ export const SERVICES: Service[] = [
       {
         question: "Can I keep my current phone number?",
         answer:
-          "Yes. Your existing number stays the same. Calls are forwarded to the AI receptionist, either always, only when nobody picks up, or only outside hours, depending on what you choose.",
+          "Yes. Your existing number stays the same. Calls are forwarded to the AI receptionist, either always, only when nobody picks up, only when the line is busy, or only outside hours, depending on what you choose.",
       },
       {
         question: "What happens with an urgent call?",
@@ -181,6 +243,16 @@ export const SERVICES: Service[] = [
         question: "Do you set up AI receptionists for businesses in Los Angeles?",
         answer:
           "Yes. I set up AI receptionists for businesses across Los Angeles County, remote-first: the call mapping, the playbook, testing and the reviews all happen over video calls and messages, and the receptionist works with the phone number you already have.",
+      },
+      {
+        question: "Which calls should I send to the AI first?",
+        answer:
+          "Start with the narrowest option that covers your biggest gap. If calls are lost in the evenings and at weekends, forward only outside hours. If your desk misses calls at busy moments, forward when nobody answers within a set number of rings, or when the line is busy. Choose always on only when nobody can reliably answer during the day. Read the call summaries for two weeks, then widen the cover if the AI is handling those calls well.",
+      },
+      {
+        question: "How do I know if the AI receptionist is working?",
+        answer:
+          "Read every call summary for the first two weeks. Count the calls that needed a person and why, write down the questions the script could not answer, and check that each booking and message reached the right person. Then adjust the playbook and keep checking. There is no promised figure: the summaries show you what actually happened on your own calls.",
       },
     ],
   },
