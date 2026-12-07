@@ -92,6 +92,130 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "ai-powered-tax-authorities-accountants-not-ready",
+    title: "AI-powered tax authorities are coming, and accountants admit they are not ready.",
+    seoTitle: "AI-Powered Tax Authorities: Are Accountants Ready?",
+    description:
+      "AI-powered tax authorities are on the way, and accountants say their own firms are not ready. What it means for small business books, and what to do now.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    lead: "AI-powered tax authorities are on the way, and the people who prepare your numbers know it. Accounting Today reported on Dec. 4, 2026 that accountants are bracing for data-driven, AI-powered tax authorities, even as they admit their own organizations are not nearly ready for their own AI deployments and governance.",
+    glance: [
+      "Accounting Today says accountants are bracing for AI-powered tax authorities while admitting their own AI governance is not ready.",
+      "An EY survey of 1,600 finance and tax leaders found 63% are not fully prepared for real-time tax administration, and 71% call their AI-agent maturity non-existent or exploratory.",
+      "The survey covers larger companies, but the lesson fits small business: faster authorities make clean books matter more.",
+    ],
+    sections: [
+      {
+        id: "ai-powered-tax-authorities-what-accountants-are-saying",
+        title: "AI-powered tax authorities: what accountants are saying",
+        paragraphs: [
+          "The Accounting Today article says tax leaders are bracing for a technological shift by global authorities. It also expects corporate tax departments to move more of their operating models in-house. The full article is behind a subscription, so I only report its summary here.",
+          "On the U.S. side, Thomson Reuters Checkpoint news reported on Nov. 2, 2026 that IRS CEO Frank Bisignano said the agency plans to make aggressive use of \"super intelligence\" in 2027. He framed it as a major accelerant for taxpayer service and collections.",
+        ],
+      },
+      {
+        id: "what-the-ey-survey-found",
+        title: "What the EY survey found",
+        paragraphs: [
+          "The EY 2026 Tax and Finance Operations Survey asked 1,600 CFOs and senior finance and tax leaders across 30 jurisdictions. CPA Practice Advisor covered it on Nov. 13, 2026.",
+          "About two in three, 63% by EY's own figure, are not fully prepared for the digital, real-time demands of the OECD Tax Administration 3.0. And 77% now expect AI agents to benefit the tax function, up from 21% a year ago. Yet 71% describe their AI-agent maturity as non-existent or exploratory.",
+          "Data is the sticking point. Only 16% rate their tax function as very effective at accessing, organizing and reusing data. Insufficient AI-ready data was the greatest barrier to AI progress, cited by 64%.",
+          "EY also found AI will augment, not replace, human expertise. 60% rank strategic thinking and problem-solving among the five most critical skills for future tax professionals.",
+          "One plain caveat: this survey is about larger company tax and finance functions, not small businesses.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "You are not a large company, but the direction applies to you. If authorities get faster and more data-driven, messy books get riskier. Clean books and clear records matter more, not less.",
+        "The EY numbers also tell me something about AI itself. Wanting it is easy. Having tidy, usable data is the hard part. That is good news for a small business, because tidy data is a habit you can start this month.",
+        "AI can do the matching and reconciling. A human must stand behind the numbers. Our post on the [IRS Advisory Council's AI guidance for tax preparers](/blog/irs-advisory-council-ai-guidance-tax-preparers) points the same way. And if your accountant says they use AI, ask who checks it.",
+      ],
+    },
+    forYou: [
+      "Keep your books current. Do not let a quarter pile up.",
+      "Reconcile every month, and keep receipts matched to transactions.",
+      "Ask your accountant what AI they use and who checks its output.",
+      "Name one person who signs off on your numbers.",
+      "Start with a written [month-end close checklist](/use-cases/ai-month-end-close-checklist).",
+      "Want AI to help with the matching, with a person reviewing it? See [AI accounting](/services/ai-accounting), then book a free AI audit.",
+    ],
+    source: {
+      publisher: "Accounting Today, EY, CPA Practice Advisor and Thomson Reuters Tax",
+      title: "Accountants bracing for data-driven, AI-powered tax authorities",
+      note: "Accounting Today, Dec. 4, 2026 (summary only, the full article is behind a subscription). EY 2026 Tax and Finance Operations Survey, covered by CPA Practice Advisor on Nov. 13, 2026. Thomson Reuters Tax, Nov. 2, 2026. The survey is about larger company tax and finance functions.",
+      links: [
+        {
+          href: "https://www.accountingtoday.com/news/accountants-bracing-for-data-driven-ai-powered-tax-authorities",
+          label: "Read the Accounting Today article",
+        },
+        {
+          href: "https://www.ey.com/en_gl/insights/tax/tfo-survey",
+          label: "Read the EY survey page",
+        },
+        {
+          href: "https://www.cpapracticeadvisor.com/2026/11/13/ai-ambition-outpaces-data-readiness-in-tax-and-finance-functions-ey-study-finds/193869/",
+          label: "Read the CPA Practice Advisor report",
+        },
+        {
+          href: "https://tax.thomsonreuters.com/news/bisignano-says-irs-will-use-super-intelligence-to-speed-service-collections/",
+          label: "Read the Thomson Reuters Tax report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/irs-advisory-council-ai-guidance-tax-preparers",
+        label: "IRS Advisory Council AI guidance",
+        text: "A post: what the council said tax preparers should do with AI.",
+      },
+      {
+        href: "/blog/do-accountants-check-ai-output",
+        label: "Do accountants check AI output?",
+        text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Want your books ready for faster, data-driven tax authorities?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at where AI can match and reconcile, and who checks it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-powered-tax-authorities-accountants-not-ready-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A small business owner reviewing receipts at night while a faint ember glow lights a laptop beside the paperwork.",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "what-the-ey-survey-found",
+        image: {
+          src: "/images/blog/ai-powered-tax-authorities-accountants-not-ready-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "An accountant and a business owner reviewing a tax file together, with a soft ember light across the documents.",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "sec-chief-accountant-ai-financial-reporting-human-oversight",
     title: "AI in financial reporting: the SEC says a human must stand behind the numbers.",
     seoTitle: "AI in Financial Reporting: A Human Stands Behind Numbers",
