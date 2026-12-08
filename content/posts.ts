@@ -1106,7 +1106,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-30",
-    dateModified: "2026-12-05",
+    dateModified: "2026-12-08",
     lead: "Xero has laid out its \"Everyday AI\" push, built on what it calls \"accountable intelligence\". For Xero AI bookkeeping, the idea is simple. AI does \"the first pass and heavy lifting\", and you \"review and approve it\". Its AI, called JAX, reconciles bank transactions, captures receipts and chases overdue invoices. Here is what was reported, and what to do.",
     glance: [
       "Xero JAX reconciles bank transactions, captures receipts and runs collections plans for overdue invoices. A person approves.",
@@ -1227,6 +1227,16 @@ export const POSTS: Post[] = [
         question: "Does connecting Xero data to ChatGPT or Claude let the AI change my books?",
         answer:
           "Not through Claude: Xero says its Claude connector is read-only, so Claude shows what is happening but changes still happen in Xero. The integrations with Claude, ChatGPT, Google Gemini and Microsoft 365 bring live Xero data into the AI tool you choose. Xero also says bank data is read-only, and it makes no payments or transfers without your consent.",
+      },
+      {
+        question: "Can Xero automate my bookkeeping completely?",
+        answer:
+          "Not in the way Xero describes it. JAX does the first pass: it matches bank lines by rule, prediction, memory or matching, and can complete a reconciliation automatically when it has enough confidence in a match. You still review the work and correct wrong lines inline, and JAX only acts when opened and asked. Xero's own framing is that AI does the heavy lifting and you review and approve it.",
+      },
+      {
+        question: "Which Xero AI bookkeeping features should I switch on first?",
+        answer:
+          "In my view, start with one repetitive job, such as bank reconciliation or receipt entry, and switch the AI on for that job only. Check the method shown on each matched line, and correct the wrong matches so future results improve. Do not skip the review. This is my opinion, not Xero's guidance.",
       },
     ],
     cta: {

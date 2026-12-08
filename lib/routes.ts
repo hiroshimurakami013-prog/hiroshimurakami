@@ -145,8 +145,19 @@ const growthPages15 = new Set(["/use-cases/automated-bank-reconciliation"]);
 // posts ("Quick answers") take 2026-12-07 from their own dateModified.
 const GROWTH_BATCH_16 = "2026-12-07";
 const growthPages16 = new Set(["/services/ai-receptionist"]);
+// Batch 17 adds no page. It refreshes two use cases so each answers its query
+// first: the invoice entry comparison (a lead that defines OCR vs AI invoice
+// capture, two FAQs) and payout reconciliation (a lead on why a payout does
+// not match the sales report, one FAQ on what the report should show). The
+// Xero JAX post (two FAQs) takes 2026-12-08 from its own dateModified.
+const GROWTH_BATCH_17 = "2026-12-08";
+const growthPages17 = new Set([
+  "/use-cases/ai-vs-ocr-vs-manual-invoice-entry",
+  "/use-cases/ai-payment-processor-payout-reconciliation",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages17, GROWTH_BATCH_17],
   [growthPages16, GROWTH_BATCH_16],
   [growthPages15, GROWTH_BATCH_15],
   [growthPages14, GROWTH_BATCH_14],

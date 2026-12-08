@@ -222,3 +222,6 @@ Rules from 2026-12-03:
 
 ### 2026-12-07 refresh batch
 - /services/ai-receptionist (pos 65): forwarding mode decision guide, first two weeks checklist, two FAQs, remote-first local wording. Quick answers on the SEC and tax authorities posts. No new page (December core update not started). Commit c01b94b.
+
+### 2026-12-08 refresh batch
+- Xero JAX post (pos 22 to 59 for Xero AI bookkeeping queries): two more FAQs (complete automation, what to switch on first). AI vs OCR vs manual invoice entry (pos 19): lead defines the difference, two FAQs. Payout reconciliation (pos 59): lead answers why a payout does not match the sales report, one FAQ on report contents. No new page (December core update not started).

@@ -1002,7 +1002,7 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     seoTitle: "Reconcile Card Processor Payouts with AI | Hiroshi Murakami",
     seoDescription:
       "Why a bank deposit does not match the sales report: batched payouts, fees, refunds, disputes and timing. Payout reconciliation step by step, with AI.",
-    lead: "A bank deposit from your card processor rarely equals the sales report, because the processor batches one or more days of sales into a single payout, takes its fees out first, and subtracts refunds, chargebacks and disputes. Tips and sales tax sit inside the gross. Payout reconciliation means matching each payout to one deposit, then splitting it into those parts.",
+    lead: "A processor payout does not match your sales report because the payout is a net figure: the processor takes out its fees, refunds, chargebacks and dispute holds before paying you. It also groups one or more days of sales into a single batch, and the deposit lands a day or more later, so the dates do not line up either. Payout reconciliation means matching each payout to one bank deposit, then splitting it into gross sales, fees, refunds and adjustments.",
     notice:
       "General information only, not tax or accounting advice. How fees, tips, refunds, disputes and sales tax are recorded depends on your business and your accounting setup, so confirm the treatment with your accountant before you change how payouts are posted.",
     scope: {
@@ -1111,6 +1111,11 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
         question: "What is payout reconciliation?",
         answer:
           "Payout reconciliation means matching each payout from your card processor to one deposit in the bank, then splitting it into gross sales, fees, refunds, chargebacks and other adjustments. The parts should add up exactly to the deposit. Anything that does not match or add up goes on an exceptions list for a person to investigate.",
+      },
+      {
+        question: "What should a payout reconciliation report show?",
+        answer:
+          "For each payout: the gross sales, the processing fees, refunds, chargebacks and other adjustments, and the net payout they add up to. Next to it, the bank deposit it was matched to, with the date. Then a list of exceptions, such as a payout with no deposit or parts that do not add up, and the name of the person who reviewed and approved the matches.",
       },
       {
         question: "Should I record card sales gross or net of processing fees?",
@@ -1402,7 +1407,7 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     seoTitle: "AI vs OCR vs Manual Invoice Entry | Hiroshi Murakami",
     seoDescription:
       "AI invoice capture, template OCR or manual entry: a fair comparison of setup, new layouts, messy scans, cost and review, and when OCR or typing is enough.",
-    lead: "Manual invoice entry fits very low volume, template or rules-based OCR fits a few suppliers whose layouts never change, and AI invoice capture fits a steady mix of varied layouts, messy scans and line items. All three need a person to approve bills and payments. I build AI capture, so this page also says when not to use it.",
+    lead: "The difference between OCR and AI invoice capture is how each finds the fields: template OCR turns the page into text and reads each field from where a template says it sits, while AI invoice capture reads the whole document and works out which figure is the total, the date or a line item, even on a layout it has not seen. Manual invoice entry fits very low volume, template or rules-based OCR fits a few suppliers whose layouts never change, and AI invoice capture fits a steady mix of varied layouts, messy scans and line items. All three need a person to approve bills and payments. I build AI capture, so this page also says when not to use it.",
     keyFacts: [
       "AI invoice capture reads invoices in layouts it has not seen before, extracts the vendor, date, line items and tax, and suggests coding for a person to approve.",
       "Template or rules-based OCR works well for a few suppliers whose invoice layouts stay the same, and needs a new template when a layout changes.",
@@ -1503,6 +1508,16 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
         question: "Is AI invoice capture more accurate than manual entry?",
         answer:
           "Not automatically. People misread figures when they are tired, and AI can fill a field confidently and wrongly, especially on faint or cropped scans. Accuracy depends on your documents and your review, so compare both on a set of invoices you have already entered.",
+      },
+      {
+        question: "Is AI invoice capture better than OCR?",
+        answer:
+          "It depends on your invoices. If most of your volume comes from a few suppliers whose layouts never change, template OCR can do the job at lower cost. AI capture tends to help more when invoices arrive in many layouts, as phone photos or with line items and tax to split out, and when the volume is steady enough to justify the setup. Test both on invoices you have already entered before you decide.",
+      },
+      {
+        question: "Do I still need to review invoices captured by AI?",
+        answer:
+          "Yes. AI can misread a faint or cropped scan and still fill the field confidently. A person reviews the exceptions and low-confidence fields, checks a sample of the drafts that look certain, decides on possible duplicates and approves each bill before it is posted or paid.",
       },
       {
         question: "When is OCR or manual entry the better choice?",
