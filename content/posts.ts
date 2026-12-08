@@ -92,6 +92,147 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "digits-ai-accounting-agents-ledger",
+    title: "AI accounting agents are here: Digits puts them inside the ledger.",
+    seoTitle: "AI Accounting Agents: Digits Puts Them in the Ledger",
+    description:
+      "AI accounting agents are shipping. Digits built them into its ledger, with accountants signing off. What it means for small business books.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-08",
+    dateModified: "2026-12-08",
+    lead: "[AI accounting agents](/services/ai-accounting) are no longer just a pitch. On Dec. 7, 2026, Digits, an AI-native accounting platform, released what it says are the first ledger-harnessed accounting agents for small and medium-sized businesses. They are built into its Agentic General Ledger. CPA Practice Advisor reported it.",
+    glance: [
+      "Digits says its agents do reconciliations, payroll, accruals and closes, and accountants sign off.",
+      "They work inside the ledger, and every action is logged under the agent's own name.",
+      "The accuracy numbers are Digits' own claims, and access is for its partner firms.",
+    ],
+    sections: [
+      {
+        id: "what-digits-launched",
+        title: "What Digits launched",
+        paragraphs: [
+          "Digits calls its agents \"digits\". Its founder and CEO is Jeff Seibert. The agents take on accounting work and answer questions about the books. Accountants approve and sign off.",
+          "When a new statement arrives, they can start reconciling the account. They can also book payroll, prepare accruals, and work through closes, cleanups and client projects. Tasks come in plain English or on a schedule. One example from Digits: \"Book October payroll from the payroll register and accrue the last three days.\"",
+          "Finished work comes back to the accountants for final review, along with anything that needs a judgment call.",
+        ],
+      },
+      {
+        id: "why-the-ledger-harness-matters",
+        title: "Why the ledger harness matters for AI accounting agents",
+        paragraphs: [
+          "In AI, a harness is the context, tools and controls that decide what an agent knows, what it can do and where it must stop. Digits says most accounting agents build that outside the ledger, with their own memory and instructions, which leaves the firm keeping the agent aligned with the books. Digits builds it inside the ledger.",
+          "Context: a semantic knowledge graph links transactions to vendors, customers, documents, accounts and prior decisions. Tools: the agents use the ledger's native reconciliations, accrual schedules and reporting, the same tools accountants use.",
+          "Controls: firms set what their digits can do, which tools they use and where approval is required. Entries must balance. Locked periods stay locked. Required reviews still apply.",
+          "Record: every agent action is logged under the agent's own name in the team's audit log, with the request behind it. An accountant can trace a number to its source and see who did the work and who signed off.",
+        ],
+      },
+      {
+        id: "digits-own-numbers",
+        title: "The numbers are Digits' own claims",
+        paragraphs: [
+          "Digits says that across hundreds of client closes evaluated with partner firms, its agents reconciled accounts with 100% accuracy. It also says supervising accountants reviewed 1,200+ completed month-end close tasks in two months of testing and rated more than 90% correct and complete.",
+          "These are company claims, not independent results. Digits says it will publish agent benchmarks in Q1.",
+          "Digits also says every flag an accountant raises becomes a test digits must pass from then on. Firms from solo practices to CLA use digits on real books.",
+        ],
+      },
+      {
+        id: "who-can-use-digits",
+        title: "Who can use them today",
+        paragraphs: [
+          "Starting Dec. 7, digits are available to all Digits Certified Firm partners, through their account manager. This is not a button for every owner.",
+          "Digits' pitch: no own agent stack, no extra agent subscription, no hard-to-predict token costs. The ledger stays open to other agents through its API and MCP.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "Agents doing the books is shipping now. The real question is where the agent works and who is accountable.",
+        "I like what Digits describes: work logged under the agent's own name, locked periods that stay locked, and a person who signs off. That fits our posts on [the SEC's call for a human behind the numbers](/blog/sec-chief-accountant-ai-financial-reporting-human-oversight) and on [AI agents that spend money](/blog/ai-agents-spending-money-trust-human-approval). But the numbers are the vendor's own, so treat them as claims.",
+      ],
+    },
+    forYou: [
+      "Ask your accountant whether any AI touches your books.",
+      "Ask whether its work is logged under its own name.",
+      "Ask whether locked periods stay locked, and who signs off.",
+      "Start with a [month-end close checklist](/use-cases/ai-month-end-close-checklist).",
+      "Want AI matching with a person reviewing it? See [automated bank reconciliation](/use-cases/automated-bank-reconciliation), then book a free AI audit.",
+    ],
+    source: {
+      publisher: "CPA Practice Advisor and Digits",
+      title: "Digits introduces SMB accounting agents built into its Agentic General Ledger",
+      note: "CPA Practice Advisor, Dec. 7, 2026, and the Digits blog post \"Meet your digits\". The accuracy and review figures are Digits' own claims, not independent results.",
+      links: [
+        {
+          href: "https://www.cpapracticeadvisor.com/2026/12/07/digits-introduces-smb-accounting-agents-built-into-its-agentic-general-ledger/",
+          label: "Read the CPA Practice Advisor report",
+        },
+        {
+          href: "https://digits.com/blog/meet-your-digits/",
+          label: "Read Meet your digits on the Digits blog",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/sec-chief-accountant-ai-financial-reporting-human-oversight",
+        label: "The SEC on human oversight",
+        text: "A post: why a human must stand behind AI-prepared numbers.",
+      },
+      {
+        href: "/blog/ai-agents-spending-money-trust-human-approval",
+        label: "AI agents and human approval",
+        text: "A post: how much trust AI agents get with money.",
+      },
+      {
+        href: "/blog/ai-estimates-audit-evidence-bdo-survey",
+        label: "AI estimates and audit evidence",
+        text: "A post: what a BDO survey says about AI in audits.",
+      },
+      {
+        href: "/blog/xero-accountable-intelligence-jax-bookkeeping",
+        label: "Xero and AI bookkeeping",
+        text: "A post: Xero's AI assistant for bookkeeping.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Wondering what AI should and should not do in your books?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at where AI can help, and who signs off. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/digits-ai-accounting-agents-ledger-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A woman accountant at a night-time desk studying a large ledger on a monitor, with thin ember lines of light running down the rows.",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "why-the-ledger-harness-matters",
+        image: {
+          src: "/images/blog/digits-ai-accounting-agents-ledger-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "A hand holding a pen over a printed month-end close checklist beside a laptop glowing with ember light.",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "ai-powered-tax-authorities-accountants-not-ready",
     title: "AI-powered tax authorities are coming, and accountants admit they are not ready.",
     seoTitle: "AI-Powered Tax Authorities: Are Accountants Ready?",
