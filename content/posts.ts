@@ -92,6 +92,145 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "byron-ai-1040-preparation-cpa-firms",
+    title: "AI tax preparation for CPA firms: Byron opens complex 1040s to every firm.",
+    seoTitle: "AI Tax Preparation for CPA Firms: Byron Opens 1040s",
+    description:
+      "AI tax preparation for CPA firms now covers complex Form 1040s. Byron opened its individual tax product. What it means with K-1s or multi-state income.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    lead: "[AI tax preparation](/services/ai-accounting) for CPA firms is moving to the hardest personal returns. Byron, an AI agent platform for tax preparation, has opened its individual tax product to all CPA firms. It brings its AI agents to complex Form 1040 returns ahead of busy season. CPA Practice Advisor reported it on Dec. 8, 2026.",
+    glance: [
+      "Byron says its AI agents prepare complex 1040s, and accountants review and approve every return.",
+      "It is built for returns with multiple K-1s, brokerage statements and multi-state income.",
+      "The accuracy numbers are Byron's own claims, and this is a tool for CPA firms, not for do-it-yourself filers.",
+    ],
+    sections: [
+      {
+        id: "what-byron-opened",
+        title: "What Byron opened to CPA firms",
+        paragraphs: [
+          "In a statement dated Dec. 3, Byron co-founder Blaze O'Byrne said the individual tax product is now open to all CPA firms. It is built for returns with multiple K-1s, brokerage statements and multi-state income.",
+          "Individual returns run on the same platform as Byron's business tax product. So a firm can prepare 1040, 1065, 1120 and 1120-S returns in one workflow.",
+          "O'Byrne said: \"We built Byron for business tax first because no one else was.\" He said starting with K-1 processing, \"the hardest work in tax\", gave Byron the foundation to take on complex individual returns, \"which are still largely manual.\"",
+        ],
+      },
+      {
+        id: "what-the-agents-do",
+        title: "What the AI agents do with a client's documents",
+        paragraphs: [
+          "Byron connects to systems firms already use, such as Outlook, SharePoint, Canopy and Truss. It collects client documents and organizes them into a client binder.",
+          "The agents extract every value from W-2s, 1099s, brokerage statements and complex K-1s. That includes footnotes, supplemental statements, K-3s and state K-1s. They build a state summary of income, withholding and credits, traced back to each source document.",
+          "Byron also prepares Excel workpapers in the firm's own format, plus a bookmarked PDF binder with annotations and review notes.",
+        ],
+      },
+      {
+        id: "how-review-works",
+        title: "How AI tax preparation for CPA firms keeps a reviewer in charge",
+        paragraphs: [
+          "AI agents prepare the work. Accountants review and approve it. Byron's site puts it this way: \"Agents handle the prep. Reviewers stay in control.\"",
+          "Every extracted value is source-linked and confidence-scored, so reviewers can go straight to the items that need attention. A prior-year comparison highlights what changed before the return is finalized. Approved data then moves into the firm's existing tax software.",
+          "Firm-wide views show who owns each return, which client documents are outstanding and what is due next. Byron says late K-1s and corrected forms do not send teams back to the start.",
+        ],
+      },
+      {
+        id: "security-and-claims",
+        title: "Security, and the numbers to treat as claims",
+        paragraphs: [
+          "Byron says it is SOC 2 Type II audited. It lists encryption in transit and at rest, U.S.-only data hosting, role-based access controls and a log of every action. It also says customer data is not used to train the underlying models.",
+          "Byron claims accuracy of more than 99% on standard forms and more than 97% on complex K-1s. Its site lists 100+ hours saved per month across active workflows. These are company claims, not independently verified.",
+          "Separately, tax research platform Bizora partnered with Byron, so federal and all-50-state research with cited sources now feeds its agents.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "Complex returns are slow work, so it makes sense that vendors aim AI there. I like the design: source links, confidence scores and a human who approves. It matches [Digits putting agents inside the ledger](/blog/digits-ai-accounting-agents-ledger).",
+        "The sources do not say fees will drop or returns will be faster, so I will not either. Treat Byron's claims as a starting point for questions.",
+      ],
+    },
+    forYou: [
+      "This is a tool for CPA firms. You do not buy it yourself.",
+      "If you have K-1s, brokerage accounts or income in several states, ask your accountant whether AI is used on your return.",
+      "Ask how a person reviews it, and where your documents go.",
+      "Clean records help any preparer. Start with a [year-end bookkeeping cleanup checklist](/use-cases/ai-year-end-bookkeeping-cleanup-checklist).",
+    ],
+    source: {
+      publisher: "CPA Practice Advisor and Byron",
+      title: "Byron Opens AI 1040 Preparation to CPA Firms Before Tax Season",
+      note: "CPA Practice Advisor, Dec. 8, 2026, based on a Byron statement dated Dec. 3, plus Byron's company site and a second CPA Practice Advisor report of Dec. 8 on Bizora. The accuracy and hours-saved figures are Byron's own claims, not independent results.",
+      links: [
+        {
+          href: "https://www.cpapracticeadvisor.com/2026/12/08/byron-opens-ai-1040-preparation-to-cpa-firms-before-tax-season/195442/",
+          label: "Read the CPA Practice Advisor report",
+        },
+        {
+          href: "https://www.usebyron.com/",
+          label: "Visit the Byron site",
+        },
+        {
+          href: "https://www.cpapracticeadvisor.com/2026/12/08/bizoras-tax-research-now-powers-byrons-ai-agents/194909/",
+          label: "Read the Bizora and Byron report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/digits-ai-accounting-agents-ledger",
+        label: "Digits and AI accounting agents",
+        text: "A post: AI agents built into the ledger, with accountants signing off.",
+      },
+      {
+        href: "/blog/ai-powered-tax-authorities-accountants-not-ready",
+        label: "AI-powered tax authorities",
+        text: "A post: why accountants say they are not ready.",
+      },
+      {
+        href: "/blog/turbotax-intelligence-ai-prep-expert-sign-and-file",
+        label: "TurboTax and AI prep",
+        text: "A post: AI tax prep with an expert to sign and file.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    cta: {
+      title: "Wondering where AI fits in your accounting?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at where AI can help, and who reviews it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/byron-ai-1040-preparation-cpa-firms-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A tired accountant at a desk piled with paper tax forms, a laptop glowing ember orange in a dark office at night",
+        caption: "An AI-generated image of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "how-review-works",
+        image: {
+          src: "/images/blog/byron-ai-1040-preparation-cpa-firms-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "A reviewer in a dark office checking a printed source document against a highlighted spreadsheet on a monitor",
+          caption: "An AI-generated image of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "digits-ai-accounting-agents-ledger",
     title: "AI accounting agents are here: Digits puts them inside the ledger.",
     seoTitle: "AI Accounting Agents: Digits Puts Them in the Ledger",
