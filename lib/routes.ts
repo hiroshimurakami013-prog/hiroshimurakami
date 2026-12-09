@@ -155,8 +155,16 @@ const growthPages17 = new Set([
   "/use-cases/ai-vs-ocr-vs-manual-invoice-entry",
   "/use-cases/ai-payment-processor-payout-reconciliation",
 ]);
+// Batch 18 adds no page. It refreshes /locations/los-angeles with "Pick your
+// first AI automation in three questions" (where customers wait, what is
+// retyped, what happens at night or at the weekend, each linked to an existing
+// use case) and one FAQ on whether a business is ready. The Byron and Digits
+// posts ("Quick answers") take 2026-12-09 from their own dateModified.
+const GROWTH_BATCH_18 = "2026-12-09";
+const growthPages18 = new Set(["/locations/los-angeles"]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages18, GROWTH_BATCH_18],
   [growthPages17, GROWTH_BATCH_17],
   [growthPages16, GROWTH_BATCH_16],
   [growthPages15, GROWTH_BATCH_15],

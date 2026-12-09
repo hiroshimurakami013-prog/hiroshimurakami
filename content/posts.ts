@@ -206,6 +206,28 @@ export const POSTS: Post[] = [
         text: "Every post on the blog, newest first.",
       },
     ],
+    faqs: [
+      {
+        question: "What is Byron?",
+        answer:
+          "Byron is an AI agent platform for tax preparation used by CPA firms. In December 2026 it opened its individual tax product to all CPA firms, so its AI agents now prepare complex Form 1040 returns alongside 1065, 1120 and 1120-S business returns. Accountants review and approve every return.",
+      },
+      {
+        question: "Can AI prepare a complex 1040 with K-1s and multi-state income?",
+        answer:
+          "Byron says its agents extract every value from W-2s, 1099s, brokerage statements and complex K-1s, including K-3s and state K-1s, and build a state summary traced to each source document. An accountant at the firm still reviews and approves the return before the data moves into the firm's tax software.",
+      },
+      {
+        question: "How accurate is Byron?",
+        answer:
+          "Byron claims more than 99% accuracy on standard forms and more than 97% on complex K-1s, and its site lists 100+ hours saved per month across active workflows. These are the company's own claims, not independently verified results.",
+      },
+      {
+        question: "Can a small business owner use Byron for their own return?",
+        answer:
+          "No. It is a tool for CPA firms, not for do-it-yourself filers. In my opinion, if your return has K-1s, brokerage accounts or income in several states, ask your accountant whether AI is used on it, how a person reviews it and where your documents go.",
+      },
+    ],
     cta: {
       title: "Wondering where AI fits in your accounting?",
       text: "Book a free 30 minute call or send me a message on Instagram. We can look at where AI can help, and who reviews it. No obligation.",
@@ -239,7 +261,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-08",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-09",
     lead: "[AI accounting agents](/services/ai-accounting) are no longer just a pitch. On Dec. 7, 2026, Digits, an AI-native accounting platform, released what it says are the first ledger-harnessed accounting agents for small and medium-sized businesses. They are built into its Agentic General Ledger. CPA Practice Advisor reported it.",
     glance: [
       "Digits says its agents do reconciliations, payroll, accruals and closes, and accountants sign off.",
@@ -345,6 +367,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What are Digits accounting agents?",
+        answer:
+          "Digits, an AI-native accounting platform, calls its agents \"digits\". Released on Dec. 7, 2026, they are built into its Agentic General Ledger and can reconcile accounts, book payroll, prepare accruals and work through closes. Accountants review the finished work and sign off.",
+      },
+      {
+        question: "What does a ledger-harnessed AI agent mean?",
+        answer:
+          "In AI, a harness is the context, tools and controls that decide what an agent knows, what it can do and where it must stop. Digits builds it inside the ledger: the agents use the ledger's own reconciliations and accrual schedules, entries must balance, locked periods stay locked, and every action is logged under the agent's own name.",
+      },
+      {
+        question: "How accurate are the Digits agents?",
+        answer:
+          "Digits says its agents reconciled accounts with 100% accuracy across hundreds of client closes evaluated with partner firms, and that supervising accountants rated more than 90% of 1,200+ close tasks correct and complete. These are company claims, not independent results. Digits says it will publish agent benchmarks in Q1.",
+      },
+      {
+        question: "Can a small business owner turn on Digits agents directly?",
+        answer:
+          "Not on their own. Starting Dec. 7, the agents are available to Digits Certified Firm partners through their account manager. In my opinion, the useful step for an owner is to ask their accountant whether any AI touches the books, whether its work is logged and who signs off.",
       },
     ],
     cta: {

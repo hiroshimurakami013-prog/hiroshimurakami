@@ -99,6 +99,56 @@ export const LOS_ANGELES: LocationDetail = {
       ],
     },
     {
+      kind: "points",
+      heading: "Pick your first AI automation in three questions",
+      intro:
+        "You can answer these on your own, in an afternoon, before talking to anyone. Whichever question gets the most uncomfortable answer is usually where the first system belongs.",
+      points: [
+        {
+          title: "Where do customers wait longest for a reply?",
+          text: "Check your missed call log, your voicemail and the time stamps on last week's web enquiries. If callers from across the city end up in voicemail while your team is out on jobs or stuck on the freeway, start with the phone. If form leads sit until the next morning, start with the first reply.",
+          links: [
+            {
+              href: "/use-cases/missed-calls-at-the-front-desk",
+              label: "Missed calls at the front desk",
+            },
+            {
+              href: "/use-cases/instant-callback-for-web-leads",
+              label: "Instant callback for web leads",
+            },
+          ],
+        },
+        {
+          title: "Which task gets retyped from one tool into another?",
+          text: "Watch for the moment someone copies a name, an order or an invoice total from one screen into a second one. Booking app to spreadsheet, inbox to accounting package, supplier invoice to the books. A task retyped every day is a strong candidate, because the rules are already known and the result is easy to check.",
+          links: [
+            {
+              href: "/use-cases/data-entry-across-tools",
+              label: "Data entry across tools",
+            },
+            {
+              href: "/use-cases/ai-accounts-payable-invoice-capture",
+              label: "AI accounts payable invoice capture",
+            },
+          ],
+        },
+        {
+          title: "Which task happens at night or at the weekend?",
+          text: "If you answer customer messages from the couch, or catch up on receipts on a Sunday, write down how often. Work that only gets done outside business hours is the work a system can take first, with a person reading the summary the next morning.",
+          links: [
+            {
+              href: "/use-cases/after-hours-customer-support",
+              label: "After-hours customer support",
+            },
+            {
+              href: "/use-cases/ai-expense-categorization",
+              label: "AI expense categorization",
+            },
+          ],
+        },
+      ],
+    },
+    {
       kind: "split",
       heading: "Many languages, one front desk",
       paragraphs: [
@@ -175,6 +225,11 @@ export const LOS_ANGELES: LocationDetail = {
       question: "Which service should a Los Angeles business start with?",
       answer:
         "Whichever problem costs you the most today. For many service businesses that is missed calls, for others it is slow lead replies or books that are always behind. The free AI audit exists to find that answer with you, with no obligation.",
+    },
+    {
+      question: "How do I know if my business is ready for AI automation?",
+      answer:
+        "You are ready if three things are true. There is a task your team repeats every week in roughly the same way. One person owns that task and can explain how it should be done. And someone has time to review what the AI does, at least for the first few weeks. Software and budget questions come after that.",
     },
     {
       question: "Do you set up AI receptionists for Los Angeles businesses?",
