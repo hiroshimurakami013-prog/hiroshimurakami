@@ -62,10 +62,10 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
   },
 
   "automated-bank-reconciliation": {
-    seoTitle: "AI Bank Reconciliation and Matching | Hiroshi Murakami",
+    seoTitle: "AI Bank Reconciliation: How It Works | Hiroshi Murakami",
     seoDescription:
-      "AI bank reconciliation explained: transaction matching of bank lines to invoices, receipts and payouts every day, with a short exception list for a person.",
-    lead: "AI powered bank reconciliation matches each bank and card line to the invoice, bill, receipt or payout it belongs to, proposes each match with a short reason, and flags the exceptions for a person. It does not move money or decide unclear lines. A person you name reviews the exceptions and signs off the reconciliation.",
+      "How AI in bank reconciliation works: it matches bank and card lines to invoices, receipts and payouts, flags exceptions, and a person signs off.",
+    lead: "AI bank reconciliation uses AI to match each bank and card line to the invoice, bill, receipt or payout it belongs to. In practice, AI in bank reconciliation does three jobs: it proposes each match with a short reason, it splits bundled payouts into the payments and fees inside them, and it lists the lines it cannot place for a person. It does not move money or decide unclear lines, and a person you name reviews the exceptions and signs off the reconciliation.",
     guides: {
       heading: "Which reconciliation guide should you read?",
       items: [
@@ -186,7 +186,45 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
         answer:
           "No. It removes the line by line matching, so your bookkeeper spends time on the exceptions, the judgement calls and advice. The aim is that their time goes further, not that the role disappears.",
       },
+      {
+        question: "How is AI in bank reconciliation different from bank rules?",
+        answer:
+          "A bank rule matches text you wrote in advance, such as a payee name, and does the same thing every time. AI weighs several signals together, copes with names that change and amounts that combine or split, and takes your past corrections into account. Rules still suit fixed, recurring lines such as rent, so most setups keep both: rules for the predictable lines, AI for the rest.",
+      },
+      {
+        question: "What happens to a bank line the AI cannot match?",
+        answer:
+          "It stays unreconciled and goes on the exception list with the most likely candidates beside it. Nothing is forced into a match to make the numbers agree. A person picks the right entry, splits the line, or asks the client or a colleague what it was, and that decision is logged and used for similar lines later.",
+      },
+      {
+        question: "How often should AI reconciliation run?",
+        answer:
+          "Matching can run every day as the bank feed updates, while a person reviews the exceptions on a rhythm that suits the volume, often weekly for a small business, and signs off the full reconciliation at month end. The point is to keep the backlog small, so the questions about unknown lines are asked while people still remember the answer.",
+      },
     ],
+    readNext: [
+      {
+        href: "/tools/accounting-automation-savings-calculator",
+        label: "Accounting automation savings calculator",
+        text: "Four numbers you already know, including how many bank and card accounts you reconcile, give a rough estimate of the hours and dollars AI could save each month. It runs in your browser and stores nothing.",
+      },
+      {
+        href: "/use-cases/ai-month-end-close-checklist",
+        label: "A month-end close checklist that AI works through",
+        text: "Where reconciliation sits in the close, and which steps AI can prepare for review.",
+      },
+      {
+        href: "/blog/xero-accountable-intelligence-jax-bookkeeping",
+        label: "Xero AI bookkeeping: JAX reconciles, you approve",
+        text: "From the blog: what Xero announced about AI reconciling bank lines, and what to check before relying on it.",
+      },
+      {
+        href: "/blog/ai-agents-spending-money-trust-human-approval",
+        label: "Why people want an AI copilot for their books",
+        text: "From the blog: what a survey on AI agents and human approval means for who signs off your reconciliation.",
+      },
+    ],
+    contactBlock: true,
   },
 
   "faster-month-end-reporting": {

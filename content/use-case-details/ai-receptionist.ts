@@ -169,10 +169,10 @@ export const AI_RECEPTIONIST_DETAILS: Record<string, UseCaseDetail> = {
   },
 
   "ai-receptionist-for-accounting-firms": {
-    seoTitle: "AI Receptionist for Accountants | Hiroshi Murakami",
+    seoTitle: "AI Receptionist for Accountants and CPA Firms",
     seoDescription:
-      "What an AI receptionist does for accountants and CPA firms: answers calls, books consultations, routes urgent calls, takes messages. No tax advice.",
-    lead: "An AI receptionist for accountants answers the firm's phone when the team cannot, especially in tax season. It handles routine calls such as booking a consultation, document drop-off and \"did you receive my forms?\", takes a message for everything else and passes it to the right accountant with a written summary. It never gives tax advice.",
+      "An AI receptionist for accountants answers calls in tax season, books consultations, logs document questions and flags urgent calls. No tax advice.",
+    lead: "An AI receptionist for accountants is a phone assistant that answers your firm's calls when the team cannot, above all in tax season, and only says what the firm has approved. It books consultations into the right accountant's calendar, gives document drop-off and portal instructions, takes \"did you receive my forms?\" and status questions as messages, and flags urgent calls such as a notice with a deadline. Everything else reaches the right accountant as a written summary. It never gives tax advice and never says whether a return is ready or filed.",
     scope: {
       heading: "What it can and cannot handle",
       can: [
@@ -313,7 +313,40 @@ export const AI_RECEPTIONIST_DETAILS: Record<string, UseCaseDetail> = {
         answer:
           "Yes. It introduces itself as an AI assistant for the firm, and anyone who prefers a person can leave a message or be transferred.",
       },
+      {
+        question: "What does an AI receptionist for an accounting firm cost?",
+        answer:
+          "It depends on call volume, the hours it covers and what it connects to, such as calendars or a client portal. After the free AI audit you get a written quote for the setup and a separate estimate of the running costs, mostly the phone line and AI call minutes, so you can compare it fairly with seasonal front desk help or an answering service. The worked example above uses an assumed figure, not a quote.",
+      },
+      {
+        question: "When should a firm set it up before tax season?",
+        answer:
+          "Well before the busiest weeks. Writing the approved answers, connecting calendars, test calls and a short period of reading call summaries all take time, and the adjustments are easier while the phone is still quiet. Starting in the middle of a deadline rush leaves no room to fix the wording.",
+      },
+      {
+        question: "How does it keep client information confidential?",
+        answer:
+          "It confirms who is calling before discussing any client matter, keeps tax details out of call summaries unless they are needed, and cannot open client files or your portal unless you choose to connect them. Recordings are announced and kept only as long as you decide. It works inside the firm's own data security plan and does not replace it.",
+      },
     ],
+    readNext: [
+      {
+        href: "/use-cases/automated-bank-reconciliation",
+        label: "AI bank reconciliation for client books",
+        text: "The other half of a quieter tax season: AI prepares the bank matching across client files and the team reviews the exceptions.",
+      },
+      {
+        href: "/blog/accounting-firms-ai-adoption-no-policy",
+        label: "AI policy for accounting firms",
+        text: "From the blog: a Rightworks survey on how many accounting and tax firms use AI without a formal policy, and the questions worth asking about it.",
+      },
+      {
+        href: "/blog/ai-controls-accounting-firm-insurance-premiums",
+        label: "AI risk and accounting firm insurance",
+        text: "From the blog: why insurers increasingly look at a firm's AI controls, such as human review and data protection, when setting E&O terms.",
+      },
+    ],
+    contactBlock: true,
   },
 
   "ai-receptionist-buyer-checklist": {

@@ -1,6 +1,10 @@
 // The explicit .ts extension lets scripts/check-links.mjs import this file
 // directly with Node's type stripping.
 import { ABOUT_PATH } from "../content/about.ts";
+import {
+  PUBLISHED_CASE_STUDIES,
+  assertPublishable,
+} from "../content/case-studies.ts";
 import { LOCATIONS } from "../content/locations.ts";
 import { POSTS } from "../content/posts.ts";
 import { SERVICES } from "../content/services.ts";
@@ -173,8 +177,21 @@ const GROWTH_BATCH_19 = "2026-12-10";
 const growthPages19 = new Set([
   "/use-cases/why-bank-reconciliation-does-not-balance",
 ]);
+// Week 1 (2026-12-10, same day as batch 19) refreshes the three pages that
+// already get Search Console impressions: /locations/pasadena (AI consulting
+// and AI automation lead, three FAQs, links to the calculator and two posts),
+// the bank reconciliation pillar ("AI in bank reconciliation" lead, three
+// FAQs, more links) and the accounting firm receptionist (lead, three FAQs,
+// more links). All three end with the shared contact block.
+const WEEK_1 = "2026-12-10";
+const week1Pages = new Set([
+  "/locations/pasadena",
+  "/use-cases/automated-bank-reconciliation",
+  "/use-cases/ai-receptionist-for-accounting-firms",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [week1Pages, WEEK_1],
   [growthPages19, GROWTH_BATCH_19],
   [growthPages18, GROWTH_BATCH_18],
   [growthPages17, GROWTH_BATCH_17],
@@ -215,6 +232,12 @@ export const ROUTES: SiteRoute[] = [
   { path: "/locations", lastModified: FIRST_VERSION },
   ...LOCATIONS.map((l) => dated(`/locations/${l.slug}`)),
   { path: SAVINGS_CALCULATOR.path, lastModified: GROWTH_BATCH_2 },
+  // Only published case studies, each checked for a real result and source.
+  // Drafts (published: false) never reach the sitemap or the link checker.
+  ...PUBLISHED_CASE_STUDIES.map((c) => {
+    assertPublishable(c);
+    return { path: `/case-studies/${c.slug}`, lastModified: c.lastModified };
+  }),
   { path: "/blog", lastModified: POSTS[0]?.datePublished ?? "2026-10-29" },
   ...POSTS.map((p) => ({
     path: `/blog/${p.slug}`,

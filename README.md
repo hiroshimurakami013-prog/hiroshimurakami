@@ -13,12 +13,13 @@ All routes are statically generated (every route in `lib/routes.ts` plus a brand
 - `/`: home, positioning for AI automation and AI accounting, services, use case highlights, the Los Angeles area band, process, the latest blog posts, a short FAQ and a closing call to action.
 - `/about`: who Hiroshi Murakami is, what the work covers, how it runs and where to find the profiles. Copy in `content/about.ts`, ProfilePage, Person and FAQPage JSON-LD.
 - `/services` and 8 service pages under `/services/<slug>`.
-- `/use-cases` and 41 use case pages under `/use-cases/<slug>`, at least three per service (AI Accounting has fifteen, AI Receptionist six, Custom CRM and Workflow Automation five). They are illustrative scenarios, labelled "Use case". A use case may have a worked example (`example`, figures labelled as assumptions, never client results), a visible FAQ (`faqs`), related use cases (`seeAlso`), a "What it can and cannot handle" list under the lead (`scope`, rendered by `app/components/scope-list.tsx`, with optional `canLabel` and `cannotLabel` to rename its two columns, such as "Good signs" and "Red flags"), a prominent notice under the lead (`notice`, such as "General information only, not tax or accounting advice"), a titled list after the steps (`causes`, such as common causes and how to spot each) and a short link under the lead to a closely related use case (`leadLink`; the build fails if its slug does not exist).
+- `/use-cases` and 41 use case pages under `/use-cases/<slug>`, at least three per service (AI Accounting has fifteen, AI Receptionist six, Custom CRM and Workflow Automation five). They are illustrative scenarios, labelled "Use case". A use case may have a worked example (`example`, figures labelled as assumptions, never client results), a visible FAQ (`faqs`), related use cases (`seeAlso`), a "What it can and cannot handle" list under the lead (`scope`, rendered by `app/components/scope-list.tsx`, with optional `canLabel` and `cannotLabel` to rename its two columns, such as "Good signs" and "Red flags"), a prominent notice under the lead (`notice`, such as "General information only, not tax or accounting advice"), a titled list after the steps (`causes`, such as common causes and how to spot each) a short link under the lead to a closely related use case (`leadLink`; the build fails if its slug does not exist), extra "Keep reading" links to posts, the calculator or other pages (`readNext`) and the full contact block in the closing call to action (`contactBlock`).
 - `/tools/accounting-automation-savings-calculator`: a free calculator (client component, runs in the browser, stores and sends nothing). Copy, FAQ and the assumptions it uses live in `content/tools.ts`. Linked from the shared footer, the AI Accounting service page and the AI accounting use cases.
 - `/llms.txt`: a plain summary of the site and key pages for AI assistants, built by `app/llms.txt/route.ts` from the content modules (so its URLs follow `SITE_URL`). `/llms-full.txt` has the text of the key pages in one file. Shared helpers are in `lib/llms.ts`.
 - `/feed.xml`: RSS 2.0 feed of the blog, built from `content/posts.ts`.
 - `/locations` and 10 Los Angeles area city pages under `/locations/<city>`, each with its own angle, remote-first.
 - `/blog` and posts under `/blog/<slug>`: short posts for owners and accountants that report on a published source, credit and link it, and label the author's own opinion.
+- `/case-studies/<slug>`: client case studies, only when published (see "Case studies"). None is published yet.
 - `/privacy`, `/terms`, `/data-deletion`: legal pages. Their URLs must not change (a Meta app links to them).
 
 Every page has a unique title and description, a canonical URL, Open Graph and Twitter tags, a generated Open Graph image and JSON-LD. Deep pages have breadcrumbs. Pages that show a visible FAQ (home, services, cities, use cases and posts with `faqs`, the calculator) also emit FAQPage JSON-LD built from the same list, so markup and screen always match. The home page carries the Person (Hiroshi Murakami) and ProfessionalService entities with `sameAs` to Instagram and Facebook; blog posts use the same Person as author.
@@ -50,7 +51,7 @@ Every page has a unique title and description, a canonical URL, Open Graph and T
 - Blog posts: `content/posts.ts` (see "Blog" below).
 - After a content change, update the date for that page in `lib/routes.ts` (it becomes the sitemap `lastmod` and the visible "Last updated" date on service, use case and city pages; a new blog post does not change it). Services, use cases and cities may have `keyFacts`, shown as "The short version": each sentence must make sense on its own and be supported by the page, then run `npm run build`, `npm run lint` and `npm run check`.
 
-Rules for all copy: "AI" in capitals, no em or en dashes, no invented clients, testimonials, statistics or guarantees, no contact details other than Instagram and Facebook. Titles stay at 60 characters or fewer and descriptions at 155 or fewer; the checker enforces these.
+Rules for all copy: "AI" in capitals, no em or en dashes, no invented clients, testimonials, statistics or guarantees, no contact details other than the booking link, Instagram, Facebook, LinkedIn and the optional email from `NEXT_PUBLIC_CONTACT_EMAIL`. Titles stay at 60 characters or fewer and descriptions at 155 or fewer; the checker enforces these.
 
 ## Blog
 
@@ -108,9 +109,34 @@ npm run check   # after a build
 
 ## Contact and placeholders
 
-The "Book a free AI audit" button opens the Calendly scheduler (`CALENDLY_URL` in `lib/site.ts`) as a popup through `app/components/booking-link.tsx`. Calendly loads lazily on first hover, focus, touch or click, and the link falls back to a plain new tab. Other contact channels are the Instagram profile and Facebook page (`INSTAGRAM`, `FACEBOOK`). There is no email address or phone number on the site.
+The "Book a free AI audit" button opens the Calendly scheduler (`CALENDLY_URL` in `lib/site.ts`) as a popup through `app/components/booking-link.tsx`. Calendly loads lazily on first hover, focus, touch or click, and the link falls back to a plain new tab. Other contact channels are the Instagram profile, Facebook page and LinkedIn profile (`INSTAGRAM`, `FACEBOOK`, `LINKEDIN`). There is no phone number on the site.
+
+### Contact email (optional)
+
+| Variable | Default | Effect |
+| --- | --- | --- |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | empty | The public email address. While empty (or not a valid address), no email appears anywhere. When set, `ContactBlock` shows it as a `mailto:` link and `/llms.txt` names it. |
+
+It is read at build time into `CONTACT_EMAIL` in `lib/site.ts`, so a change needs a redeploy. Set it in Vercel (Settings, Environment Variables, Production) only once the address is real and monitored; never hard-code one in the repo. To try it locally, put it in `.env.local` (git ignores it) and run `npm run build`.
+
+`app/components/contact-block.tsx` (`ContactBlock`) lists every channel in one row: the booking button, the email when set, then Instagram, Facebook and LinkedIn in new tabs. It is passed to the closing call to action as `<ClosingCta actions={<ContactBlock />} />`. /about always uses it; a use case or city page opts in with `contactBlock: true` in its detail (today /locations/pasadena, /use-cases/automated-bank-reconciliation and /use-cases/ai-receptionist-for-accounting-firms).
 
 Use cases are illustrative scenarios, labelled "Use case". They are not client case studies and contain no client names or metrics.
+
+## Case studies
+
+Real client case studies live in `content/case-studies.ts` (typed `CaseStudy`) and render at `/case-studies/<slug>` through `app/case-studies/[slug]/page.tsx`, with sections for the client type, the problem, what was built, the measured result and a client quote. There is no listing page yet; add one only when there are several published case studies.
+
+The file holds one entry, `case-study-template`, with `published: false`. It is a template, not a client. A draft is never linked or listed, is not in `lib/routes.ts` or the sitemap, answers 404 in a production build and is noindex when previewed with `npm run dev` (open `/case-studies/case-study-template`).
+
+To add one:
+
+1. Copy the template entry, give it a new `slug`, and keep `published: false` while you write.
+2. Replace every `[Placeholder]` and "Result to be added after client approval" with real, client-approved facts. A client may stay anonymous ("a 12 person CPA firm in Pasadena"), but nothing may be invented.
+3. Fill `result` with a real measured number before and after (with units), the period and method, and the `source` (for example the client's timesheets or the accounting software report, and who confirmed it). No estimates and no figures from worked examples.
+4. Add a `quote` only with the client's written approval, and set `approved: true`; otherwise set `quote: null`.
+5. Set `published: true` and `lastModified`. The route then joins `lib/routes.ts` and the sitemap by itself, and `assertPublishable()` fails the build if placeholder text, a number or a source is missing or the quote is not approved.
+6. Link it from at least one page (for example its service page), or `npm run check` reports it as an orphan. Then run `npm run build`, `npm run lint` and `npm run check`.
 
 ## Assets
 

@@ -6,6 +6,7 @@ import { PROCESS_STEPS, SERVICES } from "@/content/services";
 import { aboutJsonLd } from "@/lib/schema";
 import { FACEBOOK, INSTAGRAM, LINKEDIN, pageMetadata } from "@/lib/site";
 import Breadcrumbs, { type Crumb } from "../components/breadcrumbs";
+import ContactBlock from "../components/contact-block";
 import { ClosingCta, PrimaryCta } from "../components/cta";
 import FaqSection from "../components/faq-section";
 import JsonLd from "../components/json-ld";
@@ -234,7 +235,7 @@ export default function AboutPage() {
 
         <FaqSection title="Common questions" faqs={ABOUT.faqs} />
 
-        <ClosingCta />
+        <ClosingCta actions={<ContactBlock />} />
       </main>
 
       <SiteFooter />

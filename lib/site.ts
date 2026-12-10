@@ -24,6 +24,19 @@ export const INSTAGRAM = "https://www.instagram.com/hiroshimurakami013";
 export const FACEBOOK = "https://www.facebook.com/1252933767913035";
 export const LINKEDIN = "https://www.linkedin.com/in/hiroshi-murakami-342689223";
 
+/**
+ * Optional public email address, read at build time from
+ * NEXT_PUBLIC_CONTACT_EMAIL. Empty by default: the address is not known yet
+ * and must never be invented. While empty, no email appears anywhere. A value
+ * that does not look like an address is ignored.
+ */
+const rawContactEmail = (process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "").trim();
+export const CONTACT_EMAIL = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(
+  rawContactEmail,
+)
+  ? rawContactEmail
+  : "";
+
 /** The RSS feed of the blog, and the title feed readers show. */
 export const FEED_PATH = "/feed.xml";
 export const FEED_TITLE = `${SITE_NAME} blog`;

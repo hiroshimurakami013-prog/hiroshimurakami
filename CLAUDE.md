@@ -8,7 +8,9 @@ Next.js site for Hiroshi Murakami, who builds AI for small and mid-size business
 ## Contact and call to action
 - Primary CTA everywhere: "Book a free AI audit" (`CTA_LABEL` in `lib/site.ts`), opening the Calendly 30 minute call (`CALENDLY_URL`) as a popup through `BookingLink`.
 - Secondary: the Instagram profile https://www.instagram.com/hiroshimurakami013 and the Facebook Page https://www.facebook.com/1252933767913035.
-- There is no email address, phone number or office address. Never invent contact details.
+- Email is optional: `CONTACT_EMAIL` in `lib/site.ts` reads `NEXT_PUBLIC_CONTACT_EMAIL` at build time and is empty by default. While it is empty no email appears anywhere. Never hard-code or invent an address; the owner sets the env var when there is a real one.
+- `app/components/contact-block.tsx` (`ContactBlock`) shows every channel in one row: the booking button, the email as a mailto link only when set, Instagram, Facebook and LinkedIn. Pass it to `ClosingCta` as `actions` (pages opt in with `contactBlock: true` on a use case or city detail; /about always uses it).
+- There is no phone number or office address. Never invent contact details.
 
 ## Hard rules
 - Always write "AI" in capitals in all copy, alt text and metadata.
@@ -28,6 +30,7 @@ Copy lives in typed modules under `content/`, rendered by shared templates. Edit
 - `content/locations.ts`: the 10 Los Angeles area cities. Each city's copy, sections, FAQ, use cases and neighbours in `content/location-details/<city>.ts`. Rendered by `app/locations/[city]/page.tsx`.
 - `content/posts.ts`: blog posts (`Post`), newest first, each reporting on a credited source with the opinion labelled. Rendered by `app/blog/[slug]/page.tsx` and listed on `/blog`. See README "Blog".
 - `content/images.ts`: scene image paths, sizes and alt text.
+- `content/case-studies.ts`: client case studies (`CaseStudy`), rendered by `app/case-studies/[slug]/page.tsx`. Only `published: true` entries reach `lib/routes.ts`, the sitemap and links; drafts are 404 in production builds and noindex in dev. `assertPublishable()` fails the build if a published entry has placeholder text, no real before and after number, no source or an unapproved quote. See README "Case studies".
 - `lib/routes.ts`: every public page and its last content date (feeds the sitemap and the checker). Add new pages here.
 - `lib/site.ts`: `SITE_URL`, `INDEXABLE`, contact links, `pageMetadata()`. `lib/schema.ts`: JSON-LD builders (no address, rating or review markup).
 

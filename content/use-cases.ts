@@ -102,6 +102,17 @@ export type UseCaseDetail = {
   example?: WorkedExample;
   /** Optional visible FAQ, also emitted as FAQPage JSON-LD. */
   faqs?: UseCaseFaq[];
+  /**
+   * Optional extra "Keep reading" links, after the related use cases: blog
+   * posts, the savings calculator or other pages. Internal paths only;
+   * npm run check fails on any that do not resolve.
+   */
+  readNext?: { href: string; label: string; text: string }[];
+  /**
+   * Optional: end the page with the full contact block (booking, email when
+   * set, Instagram, Facebook and LinkedIn) instead of the default buttons.
+   */
+  contactBlock?: boolean;
 };
 
 export type UseCase = {
@@ -148,9 +159,9 @@ const CARDS: Omit<UseCase, "detail">[] = [
   {
     slug: "automated-bank-reconciliation",
     service: "ai-accounting",
-    title: "Bank reconciliation that eats days each month",
+    title: "AI bank reconciliation, without days of matching each month",
     summary:
-      "Bank lines are matched to invoices and receipts automatically, leaving a short list of exceptions for a person.",
+      "AI matches bank and card lines to invoices, receipts and payouts every day, leaving a short list of exceptions for a person to approve.",
     relatedService: "ai-follow-ups",
     locations: ["los-angeles", "pasadena", "beverly-hills", "torrance"],
     highlight: true,
@@ -393,13 +404,14 @@ const CARDS: Omit<UseCase, "detail">[] = [
     service: "ai-receptionist",
     title: "An AI receptionist for accountants and accounting firms",
     summary:
-      "Document drop-offs, appointment requests and \"did you get my forms?\" calls answered and logged, while accountants stay in their meetings. No tax advice from the AI.",
+      "For accountants and CPA firms: document drop-offs, appointment requests and \"did you get my forms?\" calls answered and logged, while accountants stay in their meetings. No tax advice from the AI.",
     relatedService: "ai-accounting",
     locations: ["pasadena", "beverly-hills", "glendale", "los-angeles"],
     seeAlso: [
       "missed-calls-at-the-front-desk",
       "after-hours-calls",
       "ai-receptionist-buyer-checklist",
+      "ai-receptionist-vs-answering-service-vs-voicemail",
     ],
   },
   {

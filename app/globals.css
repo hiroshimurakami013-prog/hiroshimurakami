@@ -334,6 +334,26 @@ main:focus {
   }
 }
 
+/* Contact block: the booking button, then email (when set) and profiles as
+   ghost buttons that wrap on narrow screens. */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.contact-links .btn {
+  gap: 0.6rem;
+  min-height: 3rem;
+  padding-inline: 1.15rem;
+}
+.contact-links .btn span:not(.sr-only) {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
 .magnetic {
   display: inline-block;
   max-width: 100%;

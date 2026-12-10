@@ -18,6 +18,7 @@ import { scenarioJsonLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
 import AreaBand from "../../components/area-band";
 import Breadcrumbs, { type Crumb } from "../../components/breadcrumbs";
+import ContactBlock from "../../components/contact-block";
 import { ClosingCta, PrimaryCta } from "../../components/cta";
 import FaqSection from "../../components/faq-section";
 import GuideList from "../../components/guide-list";
@@ -109,6 +110,7 @@ export default async function UseCasePage({
           ]
         : [];
     }),
+    ...(detail.readNext ?? []),
     {
       href: "/use-cases",
       label: "All use cases",
@@ -400,6 +402,7 @@ export default async function UseCasePage({
         <ClosingCta
           title="Does this sound like your business?"
           text={`Book a free AI audit. We look at how this work is handled today and whether ${service.name} would help, with a person in charge of what matters. No obligation.`}
+          actions={detail.contactBlock ? <ContactBlock /> : undefined}
         />
       </main>
 

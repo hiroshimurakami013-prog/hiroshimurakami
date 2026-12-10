@@ -77,7 +77,12 @@ export type LocationDetail = {
   serviceNotes: Partial<Record<ServiceSlug, string>>;
   /** Three to five use cases, each with a note on why it fits this city. */
   useCases: { slug: string; note: string }[];
-  /** Three to seven questions unique to this city, also as FAQPage JSON-LD. */
+  /**
+   * Optional: end the page with the full contact block (booking, email when
+   * set, Instagram, Facebook and LinkedIn) instead of the default buttons.
+   */
+  contactBlock?: boolean;
+  /** Three to eleven questions unique to this city, also as FAQPage JSON-LD. */
   faqs: CityFaq[];
   /** Nearby cities, linked at the foot of the page. */
   neighbours: LocationSlug[];

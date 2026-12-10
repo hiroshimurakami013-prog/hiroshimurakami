@@ -5,11 +5,11 @@ import type { LocationDetail } from "../locations.ts";
 // trust, so the page leads with accuracy and review rather than speed.
 
 export const PASADENA: LocationDetail = {
-  seoTitle: "AI for Pasadena Firms and Practices | Hiroshi Murakami",
+  seoTitle: "AI Consulting and Automation in Pasadena | Hiroshi Murakami",
   seoDescription:
-    "AI for Pasadena professional firms, medical practices and research-minded teams: front desk cover, internal knowledge assistants and reconciliation.",
+    "AI consulting and AI automation in Pasadena for professional firms and practices: a free AI audit, one narrow first project and a person checking it.",
   headline: "Careful AI for Pasadena's firms, practices and research-minded teams",
-  lead: "For AI consulting and AI automation in Pasadena, I work remotely with professional firms, medical practices and research-minded teams to find the repetitive work AI can safely take on, then build it with a person reviewing what matters. Good first projects here are an internal assistant that answers staff questions from the firm's own documents, AI reconciliation for busy books and overflow call cover for the front desk. Pasadena is known for science and research, for healthcare and for law, accounting, wealth management, architecture and engineering firms, where a wrong answer to a client is worse than a slow one. So this page starts with how the AI is checked, and only then with what it does.",
+  lead: "AI consulting in Pasadena, the way I offer it, is remote-first: a free AI audit on a video call to find one repetitive task worth handing over, then AI automation built on your own documents and software, with a person you name checking the output before anything reaches a client. I work this way with professional firms, medical practices and research-minded teams. Good first projects here are an internal assistant that answers staff questions from the firm's own documents, AI reconciliation for busy books and overflow call cover for the front desk. Pasadena is known for science and research, for healthcare and for law, accounting, wealth management, architecture and engineering firms, where a wrong answer to a client is worse than a slow one. So this page starts with how the AI is checked, and only then with what it does.",
   keyFacts: [
     "Hiroshi Murakami offers AI consulting to Pasadena businesses remotely, with every meeting held online.",
     "AI consulting for a Pasadena business starts with a free AI audit on a video call.",
@@ -33,6 +33,10 @@ export const PASADENA: LocationDetail = {
           title: "People sign off on what matters",
           text: "Reconciliations are prepared by AI and approved by a person. Client advice, clinical questions and anything with legal weight always go to a professional. The AI drafts and sorts, it does not decide.",
           links: [
+            {
+              href: "/tools/accounting-automation-savings-calculator",
+              label: "Estimate the bookkeeping hours AI could save",
+            },
             {
               href: "/use-cases/ai-year-end-bookkeeping-cleanup-checklist",
               label: "Getting the books ready for your tax preparer",
@@ -100,6 +104,12 @@ export const PASADENA: LocationDetail = {
         {
           title: "How it is reviewed",
           text: "Before launch, the people who know the subject mark sample answers as right, wrong or unclear, in shared online sessions. Afterwards a named reviewer keeps approving what leaves the firm, and more is added only once that reviewer is satisfied.",
+          links: [
+            {
+              href: "/blog/do-accountants-check-ai-output",
+              label: "Do accountants check AI output? What one survey found",
+            },
+          ],
         },
       ],
     },
@@ -148,6 +158,12 @@ export const PASADENA: LocationDetail = {
         {
           title: "Know how to leave before you start",
           text: "Write down where your data will live, how to export it, how to delete it from the tool and who holds the logins. The accounts should belong to the firm, so turning the AI off never means losing your documents or your history.",
+          links: [
+            {
+              href: "/blog/accounting-firms-ai-adoption-no-policy",
+              label: "Why many firms using AI still have no written policy",
+            },
+          ],
         },
       ],
     },
@@ -226,11 +242,27 @@ export const PASADENA: LocationDetail = {
         "A typical plan runs about 30 days from the free audit call to a limited launch: a week to choose one narrow task and its sources, two to three weeks to build and test with your reviewers, then a small launch. That is a plan, not a promise. Scattered documents, software without a reliable connection or a busy season can stretch it, and some tasks turn out not to be worth automating.",
     },
     {
+      question: "What is the difference between AI consulting and AI automation?",
+      answer:
+        "AI consulting is deciding what to hand over, what must stay with your professionals and how the output will be checked. AI automation is building and running the system that does it. For a Pasadena firm the free audit call is the consulting part, and the build that follows is the automation. You can stop after the audit with a written list of options, or carry on to the build.",
+    },
+    {
+      question: "How is the cost of AI consulting and automation worked out?",
+      answer:
+        "The audit call is free. A build is quoted in writing after it, for one agreed task, before any work starts, and the running costs of the tools, such as software subscriptions or call minutes, are listed separately so a partner or practice manager can compare them with doing the work by hand. For bookkeeping and reconciliation, the free savings calculator gives a rough first estimate from your own numbers.",
+    },
+    {
+      question: "Can you work alongside our IT provider, accountant or practice manager?",
+      answer:
+        "Yes, and it usually helps. Your IT provider can set up access and accounts so they stay under the firm's control, your accountant can review anything that touches the books, and your practice manager is often the best person to judge the answers in testing. I share the plan and the list of connected sources with whoever you name.",
+    },
+    {
       question: "Do you meet in person in Pasadena?",
       answer:
         "No. The work is remote-first, and every meeting, from the free audit call to testing sessions and reviews, happens online by video. There is no Pasadena office and no in-person visit, so nobody at your firm or practice has to block out travel time.",
     },
   ],
   neighbours: ["glendale", "burbank", "los-angeles"],
+  contactBlock: true,
   ctaTitle: "See where AI could help your Pasadena firm or practice",
 };

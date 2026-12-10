@@ -19,6 +19,7 @@ import { getUseCase } from "@/content/use-cases";
 import { cityJsonLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/site";
 import Breadcrumbs, { type Crumb } from "../../components/breadcrumbs";
+import ContactBlock from "../../components/contact-block";
 import { ClosingCta, PrimaryCta } from "../../components/cta";
 import JsonLd from "../../components/json-ld";
 import KeyFacts from "../../components/key-facts";
@@ -327,6 +328,7 @@ export default async function CityPage({
         <ClosingCta
           title={detail.ctaTitle}
           text={`Book a free AI audit. We look at how your ${name} business handles calls, leads and paperwork today and what AI could take over, over a video call and with no obligation.`}
+          actions={detail.contactBlock ? <ContactBlock /> : undefined}
         />
       </main>
 
