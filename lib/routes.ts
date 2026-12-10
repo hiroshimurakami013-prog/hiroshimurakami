@@ -162,8 +162,20 @@ const growthPages17 = new Set([
 // posts ("Quick answers") take 2026-12-09 from their own dateModified.
 const GROWTH_BATCH_18 = "2026-12-09";
 const growthPages18 = new Set(["/locations/los-angeles"]);
+// Batch 19 adds no page. It refreshes the "why reconciliation does not
+// balance" use case with a lead that answers "why does my bank statement not
+// balance" in its first two sentences (timing items, a duplicated or missing
+// line, transposed digits, an opening balance carried from an earlier month,
+// a bank feed overlap, and what to check first) and one FAQ. The Copilot and
+// AI policy posts ("Quick answers") take 2026-12-10 from their own
+// dateModified.
+const GROWTH_BATCH_19 = "2026-12-10";
+const growthPages19 = new Set([
+  "/use-cases/why-bank-reconciliation-does-not-balance",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages19, GROWTH_BATCH_19],
   [growthPages18, GROWTH_BATCH_18],
   [growthPages17, GROWTH_BATCH_17],
   [growthPages16, GROWTH_BATCH_16],

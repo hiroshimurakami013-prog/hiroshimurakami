@@ -225,3 +225,7 @@ Rules from 2026-12-03:
 
 ### 2026-12-08 refresh batch
 - Xero JAX post (pos 22 to 59 for Xero AI bookkeeping queries): two more FAQs (complete automation, what to switch on first). AI vs OCR vs manual invoice entry (pos 19): lead defines the difference, two FAQs. Payout reconciliation (pos 59): lead answers why a payout does not match the sales report, one FAQ on report contents. No new page (December core update not started).
+
+### 2026-12-10 refresh batch
+- Why reconciliation does not balance (pos 73 for "why does my bank statement not balance"): lead now answers that query in its first two sentences (timing items, a duplicated or missing line, transposed digits, an opening balance carried from an earlier month, a bank feed overlap) and says to check the opening balance first; one FAQ on why the statement does not balance with the books. No "few cents" FAQ, because the existing "off by a small amount" FAQ already covers it.
+- Copilot accounting skills post (pos 13): four Quick answers (what it does, availability and licensing, approval before posting, training on data). AI policy post (pos 25) already had four, so it gained two (what a policy should include, labelled as opinion, and whether AI increases revenue). Both dateModified 2026-12-10. No new page (pause stays until the December core update settles).

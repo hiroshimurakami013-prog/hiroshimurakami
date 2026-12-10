@@ -1139,7 +1139,7 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     seoTitle: "Why Your Bank Reconciliation Does Not Balance",
     seoDescription:
       "Bank reconciliation does not balance or is off by a small amount? Find the difference step by step, and see where AI helps and a person decides.",
-    lead: "When a bank reconciliation does not balance, the difference usually has an ordinary cause: a timing item such as an outstanding check or a deposit in transit, a duplicate, transposed digits, a missing fee or interest line, the wrong statement period, or a changed opening balance. Check the opening balance first, then work through the causes in order.",
+    lead: "Your bank statement usually does not balance with your books for an ordinary reason: timing items such as outstanding checks and deposits in transit, a line that is duplicated or missing, transposed digits, an opening balance carried from an earlier month that no longer matches, or a bank feed that overlaps a statement upload so the same lines come in twice. Check the opening balance first, because a problem carried from an earlier month cannot be fixed in this one, then list the timing items and work through the other causes in order. A missing fee or interest line and the wrong statement period are the other usual suspects.",
     notice:
       "General information only, not tax or accounting advice. Agree any adjusting entry, and any change to a period you already reconciled, with your bookkeeper or accountant.",
     leadLink: {
@@ -1291,6 +1291,11 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
         question: "Why does my bank reconciliation not balance?",
         answer:
           "Usually because of an ordinary cause: an outstanding check or deposit in transit not listed, a duplicate, transposed digits, a bank fee or interest not recorded, the wrong statement date, or an opening balance that changed after an earlier period was edited. Check the opening balance first, then work through the causes in order.",
+      },
+      {
+        question: "Why does my bank statement not balance with my books?",
+        answer:
+          "The statement shows what the bank had processed by its ending date, and your books show what you recorded. Outstanding checks and deposits in transit explain part of the gap and should clear on a later statement. Anything left over is usually a duplicated or missing line, transposed digits, a bank feed that overlaps a statement upload, or an opening balance that changed after an earlier month was reconciled. Check the opening balance first, then list the timing items.",
       },
       {
         question: "Why is my bank reconciliation off by a small amount?",

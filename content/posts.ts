@@ -3062,7 +3062,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-18",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-10",
     lead: "A new Rightworks survey says 71% of accounting and tax firms now use or test AI, up from 40% in 2024. But 63% of the firms using AI have no formal AI policy. If your accountant uses AI on your [books](/services/ai-accounting), here is what the survey found, what to ask, and why an AI policy for accounting firms should fit on one page.",
     glance: [
       "Rightworks says 71% of accounting and tax firms use or test AI, up from 40% in 2024.",
@@ -3182,6 +3182,16 @@ export const POSTS: Post[] = [
         answer:
           "In my opinion, ask three questions: which AI tools do you use on my work, who checks the output, and where does my data go? They match the survey's top concerns, data privacy and inaccuracy. This is my view, not a finding of the survey, and a good accountant should answer all three plainly.",
       },
+      {
+        question: "What should an AI policy for an accounting firm include?",
+        answer:
+          "In my opinion, one page is enough: the approved AI tools, who reviews the output, and what client information may go in and what may not. The survey points the same way: its top concerns are data privacy and inaccuracy, and the most common safeguard is checking output against original sources. Rightworks CISO Anjan Bagchee said every firm should have a short list of approved AI tools. The one page format is my view, not a finding of the survey.",
+      },
+      {
+        question: "Does AI increase revenue at accounting firms?",
+        answer:
+          "The survey does not prove it. Firms actively using AI report 39% higher revenue per employee than firms still testing or not using it, which CPA Practice Advisor calls a strong association. Busier, better run firms may simply adopt AI sooner. The survey also found that 74% of current AI users save at least two hours a week.",
+      },
     ],
     cta: {
       title: "Does your business have an AI policy?",
@@ -3217,7 +3227,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-12",
-    dateModified: "2026-11-12",
+    dateModified: "2026-12-10",
     lead: "Microsoft has announced accounting skills for Copilot in Excel. It can draft reconciliations, journal entries and reports, and a person reviews and approves the work. Here is what happened, and what it means if you or a bookkeeper keep your books.",
     glance: [
       "Microsoft announced more than 25 new finance skills and partner plugins for Copilot, including accounting in Excel.",
@@ -3322,6 +3332,28 @@ export const POSTS: Post[] = [
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What can Copilot in Excel do for accounting?",
+        answer:
+          "Microsoft announced three accounting capabilities. Copilot can reconcile accounts by comparing balances and transactions and preparing reconciling items for review. It can draft journal entries such as accruals, reclassifications, allocations, reversals and recurring entries, with checks for required inputs and balanced entries. It can also prepare reporting on performance against plan and what changed.",
+      },
+      {
+        question: "When are Copilot's accounting skills in Excel available?",
+        answer:
+          "A public preview began in late October 2026 for users with a Copilot license enrolled in Microsoft Copilot Frontier. General availability started rolling out worldwide on November 13, 2026, and should be complete by late November. A Copilot license is still required, and third-party accounting connectors may need separate licensing.",
+      },
+      {
+        question: "Does Copilot post journal entries on its own?",
+        answer:
+          "No. According to Microsoft's Message Center, users review and approve all work before anything is posted. You can also start an optional audit trail, a record in the chat history of what Copilot changed and why, and Copilot can selectively reverse individual edits.",
+      },
+      {
+        question: "Does Copilot use my accounting data to train its models?",
+        answer:
+          "Microsoft says Copilot does not use prompts, responses or documents to train the underlying foundation models. It works within the Microsoft 365 service boundary with enterprise data protection, and it honors existing permissions and sensitivity labels. If you keep books for others, check your client data rules before you start.",
       },
     ],
     cta: {
