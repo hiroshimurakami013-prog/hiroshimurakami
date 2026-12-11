@@ -236,3 +236,8 @@ Rules from 2026-12-03:
 - /use-cases/ai-receptionist-for-accounting-firms (query "ai receptionist for accountants"): title "AI Receptionist for Accountants and CPA Firms", lead defines it and lists what it does and never does. Three FAQs: how the cost is worked out, when to set it up before tax season, confidentiality. `readNext`: bank reconciliation, AI policy and insurance posts; seeAlso gains the answering service comparison.
 - All three, and /about, end with the new `ContactBlock` (booking, optional email from `NEXT_PUBLIC_CONTACT_EMAIL`, Instagram, Facebook, LinkedIn). Case study template added, unpublished. No new public page.
 - To watch in Search Console, 4 to 8 weeks after deploying: position and CTR for the five queries above on these three URLs.
+
+### 2026-12-11 refresh batch
+- Why reconciliation does not balance (queries "reconciliation discrepancy", pos 75): new FAQ defining a reconciliation discrepancy and how to resolve one (find the amount and which side is higher, rule out timing items, duplicates and missing lines, fix the source entry rather than plugging a balancing line).
+- Payout reconciliation (queries "ai powered reconciliation" pos 66, "machine learning reconciliation" pos 84): new FAQ on whether AI reconciliation is the same as machine learning reconciliation (learned matching from approved matches, each proposed match shown with its reason, a person approves exceptions; no performance claims).
+- The Xero JAX post already has six Quick answers, so it was left alone. No new page: the December core update is still preannounced, and a December 2026 spam update started rolling out on 2026-12-08, so the pause on new pages stays.

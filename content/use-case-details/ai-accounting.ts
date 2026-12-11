@@ -1151,6 +1151,11 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
           "Payout reconciliation means matching each payout from your card processor to one deposit in the bank, then splitting it into gross sales, fees, refunds, chargebacks and other adjustments. The parts should add up exactly to the deposit. Anything that does not match or add up goes on an exceptions list for a person to investigate.",
       },
       {
+        question: "Is AI reconciliation the same as machine learning reconciliation?",
+        answer:
+          "They overlap, but they are not the same. Machine learning reconciliation means matching that learns patterns from past approved matches, such as which deposit belongs to which payout. AI reconciliation is a broader label that can also cover rules and drafted notes. What matters more is that every proposed match is shown with its reason, such as amount, date window or payout reference, and a person approves the exceptions.",
+      },
+      {
         question: "What should a payout reconciliation report show?",
         answer:
           "For each payout: the gross sales, the processing fees, refunds, chargebacks and other adjustments, and the net payout they add up to. Next to it, the bank deposit it was matched to, with the date. Then a list of exceptions, such as a payout with no deposit or parts that do not add up, and the name of the person who reviewed and approved the matches.",
@@ -1334,6 +1339,11 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
         question: "Why does my bank statement not balance with my books?",
         answer:
           "The statement shows what the bank had processed by its ending date, and your books show what you recorded. Outstanding checks and deposits in transit explain part of the gap and should clear on a later statement. Anything left over is usually a duplicated or missing line, transposed digits, a bank feed that overlaps a statement upload, or an opening balance that changed after an earlier month was reconciled. Check the opening balance first, then list the timing items.",
+      },
+      {
+        question: "What is a reconciliation discrepancy and how do I resolve one?",
+        answer:
+          "A reconciliation discrepancy is the difference between the bank's ending balance and the cash balance in your books on the same date. To resolve it, note the exact amount and which side is higher, then rule out timing items such as outstanding checks and deposits in transit. Look next for duplicated or missing lines. Correct the source entry where the error started, rather than plugging a balancing line.",
       },
       {
         question: "Why is my bank reconciliation off by a small amount?",

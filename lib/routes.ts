@@ -189,8 +189,18 @@ const week1Pages = new Set([
   "/use-cases/automated-bank-reconciliation",
   "/use-cases/ai-receptionist-for-accounting-firms",
 ]);
+// Batch 20 adds no page. It adds one FAQ to each of two reconciliation use
+// cases: what a reconciliation discrepancy is and how to resolve one (why
+// reconciliation does not balance), and whether AI reconciliation is the same
+// as machine learning reconciliation (payout reconciliation).
+const GROWTH_BATCH_20 = "2026-12-11";
+const growthPages20 = new Set([
+  "/use-cases/why-bank-reconciliation-does-not-balance",
+  "/use-cases/ai-payment-processor-payout-reconciliation",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages20, GROWTH_BATCH_20],
   [week1Pages, WEEK_1],
   [growthPages19, GROWTH_BATCH_19],
   [growthPages18, GROWTH_BATCH_18],
