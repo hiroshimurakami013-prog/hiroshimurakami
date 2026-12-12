@@ -237,6 +237,11 @@ export const LOS_ANGELES: LocationDetail = {
         "Yes. An AI receptionist is one of the most common starting points in the city, often as overflow when the front desk is busy and as cover in the evening. It keeps your existing number, books into your calendar where possible and sends a written summary of each call to your team.",
     },
     {
+      question: "How does an AI receptionist work for a Los Angeles business?",
+      answer:
+        "It answers your business calls remotely, so nothing is installed at your premises. You keep your existing number and forward calls to it, always, when nobody picks up, when the line is busy or only outside hours. It can take calls at any hour, books into your calendar where your system allows it and sends a written summary of each call. Anything urgent, sensitive or unclear goes to a named person on your team, using the rules you set. It is a phone system, not a lobby kiosk or screen.",
+    },
+    {
       question: "How much time could AI automation save my business?",
       answer:
         "There is no honest single number, because it depends on your volume and how much review you keep. For the books, the free accounting automation savings calculator on this site gives a rough range from four numbers. For calls and leads, the free audit looks at your real volumes before anything is promised.",

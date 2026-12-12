@@ -198,8 +198,20 @@ const growthPages20 = new Set([
   "/use-cases/why-bank-reconciliation-does-not-balance",
   "/use-cases/ai-payment-processor-payout-reconciliation",
 ]);
+// Batch 21 adds no page. It adds one FAQ to /services/ai-receptionist
+// (whether an AI receptionist is the same as a receptionist kiosk) and one to
+// /locations/los-angeles (how an AI receptionist works for a Los Angeles
+// business). The IRSAC and AI-powered tax authorities posts ("Quick answers")
+// and the Xero JAX post (one FAQ on JAX pricing) take 2026-12-12 from their
+// own dateModified.
+const GROWTH_BATCH_21 = "2026-12-12";
+const growthPages21 = new Set([
+  "/services/ai-receptionist",
+  "/locations/los-angeles",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages21, GROWTH_BATCH_21],
   [growthPages20, GROWTH_BATCH_20],
   [week1Pages, WEEK_1],
   [growthPages19, GROWTH_BATCH_19],

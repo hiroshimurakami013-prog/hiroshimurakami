@@ -424,7 +424,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-07",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-12",
     lead: "AI-powered tax authorities are on the way, and the people who prepare your numbers know it. Accounting Today reported on Dec. 4, 2026 that accountants are bracing for data-driven, AI-powered tax authorities, even as they admit their own organizations are not nearly ready for their own AI deployments and governance.",
     glance: [
       "Accounting Today says accountants are bracing for AI-powered tax authorities while admitting their own AI governance is not ready.",
@@ -535,6 +535,21 @@ export const POSTS: Post[] = [
         question: "Does this survey apply to small businesses?",
         answer:
           "No, the EY survey covers larger company tax and finance functions. In my opinion the direction still applies: if authorities get faster and more data-driven, messy books get riskier. Keep your books current, reconcile every month, ask your accountant what AI they use and who checks it, and name one person who signs off on your numbers.",
+      },
+      {
+        question: "Will the IRS use AI in 2027?",
+        answer:
+          "That is the plan as reported. Thomson Reuters Checkpoint news reported on Nov. 2, 2026 that IRS CEO Frank Bisignano said the agency plans to make aggressive use of \"super intelligence\" in 2027, framed as a major accelerant for taxpayer service and collections.",
+      },
+      {
+        question: "Will AI replace tax professionals?",
+        answer:
+          "Not according to the EY survey. EY found AI will augment, not replace, human expertise, and 60% of the leaders it asked rank strategic thinking and problem-solving among the five most critical skills for future tax professionals.",
+      },
+      {
+        question: "Do tax and finance leaders expect AI agents to help?",
+        answer:
+          "Most do now. In the EY 2026 survey, 77% expect AI agents to benefit the tax function, up from 21% a year ago. Yet 71% describe their own AI-agent maturity as non-existent or exploratory.",
       },
     ],
     cta: {
@@ -1142,7 +1157,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-04",
+    dateModified: "2026-12-12",
     lead: "The IRS Advisory Council, called IRSAC, says IRS AI guidance for tax preparers needs a rethink. In its annual report, released Wednesday, Nov. 18, 2026, it told the IRS to revisit and expand its AI guidance for tax practitioners, and to close a gap on AI vendors and data security. These are recommendations, not new rules. This is not legal advice.",
     glance: [
       "IRSAC recommended that the IRS revisit and expand its AI guidance, and extend it to all PTIN holders.",
@@ -1255,6 +1270,26 @@ export const POSTS: Post[] = [
         answer:
           "In my opinion, ask which AI tools touch your records, where the data goes and who reviews the output. A clear answer is a good sign. If you use AI yourself, do not paste a full tax return into a public AI tool, given the confidentiality concerns raised at the AICPA session. This is my view, not legal advice.",
       },
+      {
+        question: "What does OPR Issue Number 2026-19 say about AI?",
+        answer:
+          "OPR Issue Number 2026-19, \"Introductory Guidelines for Responsible AI Use in Federal Tax Practice\", was issued in June 2026. It says practitioners cannot rely solely on AI, and that human review is essential. IRSAC asked the IRS to seek comments on this guidance and then reissue it.",
+      },
+      {
+        question: "Can a tax preparer put client return information into a public AI tool?",
+        answer:
+          "The AICPA National Tax Conference session warned taxpayers and practitioners to be careful entering tax return information into public AI tools, because of confidentiality and Sec. 7216 concerns. IRSAC also said a taxpayer and preparer may not fully understand how an AI provider receives, stores, uses or retains what is submitted. This is not legal advice.",
+      },
+      {
+        question: "Is AI a \"person\" under Circular 230?",
+        answer:
+          "No, according to the AICPA session. It said AI is not a \"person\" under Circular 230, so practitioners cannot rely on AI work as they would on another professional's. That fits OPR's guidance that human review is essential.",
+      },
+      {
+        question: "Does IRS AI guidance apply to every tax preparer?",
+        answer:
+          "Not fully yet, which is why IRSAC asked the IRS to extend AI guidance to all preparer tax identification number (PTIN) holders, not only practitioners subject to Treasury Circular 230. That is a recommendation, and there is no evidence yet that the IRS has acted on it.",
+      },
     ],
     cta: {
       title: "Want AI in your books with clear review steps?",
@@ -1289,7 +1324,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-30",
-    dateModified: "2026-12-08",
+    dateModified: "2026-12-12",
     lead: "Xero has laid out its \"Everyday AI\" push, built on what it calls \"accountable intelligence\". For Xero AI bookkeeping, the idea is simple. AI does \"the first pass and heavy lifting\", and you \"review and approve it\". Its AI, called JAX, reconciles bank transactions, captures receipts and chases overdue invoices. Here is what was reported, and what to do.",
     glance: [
       "Xero JAX reconciles bank transactions, captures receipts and runs collections plans for overdue invoices. A person approves.",
@@ -1420,6 +1455,11 @@ export const POSTS: Post[] = [
         question: "Which Xero AI bookkeeping features should I switch on first?",
         answer:
           "In my view, start with one repetitive job, such as bank reconciliation or receipt entry, and switch the AI on for that job only. Check the method shown on each matched line, and correct the wrong matches so future results improve. Do not skip the review. This is my opinion, not Xero's guidance.",
+      },
+      {
+        question: "Does Xero charge extra for JAX?",
+        answer:
+          "Not for JAX chat, at the moment. JAX chat is available to all Xero subscribers at no extra charge currently, and Xero reserves the right to change its terms and pricing.",
       },
     ],
     cta: {

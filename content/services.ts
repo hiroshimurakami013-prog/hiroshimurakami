@@ -245,6 +245,11 @@ export const SERVICES: Service[] = [
           "Yes. I set up AI receptionists for businesses across Los Angeles County, remote-first: the call mapping, the playbook, testing and the reviews all happen over video calls and messages, and the receptionist works with the phone number you already have.",
       },
       {
+        question: "Is an AI receptionist the same as a receptionist kiosk?",
+        answer:
+          "No. An AI receptionist answers your business phone calls, it is not a kiosk or a screen in your lobby. There is no hardware to install: calls reach it by call forwarding from the number you already have, and it sends your team a written summary of each call. If you also want website chat or messages answered, that is done by an AI customer support assistant built on the same approved answers.",
+      },
+      {
         question: "Which calls should I send to the AI first?",
         answer:
           "Start with the narrowest option that covers your biggest gap. If calls are lost in the evenings and at weekends, forward only outside hours. If your desk misses calls at busy moments, forward when nobody answers within a set number of rings, or when the line is busy. Choose always on only when nobody can reliably answer during the day. Read the call summaries for two weeks, then widen the cover if the AI is handling those calls well.",
