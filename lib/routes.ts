@@ -209,6 +209,11 @@ const growthPages21 = new Set([
   "/services/ai-receptionist",
   "/locations/los-angeles",
 ]);
+// Batch 22 (2026-12-15) adds no page and changes no service, use case or city
+// page, so it has no set here. It rewrites the page title and description of
+// the TurboTax, AI accounting benchmark, Deloitte WA and SEC posts and adds
+// one FAQ (agent cost) to the Digits post. All five take 2026-12-15 from
+// their own dateModified.
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
   [growthPages21, GROWTH_BATCH_21],

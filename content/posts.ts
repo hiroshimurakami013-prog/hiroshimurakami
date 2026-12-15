@@ -261,7 +261,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-08",
-    dateModified: "2026-12-09",
+    dateModified: "2026-12-15",
     lead: "[AI accounting agents](/services/ai-accounting) are no longer just a pitch. On Dec. 7, 2026, Digits, an AI-native accounting platform, released what it says are the first ledger-harnessed accounting agents for small and medium-sized businesses. They are built into its Agentic General Ledger. CPA Practice Advisor reported it.",
     glance: [
       "Digits says its agents do reconciliations, payroll, accruals and closes, and accountants sign off.",
@@ -389,6 +389,11 @@ export const POSTS: Post[] = [
         question: "Can a small business owner turn on Digits agents directly?",
         answer:
           "Not on their own. Starting Dec. 7, the agents are available to Digits Certified Firm partners through their account manager. In my opinion, the useful step for an owner is to ask their accountant whether any AI touches the books, whether its work is logged and who signs off.",
+      },
+      {
+        question: "Do the Digits agents cost extra?",
+        answer:
+          "Digits says firms need no agent stack of their own, no extra agent subscription and no hard-to-predict token costs. That is the vendor's own pitch, not an independent finding. The agents reach businesses through Digits Certified Firm partners, not as a button every owner can switch on.",
       },
     ],
     cta: {
@@ -579,13 +584,13 @@ export const POSTS: Post[] = [
   {
     slug: "sec-chief-accountant-ai-financial-reporting-human-oversight",
     title: "AI in financial reporting: the SEC says a human must stand behind the numbers.",
-    seoTitle: "AI in Financial Reporting: A Human Stands Behind Numbers",
+    seoTitle: "SEC on AI in Financial Reporting: Keep Human Oversight",
     description:
-      "AI in financial reporting needs human oversight, says the SEC's Chief Accountant. Three questions any owner can use to check AI in their books.",
+      "SEC Chief Accountant Kurt Hohl says AI in financial reporting needs human oversight. His three questions for audit committees, as a checklist for owners.",
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-06",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-15",
     lead: "AI in financial reporting just got a clear message from a regulator. On Dec. 3, 2026, the SEC's Chief Accountant, Kurt Hohl, said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers.",
     glance: [
       "SEC Chief Accountant Kurt Hohl says companies must keep human oversight of financial reporting as AI moves closer to the financial statements.",
@@ -722,13 +727,13 @@ export const POSTS: Post[] = [
   {
     slug: "turbotax-intelligence-ai-prep-expert-sign-and-file",
     title: "AI tax preparation: TurboTax AI preps, a named expert signs and files.",
-    seoTitle: "AI Tax Preparation: TurboTax Expert Sign-and-File",
+    seoTitle: "TurboTax Intelligence: AI Preps, an Expert Signs and Files",
     description:
-      "AI tax preparation meets a human signature: TurboTax Intelligence preps returns, and an expert can review, sign and file. What to ask your preparer.",
+      "TurboTax Intelligence: for certain DIY filers, AI preps the return, then a TurboTax expert reviews, signs, files and takes accountability for accuracy.",
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-05",
-    dateModified: "2026-12-05",
+    dateModified: "2026-12-15",
     lead: "AI tax preparation now comes with a named human attached. On Dec. 3, 2026, Intuit announced its Tax Year 2026 TurboTax lineup, built around TurboTax Intelligence. Later this tax season, for certain DIY filers, you prepare the return with AI, then a TurboTax expert reviews, signs and files it. Here is what it means for AI tax prep.",
     glance: [
       "TurboTax Intelligence puts agentic AI across every TurboTax service level, from DIY to Experts for Business.",
@@ -1003,13 +1008,13 @@ export const POSTS: Post[] = [
   {
     slug: "ai-accounting-benchmark-c-plus-to-b-minus",
     title: "AI accounting accuracy: from a C+ to a B-, still not perfect.",
-    seoTitle: "AI Accounting Accuracy: From C+ to B- in One Year",
+    seoTitle: "AI Accounting Benchmark: C+ to B-, Best Model at 91.1%",
     description:
-      "AI accounting accuracy rose from a C+ to a B- this year, per Accounting Today. The best model still scores 91.1%. What it means for your books.",
+      "DualEntry AI accounting benchmark: generalist AI went from a C+ to a B- this year. The best model scores 91.1%, so some tasks still fail. What to check.",
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-04",
+    dateModified: "2026-12-15",
     lead: "AI accounting accuracy is getting better. Accounting Today reports that generalist AI models have gone from a C+ in accounting near the start of the year to a B- toward the end. That is just the class average. The grades come from the DualEntry Accounting AI Benchmark. Better is not perfect.",
     glance: [
       "Generalist AI models went from a C+ to a B- in accounting over the year, as a class average.",
@@ -1489,13 +1494,13 @@ export const POSTS: Post[] = [
   {
     slug: "deloitte-wa-suspended-ai-report-errors",
     title: "Deloitte AI report errors: WA suspends the firm after wrong sums.",
-    seoTitle: "Deloitte AI Report Errors: WA Suspends Firm, Refund",
+    seoTitle: "Deloitte AI Report Errors: WA Suspension, A$166,000 Refund",
     description:
-      "Deloitte AI report errors led Western Australia to suspend it from two panels and confirm a A$166,000 refund. How to check AI output in your own books.",
+      "Western Australia suspended Deloitte for up to three months over AI report errors: sums off by A$260m and A$311m. Deloitte confirmed a A$166,000 refund.",
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-29",
-    dateModified: "2026-12-06",
+    dateModified: "2026-12-15",
     lead: "A Big Four firm had an AI policy and a review process. Its report still had wrong sums and wrong citations. The Western Australian government has now suspended Deloitte from two procurement panels for up to three months, and Deloitte has apologised and confirmed a A$166,000 refund. These Deloitte AI report errors are a warning for anyone using AI in their books. Here is what was reported, and how to check AI output yourself.",
     glance: [
       "WA suspended Deloitte from two procurement panels for up to three months over AI-generated errors in a university merger report. Deloitte confirmed a A$166,000 refund.",

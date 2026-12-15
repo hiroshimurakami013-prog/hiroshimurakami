@@ -248,3 +248,13 @@ Rules from 2026-12-03:
 - IRSAC post (pos 24): four Quick answers (OPR Issue Number 2026-19, public AI tools and Sec. 7216, AI not a "person" under Circular 230, extending guidance to all PTIN holders). AI-powered tax authorities post (pos 13.6): three Quick answers (IRS AI plans for 2027, whether AI replaces tax professionals, expectations for AI agents). All facts come from each post's own reported sections. Both dateModified 2026-12-12.
 - Xero JAX post (pos 35 to 56 for "xero ai bookkeeping automation", "xero automated bookkeeping"): one FAQ on whether JAX costs extra, the one distinct question not yet answered (taken from the post's glance: no extra charge currently, Xero may change terms and pricing). dateModified 2026-12-12.
 - No new page: the pause on new pages stays until the December core update settles.
+
+### 2026-12-15 refresh batch
+- CTR rewrite of page title and description only (H1, slug and datePublished unchanged, dateModified 2026-12-15), for posts on page one with zero clicks. Each now leads with the words a searcher types and states the post's own takeaway or number:
+  - TurboTax post (20 impressions, pos 6.5): "TurboTax Intelligence: AI Preps, an Expert Signs and Files"; description says that for certain DIY filers an expert reviews, signs, files and takes accountability for accuracy.
+  - AI accounting benchmark post (7 impressions, pos 6.7): "AI Accounting Benchmark: C+ to B-, Best Model at 91.1%"; description names DualEntry and says some tasks still fail.
+  - Deloitte WA post (4 impressions, pos 5.8): "Deloitte AI Report Errors: WA Suspension, A$166,000 Refund"; description gives the suspension length and the A$260m and A$311m summation errors.
+  - SEC post (31 impressions, pos 8.6, 1 click): "SEC on AI in Financial Reporting: Keep Human Oversight"; description names Kurt Hohl and the three audit committee questions. Changed because the old title did not say who was speaking.
+- Digits post (pos 17.5, 11 impressions): it already had four Quick answers, so it gained one FAQ, whether the agents cost extra (Digits' own pitch: no agent stack, no extra agent subscription, no hard-to-predict token costs; access through Certified Firm partners). dateModified 2026-12-15.
+- To watch in Search Console, 2 to 4 weeks after deploying: CTR on these five URLs at similar positions.
+- No new page: the pause on new pages stays until the December core update settles.
