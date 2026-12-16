@@ -6,11 +6,11 @@ import type { LocationDetail } from "../locations.ts";
 // every production.
 
 export const BURBANK: LocationDetail = {
-  seoTitle: "AI for Burbank Media and Production | Hiroshi Murakami",
+  seoTitle: "AI Services in Burbank for Media Vendors | Hiroshi Murakami",
   seoDescription:
-    "AI workflows for Burbank media, post-production and production vendors: invoice chasing, project handoffs, a CRM that fits and weekly reporting.",
+    "AI services in Burbank for production vendors and post houses: AI receptionist, invoice follow-ups, reconciliation and a custom CRM for project work.",
   headline: "AI for Burbank's media companies and the vendors behind every production",
-  lead: "Burbank is one of the best known media and entertainment centres in the world, and around the large studios sits an ecosystem of smaller businesses: post-production and VFX houses, equipment and prop rental, catering, transport, payroll services, casting and a lot of independent crew. Almost all of them work project by project. Every job brings a new client contact, a new set of deliverables and a new stack of invoices, and that is exactly where admin quietly eats the margin.",
+  lead: "The AI services a Burbank production vendor, post house or rental company can get here are an AI receptionist for calls, AI follow-ups on quotes and unpaid invoices, invoice capture and bank reconciliation with a person reviewing, and a custom CRM built around project work. Burbank is one of the best known media and entertainment centres in the world, and around the large studios sits an ecosystem of smaller businesses: post-production and VFX houses, equipment and prop rental, catering, transport, payroll services, casting and a lot of independent crew. Almost all of them work project by project. Every job brings a new client contact, a new set of deliverables and a new stack of invoices, and that is exactly where admin quietly eats the margin.",
   angle:
     "Media, post-production and the vendors around the studios. Project-based work where every job brings new contacts, handoffs and invoices.",
   sections: [
@@ -98,6 +98,21 @@ export const BURBANK: LocationDetail = {
     },
   ],
   faqs: [
+    {
+      question: "What AI services can a Burbank business get?",
+      answer:
+        "All eight on this site, set up remotely. For a production vendor, the choice usually follows the problem. Phones ringing during a load-out point to an AI receptionist. Quotes and invoices with no reply point to AI follow-ups. Supplier bills and bank lines waiting to be matched point to AI accounting, where a person approves the entries. Shows tracked across spreadsheets point to a custom CRM. Voice agents, AI agents, lead qualification and customer support assistants cover the rest, and most businesses should start with just one.",
+      links: [
+        { href: "/services/ai-receptionist", label: "AI receptionist" },
+        { href: "/services/ai-follow-ups", label: "AI follow-ups" },
+        { href: "/services/ai-accounting", label: "AI accounting" },
+        { href: "/services/custom-crm-and-workflows", label: "custom CRM" },
+        { href: "/services/custom-voice-agents", label: "Voice agents" },
+        { href: "/services/ai-agents", label: "AI agents" },
+        { href: "/services/ai-lead-qualification", label: "lead qualification" },
+        { href: "/services/ai-customer-support", label: "customer support assistants" },
+      ],
+    },
     {
       question: "Can a custom system handle many productions with the same client?",
       answer:

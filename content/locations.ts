@@ -54,7 +54,16 @@ export type CitySection =
       aside: string[];
     };
 
-export type CityFaq = { question: string; answer: string };
+export type CityFaq = {
+  question: string;
+  /** Plain text, also used as is in the FAQPage JSON-LD. */
+  answer: string;
+  /**
+   * Optional internal links inside the answer. Each label must appear in the
+   * answer word for word, in the order listed.
+   */
+  links?: { href: string; label: string }[];
+};
 
 export type LocationDetail = {
   /** Page title, 60 characters or fewer. */

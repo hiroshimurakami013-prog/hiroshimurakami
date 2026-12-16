@@ -667,7 +667,7 @@ export const SERVICES: Service[] = [
       "A custom CRM and automated workflows built around how your business runs, connecting your tools so leads and jobs stop falling through the gaps.",
     headline: "A custom CRM built around how your business runs",
     intro:
-      "Big CRMs are powerful, but they are built for generic sales teams. If you have spent more time adapting your process to the software than using it, a custom CRM with automated workflows can follow the way you already work, and connect the tools you already have.",
+      "A custom CRM workflow sets out who does what when a lead, job or invoice moves to the next stage, with a named owner for each step and a person approving the ones that matter. Big CRMs are powerful, but they are built for generic sales teams. If you have spent more time adapting your process to the software than using it, a custom CRM with automated workflows can follow the way you already work, and connect the tools you already have.",
     whatItIs: [
       "A custom CRM is a customer and job system designed around your business model: your stages, your fields, your handoffs and your reports. It holds the information your team actually uses, and nothing it does not.",
       "Workflow automation connects it to the rest of your tools, such as your website forms, email, calendar, accounting software and messaging, so details move between them on their own. When a lead becomes a job, or a job becomes an invoice, the next step starts without anyone copying data.",
@@ -729,6 +729,11 @@ export const SERVICES: Service[] = [
     localNote:
       "Los Angeles has a huge range of business models, from production and creative studios to clinics, trades and import businesses, and many of them simply do not fit the standard pipeline a large CRM assumes.",
     faqs: [
+      {
+        question: "What is a custom CRM workflow?",
+        answer:
+          "It is a written rule for one stage change in your own process: what triggers it, what the system prepares, who owns it and who approves it. For example, when a job is marked done, the CRM drafts the invoice from the job record, the office manager is named as the owner, and nothing is sent until they approve it. If it sits too long, they get a reminder.",
+      },
       {
         question: "Why not just use Salesforce or HubSpot?",
         answer:

@@ -214,8 +214,18 @@ const growthPages21 = new Set([
 // the TurboTax, AI accounting benchmark, Deloitte WA and SEC posts and adds
 // one FAQ (agent cost) to the Digits post. All five take 2026-12-15 from
 // their own dateModified.
+// Batch 23 adds no page. It refreshes /locations/burbank (title, description
+// and lead that answer "AI services in Burbank", one FAQ linking the services)
+// and /services/custom-crm-and-workflows (a lead that defines a custom CRM
+// workflow in one sentence, one FAQ with an example).
+const GROWTH_BATCH_23 = "2026-12-16";
+const growthPages23 = new Set([
+  "/locations/burbank",
+  "/services/custom-crm-and-workflows",
+]);
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages23, GROWTH_BATCH_23],
   [growthPages21, GROWTH_BATCH_21],
   [growthPages20, GROWTH_BATCH_20],
   [week1Pages, WEEK_1],

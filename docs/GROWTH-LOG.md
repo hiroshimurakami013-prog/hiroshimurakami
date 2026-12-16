@@ -258,3 +258,10 @@ Rules from 2026-12-03:
 - Digits post (pos 17.5, 11 impressions): it already had four Quick answers, so it gained one FAQ, whether the agents cost extra (Digits' own pitch: no agent stack, no extra agent subscription, no hard-to-predict token costs; access through Certified Firm partners). dateModified 2026-12-15.
 - To watch in Search Console, 2 to 4 weeks after deploying: CTR on these five URLs at similar positions.
 - No new page: the pause on new pages stays until the December core update settles.
+
+### 2026-12-16 refresh batch
+- /locations/burbank ("burbank ai services" pos 35, "ai services burbank" pos 37): title "AI Services in Burbank for Media Vendors", description leads with "AI services in Burbank", and the first sentence of the lead names what a production vendor, post house or rental company can get (AI receptionist, follow-ups, invoice capture and bank reconciliation with a person reviewing, a custom CRM for project work). H1 unchanged. New FAQ "What AI services can a Burbank business get?" matches common problems to services and links all eight in the text.
+- City FAQ answers can now carry optional inline links (`links` on `CityFaq` in `content/locations.ts`, rendered by `app/locations/[city]/page.tsx`). The answer stays plain text, so the FAQ JSON-LD is unaffected. Only Burbank uses it so far.
+- /services/custom-crm-and-workflows ("custom crm workflow", pos 23): the lead now opens with a one sentence definition (who does what when a lead, job or invoice moves to the next stage, a named owner, a person approving). New FAQ "What is a custom CRM workflow?" explains the parts of one rule with a job done to invoice example. Title, description and H1 unchanged. The use cases were left alone: this assumes the service page is the one that ranks, so confirm the URL in Search Console.
+- To watch in Search Console, 2 to 4 weeks after deploying: position and CTR for these three queries on these two URLs.
+- No new page: the pause on new pages stays until the December core update settles.

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import type { ReactNode } from "react";
 import {
   ArrowRight,
   CheckCircle,
@@ -12,6 +13,7 @@ import {
   LOCATIONS,
   getLocation,
   servingLine,
+  type CityFaq,
   type CitySection,
 } from "@/content/locations";
 import { getService } from "@/content/services";
@@ -45,6 +47,26 @@ export async function generateMetadata({
     description: location.detail.seoDescription,
     path: `/locations/${location.slug}`,
   });
+}
+
+// A FAQ answer with its listed labels turned into site links, in order.
+function FaqAnswer({ faq }: { faq: CityFaq }) {
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const { href, label } of faq.links ?? []) {
+    const at = faq.answer.indexOf(label, last);
+    if (at < 0)
+      throw new Error(`"${label}" is not in the answer to "${faq.question}"`);
+    parts.push(
+      faq.answer.slice(last, at),
+      <Link key={href} href={href} className="post-link">
+        {label}
+      </Link>,
+    );
+    last = at + label.length;
+  }
+  parts.push(faq.answer.slice(last));
+  return <>{parts}</>;
 }
 
 // One body section. Each city chooses its own sequence of kinds, so the
@@ -278,7 +300,9 @@ export default async function CityPage({
               {detail.faqs.map((f) => (
                 <li key={f.question} data-reveal>
                   <h3>{f.question}</h3>
-                  <p>{f.answer}</p>
+                  <p>
+                    <FaqAnswer faq={f} />
+                  </p>
                 </li>
               ))}
             </ul>
