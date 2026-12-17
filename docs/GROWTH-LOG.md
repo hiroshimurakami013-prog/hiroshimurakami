@@ -265,3 +265,18 @@ Rules from 2026-12-03:
 - /services/custom-crm-and-workflows ("custom crm workflow", pos 23): the lead now opens with a one sentence definition (who does what when a lead, job or invoice moves to the next stage, a named owner, a person approving). New FAQ "What is a custom CRM workflow?" explains the parts of one rule with a job done to invoice example. Title, description and H1 unchanged. The use cases were left alone: this assumes the service page is the one that ranks, so confirm the URL in Search Console.
 - To watch in Search Console, 2 to 4 weeks after deploying: position and CTR for these three queries on these two URLs.
 - No new page: the pause on new pages stays until the December core update settles.
+
+### 2026-12-17 batch 24
+- Goal: get pages that URL Inspection (2026-12-17) showed as "discovered" or "unknown" found through internal links from pages Google already crawls. Links only, no copy rewrite, no new page, titles, descriptions and H1s unchanged.
+- "Keep reading" (`related`) links added on crawled posts, each dateModified 2026-12-17:
+  - SEC financial reporting post: BDO AI estimates and audit evidence post, faster month-end reporting use case.
+  - Digits ledger agents post: faster month-end reporting, AI reconciliation tool evaluation checklist.
+  - AI accounting benchmark post: BDO AI estimates and audit evidence post, ChatGPT vs accounting software AI vs custom automation.
+  - Xero JAX post: ChatGPT vs accounting software AI vs custom automation, AI reconciliation tool evaluation checklist.
+- City point links (`links` on a `CityPoint`), lastModified 2026-12-17:
+  - /locations/pasadena, "What gets built first": internal knowledge assistant (the page already had it as a use case card; this is the in-content link next to the "search over its own standards and templates" example).
+  - /locations/los-angeles, "Leads that wait until tomorrow": unanswered quote follow-ups.
+  - /locations/burbank, "Weekly status and market notes": automated research and reporting (also already a card there). Culver City added to Burbank's "Nearby in Los Angeles County" neighbours, as the other media and studio city.
+- Home page (lastModified now 2026-12-17 via `HOME_EDITED` in `lib/routes.ts`): one sentence under the use case grid linking the internal knowledge assistant and automated research and reporting.
+- Gaps, not forced: unanswered quote follow-ups has only one new linking page (Los Angeles); the home page already links it as a highlight. Internal knowledge assistant and automated research get one new linking page each (home) plus an in-content link on a page that already carried their card. Culver City was already linked from the home page area band and the Los Angeles neighbours. No crawled post fits the agent or follow-up use cases.
+- To watch: URL Inspection on these eight URLs in 1 to 3 weeks after deploying; request indexing again only if still "discovered".

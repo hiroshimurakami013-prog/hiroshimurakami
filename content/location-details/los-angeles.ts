@@ -55,6 +55,12 @@ export const LOS_ANGELES: LocationDetail = {
         {
           title: "Leads that wait until tomorrow",
           text: "In a market with this much competition, the business that replies first often wins the job. AI lead qualification replies to web forms and DMs within minutes and books the good ones straight into a calendar.",
+          links: [
+            {
+              href: "/use-cases/unanswered-quote-follow-ups",
+              label: "Follow-ups for quotes sent and never answered",
+            },
+          ],
         },
         {
           title: "Tools that do not talk",

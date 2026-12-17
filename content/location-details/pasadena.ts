@@ -99,6 +99,10 @@ export const PASADENA: LocationDetail = {
               href: "/use-cases/first-ai-automation-projects-small-business-los-angeles",
               label: "First AI automation projects ranked by effort and payback",
             },
+            {
+              href: "/use-cases/internal-knowledge-assistant",
+              label: "An internal assistant that answers staff questions from your own documents",
+            },
           ],
         },
         {

@@ -304,7 +304,19 @@ export default function Home() {
                 <UseCaseTile key={u.slug} useCase={u} index={i % 4} showService />
               ))}
             </ul>
-            <p className="mt-10" data-reveal>
+            <p className="mt-10 max-w-[60ch]" data-reveal>
+              Two more AI agent scenarios:{" "}
+              <Link href="/use-cases/internal-knowledge-assistant" className="text-link">
+                an internal assistant that answers staff questions from your own
+                documents
+              </Link>{" "}
+              and{" "}
+              <Link href="/use-cases/automated-research-and-reporting" className="text-link">
+                weekly research and reports compiled with links to the sources
+              </Link>
+              .
+            </p>
+            <p className="mt-6" data-reveal>
               <Link href="/use-cases" className="text-link font-medium">
                 See all {USE_CASES.length} use cases, grouped by service
               </Link>

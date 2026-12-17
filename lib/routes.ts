@@ -223,8 +223,23 @@ const growthPages23 = new Set([
   "/locations/burbank",
   "/services/custom-crm-and-workflows",
 ]);
+// Batch 24 adds no page. It adds internal links to pages Google had not
+// indexed yet: point links on /locations/pasadena, /locations/los-angeles and
+// /locations/burbank (Burbank also lists Culver City as a neighbour), one
+// sentence with two use case links on the home page (see HOME_EDITED), and
+// "Keep reading" links on the SEC, Digits, AI accounting benchmark and Xero
+// JAX posts, which take 2026-12-17 from their own dateModified.
+const GROWTH_BATCH_24 = "2026-12-17";
+const growthPages24 = new Set([
+  "/locations/pasadena",
+  "/locations/los-angeles",
+  "/locations/burbank",
+]);
+/** The last edit to the home page's own copy (it also shows the newest posts). */
+const HOME_EDITED = GROWTH_BATCH_24;
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages24, GROWTH_BATCH_24],
   [growthPages23, GROWTH_BATCH_23],
   [growthPages21, GROWTH_BATCH_21],
   [growthPages20, GROWTH_BATCH_20],
@@ -257,7 +272,10 @@ const dated = (path: string): SiteRoute => ({
 });
 
 export const ROUTES: SiteRoute[] = [
-  { path: "/", lastModified: POSTS[0]?.datePublished ?? "2026-11-22" },
+  {
+    path: "/",
+    lastModified: [POSTS[0]?.datePublished ?? "2026-11-22", HOME_EDITED].sort().at(-1)!,
+  },
   { path: ABOUT_PATH, lastModified: "2026-11-23" },
   { path: "/privacy", lastModified: "2026-11-22" },
   { path: "/terms", lastModified: "2026-11-22" },

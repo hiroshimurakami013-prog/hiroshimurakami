@@ -38,6 +38,12 @@ export const BURBANK: LocationDetail = {
         {
           title: "Weekly status and market notes",
           text: "An AI agent can compile weekly job status from your tools, or keep an eye on public production announcements and industry news relevant to your services, with links to every source.",
+          links: [
+            {
+              href: "/use-cases/automated-research-and-reporting",
+              label: "Weekly research and reports compiled by an AI agent",
+            },
+          ],
         },
         {
           title: "The same pricing questions",
@@ -129,6 +135,6 @@ export const BURBANK: LocationDetail = {
         "Often more so, because there is no office manager to absorb the admin. A focused system with no per-seat fees for every freelancer can be a better fit than a large platform. The free audit is the place to find out.",
     },
   ],
-  neighbours: ["glendale", "pasadena", "los-angeles"],
+  neighbours: ["glendale", "pasadena", "culver-city", "los-angeles"],
   ctaTitle: "Take the admin out of your next Burbank production",
 };

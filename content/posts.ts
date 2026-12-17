@@ -261,7 +261,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-08",
-    dateModified: "2026-12-15",
+    dateModified: "2026-12-17",
     lead: "[AI accounting agents](/services/ai-accounting) are no longer just a pitch. On Dec. 7, 2026, Digits, an AI-native accounting platform, released what it says are the first ledger-harnessed accounting agents for small and medium-sized businesses. They are built into its Agentic General Ledger. CPA Practice Advisor reported it.",
     glance: [
       "Digits says its agents do reconciliations, payroll, accruals and closes, and accountants sign off.",
@@ -362,6 +362,16 @@ export const POSTS: Post[] = [
         href: "/blog/xero-accountable-intelligence-jax-bookkeeping",
         label: "Xero and AI bookkeeping",
         text: "A post: Xero's AI assistant for bookkeeping.",
+      },
+      {
+        href: "/use-cases/faster-month-end-reporting",
+        label: "Faster month-end reporting",
+        text: "Use case: the ledger kept coded and reconciled, with the core reports prepared for a person to review.",
+      },
+      {
+        href: "/use-cases/ai-reconciliation-tool-evaluation-checklist",
+        label: "How to evaluate an AI reconciliation tool",
+        text: "Use case: what to ask about matching, approvals and data, and how to test on a month you already closed.",
       },
       {
         href: "/blog",
@@ -590,7 +600,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-06",
-    dateModified: "2026-12-15",
+    dateModified: "2026-12-17",
     lead: "AI in financial reporting just got a clear message from a regulator. On Dec. 3, 2026, the SEC's Chief Accountant, Kurt Hohl, said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers.",
     glance: [
       "SEC Chief Accountant Kurt Hohl says companies must keep human oversight of financial reporting as AI moves closer to the financial statements.",
@@ -671,6 +681,16 @@ export const POSTS: Post[] = [
         href: "/blog/ai-agents-spending-money-trust-human-approval",
         label: "AI agents spending money",
         text: "A post: trust and human approval.",
+      },
+      {
+        href: "/blog/ai-estimates-audit-evidence-bdo-survey",
+        label: "AI estimates and audit evidence",
+        text: "A post: a BDO survey on how many finance leaders can fully explain AI-assisted estimates.",
+      },
+      {
+        href: "/use-cases/faster-month-end-reporting",
+        label: "Month-end reports ready for review",
+        text: "Use case: books kept reconciled through the month, so a person can check the reports soon after month end.",
       },
       {
         href: "/blog",
@@ -1014,7 +1034,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-15",
+    dateModified: "2026-12-17",
     lead: "AI accounting accuracy is getting better. Accounting Today reports that generalist AI models have gone from a C+ in accounting near the start of the year to a B- toward the end. That is just the class average. The grades come from the DualEntry Accounting AI Benchmark. Better is not perfect.",
     glance: [
       "Generalist AI models went from a C+ to a B- in accounting over the year, as a class average.",
@@ -1100,6 +1120,16 @@ export const POSTS: Post[] = [
         href: "/blog/ai-costs-accounting-software-pricing",
         label: "AI costs and accounting software pricing",
         text: "A post: how AI is changing what accounting software costs.",
+      },
+      {
+        href: "/blog/ai-estimates-audit-evidence-bdo-survey",
+        label: "AI estimates and audit evidence",
+        text: "A post: why being able to explain an AI-assisted number matters when an auditor asks.",
+      },
+      {
+        href: "/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation",
+        label: "ChatGPT vs accounting software AI vs custom automation",
+        text: "Use case: when a general AI chat assistant fits, when built-in AI fits and where a person decides.",
       },
       {
         href: "/blog",
@@ -1329,7 +1359,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-30",
-    dateModified: "2026-12-12",
+    dateModified: "2026-12-17",
     lead: "Xero has laid out its \"Everyday AI\" push, built on what it calls \"accountable intelligence\". For Xero AI bookkeeping, the idea is simple. AI does \"the first pass and heavy lifting\", and you \"review and approve it\". Its AI, called JAX, reconciles bank transactions, captures receipts and chases overdue invoices. Here is what was reported, and what to do.",
     glance: [
       "Xero JAX reconciles bank transactions, captures receipts and runs collections plans for overdue invoices. A person approves.",
@@ -1423,6 +1453,16 @@ export const POSTS: Post[] = [
         href: "/blog/do-accountants-check-ai-output",
         label: "Do accountants check AI output?",
         text: "A post: what a survey shows about reviewing AI work.",
+      },
+      {
+        href: "/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation",
+        label: "ChatGPT vs accounting software AI vs custom automation",
+        text: "Use case: a fair comparison of a chat assistant, AI built into accounting software and custom automation.",
+      },
+      {
+        href: "/use-cases/ai-reconciliation-tool-evaluation-checklist",
+        label: "How to evaluate an AI reconciliation tool",
+        text: "Use case: a buyer checklist, including a one-month trial on a month you already closed.",
       },
       {
         href: "/blog",
