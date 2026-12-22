@@ -235,6 +235,12 @@ const growthPages24 = new Set([
   "/locations/los-angeles",
   "/locations/burbank",
 ]);
+// Batch 25 (2026-12-22) adds one post, QuickBooks in Claude, and changes no
+// service, use case or city page, so it has no set here. The new post takes
+// its dates from content/posts.ts, and /, /blog and the home page follow the
+// newest post. The ChatGPT for Accounting and AI recommends QuickBooks posts
+// gained a "Keep reading" link to it and take 2026-12-22 from their own
+// dateModified.
 /** The last edit to the home page's own copy (it also shows the newest posts). */
 const HOME_EDITED = GROWTH_BATCH_24;
 // Newest batch first: a page takes the date of the latest batch it is in.

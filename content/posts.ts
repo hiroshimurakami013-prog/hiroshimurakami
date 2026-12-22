@@ -92,6 +92,150 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "quickbooks-in-claude-ledger-access-approval",
+    title: "QuickBooks in Claude can now edit your ledger. You approve every change.",
+    seoTitle: "QuickBooks in Claude: Ledger Access With Owner Approval",
+    description:
+      "QuickBooks in Claude now reads and writes your general ledger. Claude proposes changes and you approve them before they are saved. What to check first.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    lead: "Intuit and Anthropic launched the QuickBooks in Claude plugin in early December 2026. It gives Claude read and write access to the QuickBooks general ledger, and the owner reviews and approves changes before they are saved. Here is what it does, and where a person still fits in [AI accounting](/services/ai-accounting).",
+    glance: [
+      "The new plugin adds read and write access to the general ledger. The earlier QuickBooks connector covered reports, invoicing and payroll lookups.",
+      "Claude does the work, and the user approves changes before they are saved. A traceable ID links each change to the conversation behind it.",
+      "It is available in the U.S. on all Claude plans. The adoption figures are the companies' own, not independently verified.",
+    ],
+    sections: [
+      {
+        id: "what-launched",
+        title: "What Intuit and Anthropic launched",
+        paragraphs: [
+          "Anthropic and Intuit launched QuickBooks in Claude, for small business owners, and the Intuit Accountant Suite plugin, in beta, for the accountants who serve them.",
+          "The earlier QuickBooks connector covered reports, invoicing and payroll lookups. The new plugin adds read and write access to the general ledger, the master record of business transactions. Anthropic says this is the first time Intuit has let customers work directly in their general ledger through an AI partner. Actions are recorded in QuickBooks. We covered a similar launch in [ChatGPT for Accounting](/blog/chatgpt-for-accounting-launch).",
+        ],
+      },
+      {
+        id: "what-an-owner-can-ask",
+        title: "What an owner can ask Claude to do",
+        paragraphs: [
+          "Anthropic lists five uses. Set up an account and connect bank accounts, cards and sales from Shopify, PayPal, Stripe and Square. Catch up on books that are months behind: categorize the backlog, match transactions to invoices and bills, and reconcile against bank statements.",
+          "Teach it rules such as \"this vendor always goes in this category\", approving each rule before it is used. See who is late on an invoice, draft a reminder and check whether there is enough cash for payroll and bills. And ask how the business is doing, down to \"why did my expenses go up this month?\"",
+        ],
+      },
+      {
+        id: "approval-for-owners-and-accountants",
+        title: "How approval works for owners and accountants",
+        paragraphs: [
+          "Claude does the work, and the user approves changes before they are saved. A traceable ID links each change to the conversation behind it, showing what Claude proposed and what was approved. The books stay in QuickBooks, the user chooses what to share and can disconnect at any time.",
+          "With the Accountant Suite plugin, accountants manage all their clients' books in one place under their firm's own standards of practice. Claude helps with categorizing and reconciling, and accountants approve changes before they are saved.",
+        ],
+      },
+      {
+        id: "adoption-and-availability",
+        title: "Adoption figures and availability",
+        paragraphs: [
+          "Anthropic says more than 85,000 businesses have used QuickBooks in Claude through organic discovery alone, 80% of them repeat users, with more than 120,000 reconciliations completed. These are the companies' own figures, not independently verified.",
+          "The plugin is available in the U.S. on all Claude plans, from the Claude Marketplace. Some features depend on the QuickBooks plan.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the source.",
+        "The approval step and the traceable ID are the part worth copying in any AI bookkeeping setup.",
+        "Approving single changes is not the same as reviewing the result. A person should still check a reconciliation before it is final, as in [automated bank reconciliation](/use-cases/automated-bank-reconciliation). Test on a closed month first, using the [AI reconciliation tool evaluation checklist](/use-cases/ai-reconciliation-tool-evaluation-checklist).",
+        "This is a general chat tool tied to one accounting product, the one AI tends to [recommend first](/blog/ai-recommends-quickbooks-first). A business on Xero, which has [its own JAX assistant](/blog/xero-accountable-intelligence-jax-bookkeeping), or with several systems may want a workflow built around its own books. Here is how to [compare a chat assistant, built-in AI and custom automation](/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation).",
+      ],
+    },
+    forYou: [
+      "Owners on QuickBooks: try it on a closed month, and check each change against the bank statement before approving.",
+      "Accountants: decide who reviews what Claude proposes for each client.",
+      "Everyone: if a change looks wrong later, the traceable ID shows what was proposed and approved.",
+    ],
+    source: {
+      publisher: "Anthropic",
+      title: "Bringing QuickBooks Financial Platform into Claude",
+      note: "Anthropic's launch article on the QuickBooks in Claude and Intuit Accountant Suite plugins, early December 2026. The adoption figures are Anthropic's and Intuit's own, not independently verified.",
+      links: [
+        {
+          href: "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          label: "Read Anthropic's article",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/chatgpt-for-accounting-launch",
+        label: "ChatGPT for Accounting: what to do",
+        text: "A post: what the launch means for owners and accountants.",
+      },
+      {
+        href: "/blog/xero-accountable-intelligence-jax-bookkeeping",
+        label: "Xero JAX and AI bookkeeping",
+        text: "A post: Xero's AI assistant inside the ledger.",
+      },
+      {
+        href: "/use-cases/automated-bank-reconciliation",
+        label: "Automated bank reconciliation",
+        text: "A use case: AI matches bank lines, a person reviews the exceptions.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is QuickBooks in Claude?",
+        answer:
+          "QuickBooks in Claude is a plugin from Intuit and Anthropic, launched in early December 2026, that gives Claude read and write access to the QuickBooks general ledger. A business owner can ask Claude to categorize transactions, reconcile accounts, manage bills and draft reminders for overdue invoices. It is available in the U.S. on all Claude plans, and some features depend on the QuickBooks plan.",
+      },
+      {
+        question: "Does QuickBooks in Claude change my books without asking?",
+        answer:
+          "No, according to Anthropic. Claude does the work, and you review and approve changes before they are saved. Rules such as \"this vendor always goes in this category\" are approved before they are used. A traceable ID links each change to the conversation behind it, actions are recorded in QuickBooks, and you can disconnect the plugin at any time.",
+      },
+      {
+        question: "Does QuickBooks in Claude work for accountants?",
+        answer:
+          "Yes, through the separate Intuit Accountant Suite plugin, in beta in the U.S. Accountants manage all of their clients' books in one place and apply their firm's own standards of practice. Claude helps with routine work like categorizing and reconciling, and accountants approve changes before they are saved.",
+      },
+    ],
+    cta: {
+      title: "Thinking about AI in your QuickBooks?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at what AI should propose in your books, and who approves it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/quickbooks-in-claude-ledger-approval-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A business owner at a shop counter at night reviewing proposed ledger changes on a laptop, an ember approve button glowing on the screen",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "approval-for-owners-and-accountants",
+        image: {
+          src: "/images/blog/quickbooks-in-claude-ledger-approval-accountant.webp",
+          width: 1600,
+          height: 900,
+          alt: "An accountant at a desk with floating client folders, each linked by a line of light to one shared ledger",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "byron-ai-1040-preparation-cpa-firms",
     title: "AI tax preparation for CPA firms: Byron opens complex 1040s to every firm.",
     seoTitle: "AI Tax Preparation for CPA Firms: Byron Opens 1040s",
@@ -2670,7 +2814,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-21",
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-22",
     lead: "Which accounting software does AI recommend? If you ask ChatGPT or Google AI, the answer is often QuickBooks. A study reported by Accounting Today on 19 November 2026 puts numbers on it. Here is what it found, and how to use the answer.",
     glance: [
       "QuickBooks was named in 75.7% of AI answers to questions that did not name a brand, and it came first 48.1% of the time.",
@@ -2761,6 +2905,11 @@ export const POSTS: Post[] = [
         text: "A post: what clients want to know about AI in their books.",
       },
       {
+        href: "/blog/quickbooks-in-claude-ledger-access-approval",
+        label: "QuickBooks in Claude can now edit your ledger",
+        text: "A post: Claude proposes ledger changes, the owner approves them.",
+      },
+      {
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
@@ -2821,7 +2970,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-20",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-22",
     lead: "OpenAI launched ChatGPT for Accounting on 18 November 2026. It is a free Accounting plugin, plus partner plugins for QuickBooks, Xero, NetSuite and more. It prepares drafts, and a person approves every change. Here is what it does, and what to do with it.",
     glance: [
       "ChatGPT for Accounting combines a free Accounting plugin from OpenAI with partner plugins for QuickBooks Online, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet and Campfire.",
@@ -2929,6 +3078,11 @@ export const POSTS: Post[] = [
         href: "/blog/ai-recommends-quickbooks-first",
         label: "Which accounting software does AI recommend?",
         text: "A post: AI names QuickBooks first, so use it as a shortlist.",
+      },
+      {
+        href: "/blog/quickbooks-in-claude-ledger-access-approval",
+        label: "QuickBooks in Claude can now edit your ledger",
+        text: "A post: Claude proposes ledger changes, the owner approves them.",
       },
       {
         href: "/blog",
