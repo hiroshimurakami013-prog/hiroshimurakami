@@ -92,6 +92,151 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "pcaob-staff-guidance-auditors-ai-financial-reporting",
+    title: "The PCAOB published staff guidance for auditors when companies use AI in financial reporting.",
+    seoTitle: "PCAOB Guidance for Auditors on AI in Financial Reporting",
+    description:
+      "On Dec. 17, 2026 the PCAOB published staff guidance for auditors of companies using AI in financial reporting. The five topics, and what owners can take.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    lead: "On Dec. 17, 2026, the PCAOB, the US audit regulator, published staff guidance for auditors when a company uses AI in financial reporting. Here is what it covers, and what it means for [AI accounting](/services/ai-accounting) in a smaller business.",
+    glance: [
+      "The PCAOB published staff guidance on Dec. 17, 2026 for auditors when a company uses AI, in the regulator's wording \"Super Intelligence\" (SI), in financial reporting.",
+      "It covers five topics stakeholders raised with staff, from risk assessment to the reliability of AI-generated outputs used as audit evidence.",
+      "It is staff guidance on applying existing standards, not a new auditing standard. A small private business is not an SEC registrant and is not covered by it.",
+    ],
+    sections: [
+      {
+        id: "what-the-pcaob-published",
+        title: "What the PCAOB published",
+        paragraphs: [
+          "The guidance highlights considerations for auditors. The regulator's wording is \"Super Intelligence\", or SI. CPA Practice Advisor describes the term as a rebranding of \"artificial intelligence\" by the Trump administration.",
+          "The release says year-end PCAOB guidance is uncommon, but the rapidly evolving nature of SI made timely direction necessary. It is meant to complement the recent statement by SEC Chief Accountant Kurt Hohl, which used the same wording and which we covered in [the SEC's call for human oversight](/blog/sec-chief-accountant-ai-financial-reporting-human-oversight).",
+          "Chairman Demetrios (Jim) Logothetis said: \"As technology, especially Super Intelligence, rapidly evolves, the PCAOB is focused on providing auditors guidance as quickly as possible.\" He said it will help auditors advance audit quality.",
+        ],
+      },
+      {
+        id: "five-topics-the-guidance-covers",
+        title: "The five topics the guidance covers",
+        paragraphs: [
+          "Stakeholders raised these topics directly with PCAOB staff.",
+          "First, how companies may currently use SI systems in financial reporting, how SI may differ from other IT systems, and how human involvement may vary, which affects the auditor's procedures.",
+          "Second, the auditor's risk assessment: understanding the information system, likely sources of misstatement and the risks of material misstatement.",
+          "Third, the auditor's responses to those risks, including whether substantive procedures alone can provide sufficient appropriate audit evidence, and the nature, timing and extent of procedures.",
+          "Fourth, evaluating the reliability of SI-generated outputs used as audit evidence under AS 1105, Audit Evidence, including the source of the information and the effect of the system's characteristics.",
+          "Fifth, professional skepticism, including considering potential bias when evaluating a company's use of SI systems and their outputs.",
+        ],
+      },
+      {
+        id: "benefits-risks-and-what-it-is-not",
+        title: "Benefits, new risks, and what the guidance is not",
+        paragraphs: [
+          "The PCAOB recognizes potential benefits of SI for companies and auditors. It also says SI systems may give rise to new or different risks than traditional IT systems. Staff will keep monitoring and may provide additional guidance.",
+          "This is staff guidance, not a new auditing standard. The release describes considerations and practical insights on applying the existing PCAOB auditing standards.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "The guidance is aimed at auditors of public companies. A small business is not an SEC registrant and is not covered by it. But the questions travel well to an owner and a bookkeeper.",
+        "Can you show where an AI-prepared number came from? Who looked at it before it was used? And what could the AI not see? The BDO survey on [AI estimates and audit evidence](/blog/ai-estimates-audit-evidence-bdo-survey) found that many larger companies cannot yet fully explain theirs.",
+        "This is how I already set up AI bookkeeping: AI proposes, a person reviews, and a log records what the AI proposed and who approved it. In [automated bank reconciliation](/use-cases/automated-bank-reconciliation), a person reviews the exceptions. The [AI reconciliation tool evaluation checklist](/use-cases/ai-reconciliation-tool-evaluation-checklist) helps test a tool on a month you already closed. And our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) shows why the review step matters.",
+      ],
+    },
+    forYou: [
+      "Owners with an outside accountant: for each AI-prepared number, keep the source, the reviewer's name and what changed.",
+      "Accounting firms: decide how you will ask clients where an AI-prepared number came from and what the AI could not see.",
+      "Anyone using AI-prepared numbers: keep a log of what the AI proposed and who approved it.",
+    ],
+    source: {
+      publisher: "PCAOB",
+      title: "PCAOB Publishes Staff Guidance for Auditors Regarding Companies' Use of Super Intelligence in Financial Reporting",
+      note: "PCAOB news release, Dec. 17, 2026, and CPA Practice Advisor, Dec. 22, 2026. The release calls it staff guidance on applying existing PCAOB auditing standards, not a new standard.",
+      links: [
+        {
+          href: "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting",
+          label: "Read the PCAOB news release",
+        },
+        {
+          href: "https://www.cpapracticeadvisor.com/2026/12/22/pcaob-publishes-guidance-for-auditors-on-super-intelligence/196640/",
+          label: "Read the CPA Practice Advisor report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/sec-chief-accountant-ai-financial-reporting-human-oversight",
+        label: "The SEC on AI in financial reporting",
+        text: "A post: a human must stand behind the numbers.",
+      },
+      {
+        href: "/blog/ai-estimates-audit-evidence-bdo-survey",
+        label: "AI estimates and audit evidence",
+        text: "A post: a BDO survey on how many finance leaders can fully explain AI-assisted estimates.",
+      },
+      {
+        href: "/use-cases/ai-reconciliation-tool-evaluation-checklist",
+        label: "How to evaluate an AI reconciliation tool",
+        text: "A use case: what to ask about matching, approvals and data, and a trial on a closed month.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the PCAOB staff guidance on AI in financial reporting?",
+        answer:
+          "On Dec. 17, 2026, the PCAOB published staff guidance that highlights considerations for auditors when a company uses AI, which the regulator calls \"Super Intelligence\" (SI), in financial reporting. It covers five topics: how companies use SI, risk assessment, the auditor's responses to those risks, the reliability of SI-generated outputs used as audit evidence under AS 1105, and professional skepticism, including potential bias.",
+      },
+      {
+        question: "Is the PCAOB guidance on AI a new rule?",
+        answer:
+          "No. The PCAOB calls it staff guidance, not a new auditing standard. The release describes considerations and practical insights on applying existing PCAOB auditing standards when companies use SI in financial reporting. Staff will keep monitoring and may provide additional guidance.",
+      },
+      {
+        question: "Does the PCAOB guidance apply to a small business?",
+        answer:
+          "No. It is aimed at auditors of public companies, and a small private business is not an SEC registrant and is not covered by it. In my opinion the questions still help: can you show where an AI-prepared number came from, who reviewed it, and what the AI could not see.",
+      },
+    ],
+    cta: {
+      title: "Want AI in your books that you can explain to an auditor?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at where AI prepares numbers in your books, who reviews them, and what gets logged. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/pcaob-ai-staff-guidance-audit-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "An auditor at a desk at night reviewing financial statements through an ember magnifying lens, a floating AI output panel beside the papers",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "five-topics-the-guidance-covers",
+        image: {
+          src: "/images/blog/pcaob-ai-staff-guidance-audit-evidence.webp",
+          width: 1600,
+          height: 900,
+          alt: "Five glowing cards, one for each topic in the guidance, linked by lines of light to one central audit checkpoint ring",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "quickbooks-in-claude-ledger-access-approval",
     title: "QuickBooks in Claude can now edit your ledger. You approve every change.",
     seoTitle: "QuickBooks in Claude: Ledger Access With Owner Approval",
@@ -744,7 +889,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-06",
-    dateModified: "2026-12-17",
+    dateModified: "2026-12-23",
     lead: "AI in financial reporting just got a clear message from a regulator. On Dec. 3, 2026, the SEC's Chief Accountant, Kurt Hohl, said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers.",
     glance: [
       "SEC Chief Accountant Kurt Hohl says companies must keep human oversight of financial reporting as AI moves closer to the financial statements.",
@@ -835,6 +980,11 @@ export const POSTS: Post[] = [
         href: "/use-cases/faster-month-end-reporting",
         label: "Month-end reports ready for review",
         text: "Use case: books kept reconciled through the month, so a person can check the reports soon after month end.",
+      },
+      {
+        href: "/blog/pcaob-staff-guidance-auditors-ai-financial-reporting",
+        label: "PCAOB staff guidance for auditors on AI",
+        text: "A post: what auditors consider when a company uses AI in financial reporting.",
       },
       {
         href: "/blog",
@@ -1031,7 +1181,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-04",
+    dateModified: "2026-12-23",
     lead: "An AI financial estimates audit is now normal. BDO's 2026 Audit Innovation Survey found that 99% of surveyed finance leaders use AI to inform at least one financial estimate their external auditor reviews. Only 49% can fully document and explain all of it. The firms are large, but every business may hear the question: how did you get this number?",
     glance: [
       "99% of surveyed finance leaders use AI to generate or inform at least one estimate their auditor reviews.",
@@ -1116,6 +1266,11 @@ export const POSTS: Post[] = [
         href: "/blog/deloitte-wa-suspended-ai-report-errors",
         label: "Deloitte AI report errors",
         text: "A post: what happens when AI errors reach a report unchecked.",
+      },
+      {
+        href: "/blog/pcaob-staff-guidance-auditors-ai-financial-reporting",
+        label: "PCAOB staff guidance for auditors on AI",
+        text: "A post: what auditors consider when a company uses AI in financial reporting.",
       },
       {
         href: "/blog",
