@@ -92,6 +92,294 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "irs-form-w-9-transition-period-electronic-signatures",
+    title: "The IRS gives businesses more time to switch Form W-9 versions, and accepts e-signatures in any form.",
+    seoTitle: "IRS Form W-9 Transition Period and Electronic Signatures",
+    description:
+      "IRS Announcement 2026-20 adds a Form W-9 transition period for new versions and allows e-signatures in any form. What small businesses should check.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    lead: "Form W-9 is the form you collect from a vendor or contractor to get their taxpayer identification number, or TIN. On Tuesday, Dec. 8, 2026, the IRS announced two changes to how businesses can accept it. Here is what changed, what to check before January, and where [AI accounting](/services/ai-accounting) can help. This is not tax or legal advice.",
+    glance: [
+      "IRS Announcement 2026-20 applies to Forms W-9 submitted on or after Dec. 7, 2026.",
+      "When a revised W-9 is released, businesses can keep accepting the prior version for a transition period, and accepted W-9s stay valid.",
+      "A business may now accept a W-9 e-signed in any form, even without its own electronic system, if the signature meets set requirements.",
+    ],
+    sections: [
+      {
+        id: "what-the-irs-changed",
+        title: "What the IRS changed",
+        paragraphs: [
+          "The announcement covers Form W-9, Request for Taxpayer Identification Number and Certification. A business that collects W-9s from its vendors and contractors is the requester. The rules apply to Forms W-9 submitted on or after Dec. 7, 2026.",
+          "First, a transition period. Once a revised form is released, a requester can keep accepting the prior version until the later of two dates: six months after the revision date shown on the updated form, or the end of the calendar year shown on the updated form. A W-9 you already accepted does not become invalid just because an updated version is released.",
+          "Second, electronic signatures. Before, electronic submission was allowed through electronic systems the requester set up. Now a requester may accept a W-9 with an electronic signature in any form, even without its own electronic system.",
+        ],
+      },
+      {
+        id: "what-an-electronic-signature-must-do",
+        title: "What an electronic signature must do",
+        paragraphs: [
+          "The signature has to meet authentication and verification requirements. It must be made by the person whose name is on the form, it must authenticate and verify the submission, and it must be the final entry in the submission. The form must also reasonably show that the payee, or a person authorized to sign for the payee, signed it electronically.",
+          "The IRS says the change, made after stakeholder requests, aligns the W-9 rules with the Form W-8 series and reduces burden.",
+        ],
+      },
+      {
+        id: "is-there-a-new-w-9",
+        title: "Is there a new W-9 yet?",
+        paragraphs: [
+          "The current W-9 was last revised in March 2024. The IRS has released draft revisions: a June 2026 draft would add a certification for certain digital asset brokers, a new exempt payee code and references to Form 1099-DA.",
+          "None of the sources says a final revised form has been released. The transition period matters once one is.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "For most small businesses there is little to do today. The useful part is the reminder: a W-9 only helps if it is on file, signed and matches the vendor you pay. With 1099-NEC season in January, now is a good time to look.",
+        "My short list: get the W-9 before the first payment. Keep the signed form in the vendor file and log the date you received it. Confirm the name and TIN match your vendor record before you pay. If you accept e-signed forms, keep what shows who signed.",
+        "This is a good job for AI automation, with a person in charge. A workflow can send the W-9 request when a new vendor is added, collect the signed form and check that every paid vendor has one on file. Missing or mismatched forms go to a person to review.",
+        "It sits well next to [faster month-end reporting](/use-cases/faster-month-end-reporting) and the [AI year-end bookkeeping cleanup checklist](/use-cases/ai-year-end-bookkeeping-cleanup-checklist). Choosing a tool? Use the approvals and data questions in the [AI reconciliation tool evaluation checklist](/use-cases/ai-reconciliation-tool-evaluation-checklist). Our post on whether [accountants check AI output](/blog/do-accountants-check-ai-output) shows why review matters.",
+      ],
+    },
+    forYou: [
+      "Collect a W-9 before the first payment to a new vendor or contractor.",
+      "Accepting e-signed W-9s? Check them against the four requirements, and ask your tax adviser if unsure.",
+      "Before January, check that every vendor you paid this year has a W-9 on file.",
+    ],
+    source: {
+      publisher: "IRS",
+      title: "Announcement 2026-20: Form W-9 transition period and electronic signatures",
+      note: "IRS Announcement 2026-20, announced Dec. 8, 2026, with reports from the Journal of Accountancy and KPMG TaxNewsFlash, December 2026. This is not tax or legal advice.",
+      links: [
+        {
+          href: "https://www.irs.gov/pub/irs-drop/a-26-20.pdf",
+          label: "Read IRS Announcement 2026-20 (PDF)",
+        },
+        {
+          href: "https://www.journalofaccountancy.com/news/2026/dec/irs-gives-businesses-more-time-to-adopt-updated-taxpayer-id-forms/",
+          label: "Read the Journal of Accountancy report",
+        },
+        {
+          href: "https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-announcement-2026-20-updated-transition-period-and-electronic-submission-rules-for-forms-w-9.html",
+          label: "Read the KPMG TaxNewsFlash summary",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/use-cases/ai-year-end-bookkeeping-cleanup-checklist",
+        label: "AI year-end bookkeeping cleanup checklist",
+        text: "A use case: what to clean up in the books before the year closes.",
+      },
+      {
+        href: "/blog/irs-advisory-council-ai-guidance-tax-preparers",
+        label: "IRS AI guidance for tax preparers",
+        text: "A post: the IRS Advisory Council asks for updated AI guidance and flags a vendor and data security gap.",
+      },
+      {
+        href: "/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
+        label: "Employees using unapproved AI tools",
+        text: "A post: a vendor survey on personal AI tools at work, and how to keep bookkeeping data out of them.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is IRS Announcement 2026-20?",
+        answer:
+          "It is an IRS announcement on Form W-9, Request for Taxpayer Identification Number and Certification, that applies to forms submitted on or after Dec. 7, 2026. It gives businesses that collect W-9s a transition period to keep accepting the prior version after a revised form is released, and it lets them accept a W-9 with an electronic signature in any form if the signature meets authentication and verification requirements.",
+      },
+      {
+        question: "Can I still accept the old version of Form W-9?",
+        answer:
+          "Yes, for a transition period. After a revised version is released, a requester can keep accepting the prior version until the later of six months after the revision date shown on the updated form or the end of the calendar year shown on it. A W-9 already accepted does not become invalid just because an updated version is released.",
+      },
+      {
+        question: "Can a business accept an electronically signed W-9?",
+        answer:
+          "Yes, even without its own electronic system, if the signature meets the requirements: it is made by the person whose name is on the form, it authenticates and verifies the submission, it is the final entry in the submission, and the form reasonably shows the payee or a person authorized to sign for the payee signed it electronically. This is not tax or legal advice.",
+      },
+      {
+        question: "Has the IRS released a new Form W-9?",
+        answer:
+          "Not according to the sources. The current form was last revised in March 2024. The IRS has released draft revisions, including a June 2026 draft that would add a certification for certain digital asset brokers, a new exempt payee code and references to Form 1099-DA.",
+      },
+    ],
+    cta: {
+      title: "Want W-9s collected and checked before you pay a vendor?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at how you add vendors, where W-9s live today, and what a person should review. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-agents-spending-money-trust-human-approval-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A business owner at a desk at night tapping an approve check on a tablet while a glowing ember AI figure beside her holds a stack of forms",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "what-an-electronic-signature-must-do",
+        image: {
+          src: "/images/blog/irs-advisory-council-ai-guidance-tax-preparers-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "Two people at a desk at night checking a printed form line by line with a pen, a laptop glowing ember beside them",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
+    slug: "employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
+    title: "In a vendor survey, 59% used AI tools at work their employer did not approve. Keep your books out of them.",
+    seoTitle: "Employees Using Unapproved AI Tools: Protect Your Books",
+    description:
+      "In a vendor survey, 59% used AI tools at work their employer did not approve. How a small business can keep bookkeeping data out of personal AI tools.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    lead: "Employees using unapproved AI tools at work is common, according to a survey reported by the Journal of Accountancy. If you run a small business, some of your bookkeeping and customer data may already be pasted into personal AI accounts. Here is what the survey found, and calm, practical steps to take. This is not legal advice.",
+    glance: [
+      "In a survey of 1,002 respondents by nexos.AI, an enterprise AI company, 59% reported using AI tools at work not approved by their employer in the last 12 months.",
+      "Two-thirds reported using unapproved generative AI tools like ChatGPT or Claude, and 29% also used AI agents or assistants.",
+      "nexos.AI sells AI tools, so read this as a vendor survey. Its advice: get visibility before writing policy.",
+    ],
+    sections: [
+      {
+        id: "what-the-survey-found",
+        title: "What the survey found",
+        paragraphs: [
+          "The survey was run by nexos.AI, an enterprise AI company, and had 1,002 respondents. The company sells AI tools, so this is a vendor survey, not an independent study.",
+          "59% reported using AI tools at work that their employer had not approved in the last 12 months, with 50% using them at least once a day. 26% paid for the tools themselves.",
+          "Two-thirds reported using unapproved generative AI tools like ChatGPT or Claude. 29% also used AI agents or assistants.",
+          "Use was most common among executives and senior managers (81%) and Gen Z employees (72%).",
+        ],
+      },
+      {
+        id: "why-people-use-their-own-tools",
+        title: "Why people use their own AI tools",
+        paragraphs: [
+          "The reasons were practical. 42% cited familiarity with the tools, and 37% said they were faster or easier than the options offered at work.",
+          "The article quotes three pieces of advice from nexos.AI. Get visibility before policy: which tools, who uses them and with what data. Map tools to tasks, not policies to problems. And make the sanctioned option the obvious one.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "A vendor survey is not proof of what happens in your business. But the reasons ring true: people use what they know and what is fast. Blame will not change that. A clear, easy option will.",
+        "This is often called shadow AI. It came up in our post on [IRS AI guidance for tax preparers](/blog/irs-advisory-council-ai-guidance-tax-preparers), and an earlier survey found [many accounting firms have no AI policy](/blog/accounting-firms-ai-adoption-no-policy). Small businesses are often in the same spot.",
+        "Here is how I would start. Ask the team which AI tools they use and for what, with no blame. Write down what must never be pasted into a personal AI tool: bank logins, full account numbers, Social Security numbers and TINs, payroll files and customer lists. Pick one approved tool per task, so the sanctioned option is the easy one. Put the rule on one page. And keep a person reviewing any AI output that touches the books.",
+        "If the team keeps asking the same questions, an [internal knowledge assistant](/use-cases/internal-knowledge-assistant) can answer from your own documents and link to the source. If the work is bookkeeping, [AI accounting](/services/ai-accounting) can run in a setup you control, with a person approving. And [ChatGPT vs accounting software AI vs custom automation](/use-cases/chatgpt-vs-accounting-software-ai-vs-custom-automation) compares the options fairly.",
+      ],
+    },
+    forYou: [
+      "Ask your team which AI tools they use, and for what, without blame.",
+      "Write a short list of data that never goes into a personal AI tool.",
+      "Choose one approved tool per task and make it the easy one to reach.",
+      "Keep a person reviewing any AI output that touches the books.",
+    ],
+    source: {
+      publisher: "Journal of Accountancy",
+      title: "Employees are relying on personal AI tools at work",
+      note: "Journal of Accountancy, December 2026, reporting a survey of 1,002 respondents by nexos.AI, an enterprise AI company that sells AI tools. This is not legal advice.",
+      links: [
+        {
+          href: "https://www.journalofaccountancy.com/news/2026/dec/employees-are-relying-on-personal-ai-tools-at-work/",
+          label: "Read the Journal of Accountancy report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/accounting-firms-ai-adoption-no-policy",
+        label: "Accounting firms and AI policy",
+        text: "A post: AI use in accounting firms is growing, and many have no written policy.",
+      },
+      {
+        href: "/use-cases/internal-knowledge-assistant",
+        label: "Internal knowledge assistant",
+        text: "A use case: staff questions answered from your own policies and guides, with a link to the source.",
+      },
+      {
+        href: "/blog/ai-accounting-benchmark-c-plus-to-b-minus",
+        label: "AI accounting benchmark",
+        text: "A post: generalist AI went from a C+ to a B- in an accounting benchmark, so some tasks still fail.",
+      },
+      {
+        href: "/blog/irs-form-w-9-transition-period-electronic-signatures",
+        label: "IRS Form W-9 transition period and e-signatures",
+        text: "A post: what Announcement 2026-20 changes for businesses that collect W-9s.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How many employees use unapproved AI tools at work?",
+        answer:
+          "In a survey of 1,002 respondents by nexos.AI, reported by the Journal of Accountancy, 59% said they used AI tools at work not approved by their employer in the last 12 months, with 50% using them at least once a day. nexos.AI is an enterprise AI company that sells AI tools, so it is a vendor survey.",
+      },
+      {
+        question: "Why do employees use their own AI tools at work?",
+        answer:
+          "In the same survey, 42% cited familiarity with the tools and 37% said they were faster or easier than the options offered at work. Use was most common among executives and senior managers (81%) and Gen Z employees (72%).",
+      },
+      {
+        question: "What should a small business do about employees using personal AI tools?",
+        answer:
+          "In my opinion, start by asking the team which tools they use and for what, without blame. List data that must never be pasted into a personal AI tool, such as bank logins, full account numbers, Social Security numbers and TINs, payroll files and customer lists. Pick one approved tool per task, write a short rule, and keep a person reviewing any AI output that touches the books. This is not legal advice.",
+      },
+    ],
+    cta: {
+      title: "Want one approved AI setup your team will actually use?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at which AI tools your team uses today, what data they touch, and what an approved option could look like. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/accounting-firms-ai-adoption-no-policy-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A man in a dim office at night reading a printed page beside a laptop glowing with ember light",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "why-people-use-their-own-tools",
+        image: {
+          src: "/images/blog/do-accountants-check-ai-output-review.webp",
+          width: 1600,
+          height: 900,
+          alt: "Two colleagues at a desk at night checking a printed report with a pen beside a stack of paper records and a glowing laptop",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "pcaob-staff-guidance-auditors-ai-financial-reporting",
     title: "The PCAOB published staff guidance for auditors when companies use AI in financial reporting.",
     seoTitle: "PCAOB Guidance for Auditors on AI in Financial Reporting",
@@ -1491,7 +1779,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-12",
+    dateModified: "2026-12-24",
     lead: "The IRS Advisory Council, called IRSAC, says IRS AI guidance for tax preparers needs a rethink. In its annual report, released Wednesday, Nov. 18, 2026, it told the IRS to revisit and expand its AI guidance for tax practitioners, and to close a gap on AI vendors and data security. These are recommendations, not new rules. This is not legal advice.",
     glance: [
       "IRSAC recommended that the IRS revisit and expand its AI guidance, and extend it to all PTIN holders.",
@@ -1576,6 +1864,16 @@ export const POSTS: Post[] = [
         href: "/blog/accounting-firms-ai-adoption-no-policy",
         label: "Accounting firms and AI without a policy",
         text: "A post: what was reported about firms using AI with no written policy.",
+      },
+      {
+        href: "/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
+        label: "Employees using unapproved AI tools",
+        text: "A post: a vendor survey on personal AI tools at work, and how to keep bookkeeping data out of them.",
+      },
+      {
+        href: "/blog/irs-form-w-9-transition-period-electronic-signatures",
+        label: "IRS Form W-9 transition period and e-signatures",
+        text: "A post: what Announcement 2026-20 changes for businesses that collect W-9s.",
       },
       {
         href: "/blog",
@@ -3456,7 +3754,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-18",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-24",
     lead: "A new Rightworks survey says 71% of accounting and tax firms now use or test AI, up from 40% in 2024. But 63% of the firms using AI have no formal AI policy. If your accountant uses AI on your [books](/services/ai-accounting), here is what the survey found, what to ask, and why an AI policy for accounting firms should fit on one page.",
     glance: [
       "Rightworks says 71% of accounting and tax firms use or test AI, up from 40% in 2024.",
@@ -3548,6 +3846,11 @@ export const POSTS: Post[] = [
         href: "/blog/clients-check-accountants-with-ai",
         label: "AI accounting clients are checking their accountant's work",
         text: "A post: TaxDome says most clients who use AI would check their accountant with AI.",
+      },
+      {
+        href: "/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
+        label: "Employees using unapproved AI tools",
+        text: "A post: a vendor survey on personal AI tools at work, and how to keep bookkeeping data out of them.",
       },
       {
         href: "/blog",

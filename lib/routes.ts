@@ -247,6 +247,13 @@ const growthPages24 = new Set([
 // content/posts.ts, and /, /blog and the home page follow the newest post.
 // The SEC financial reporting and BDO AI estimates posts gained a "Keep
 // reading" link to it and take 2026-12-23 from their own dateModified.
+// Batch 27 (2026-12-24) adds two posts, the IRS Form W-9 transition period
+// and electronic signatures, and employees using unapproved AI tools, and
+// changes no service, use case or city page, so it has no set here either.
+// The new posts take their dates from content/posts.ts, and /, /blog and the
+// home page follow the newest post. The IRS Advisory Council AI guidance and
+// accounting firms AI policy posts gained "Keep reading" links to them and
+// take 2026-12-24 from their own dateModified.
 /** The last edit to the home page's own copy (it also shows the newest posts). */
 const HOME_EDITED = GROWTH_BATCH_24;
 // Newest batch first: a page takes the date of the latest batch it is in.
