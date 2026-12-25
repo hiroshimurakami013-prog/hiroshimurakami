@@ -92,6 +92,150 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "chatgpt-search-ranking-relevance-recency-intent",
+    title: "OpenAI explains how ChatGPT search ranks web results: relevance, recency and intent.",
+    seoTitle: "ChatGPT search ranking: relevance, recency and intent",
+    description:
+      "OpenAI says ChatGPT search ranks web results by relevance, recency and intent. What that means for accounting firms and small businesses online.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    lead: "How does ChatGPT search rank web results? In a help-center document updated Dec. 24, 2026, OpenAI says relevance, recency and intent can influence which results appear and how prominently. Here is what it says, and what I think it means for accounting firms and small businesses.",
+    glance: [
+      "ChatGPT search uses your prompt and the conversation to work out what you want, and may turn it into one or more search queries.",
+      "Relevance, recency and intent can influence which web results appear and how prominently.",
+      "The document explains ranking in general terms. It is not a checklist for site owners and promises no site a place in the answer.",
+    ],
+    sections: [
+      {
+        id: "what-chatgpt-search-looks-up",
+        title: "What ChatGPT search looks up",
+        paragraphs: [
+          "OpenAI says ChatGPT search uses your prompt and the context of the conversation to understand what you are looking for, and it may turn the request into one or more search queries. Search Engine Roundtable calls these fan-out queries. That label is theirs, not OpenAI's.",
+          "Your location and, when it is enabled, preferences from Memory may also influence those queries.",
+        ],
+      },
+      {
+        id: "the-three-ranking-factors",
+        title: "The three ranking factors",
+        paragraphs: [
+          "OpenAI lists several factors that can influence which results appear and how prominently.",
+          "Relevance is how closely a web page matches the subject of the search. OpenAI's example: when you ask about seasonal allergies, a page about seasonal allergies may rank higher than a general page about respiratory conditions.",
+          "Recency is how up to date the information is. Recent information may carry more weight for things like train delays or election results.",
+          "Intent is how well a result addresses what the person is trying to do. Ask how to renew a passport, and a step-by-step guide may rank higher. Ask where to apply online, and the renewal form itself may appear first.",
+        ],
+      },
+      {
+        id: "other-search-providers-memory-and-location",
+        title: "Other search providers, Memory and location",
+        paragraphs: [
+          "ChatGPT search may work with other search providers, and their ranking systems can influence the order of related links in the Sources panel.",
+          "The document gives a Memory example. Asked \"What should I cook tonight?\", with Memory on and a remembered vegetarian preference, it might search \"vegetarian dinner recipes\". With Memory off, it might search \"dinner recipes\". Even with Memory off, earlier messages in the same chat, custom instructions, connected apps and location can still influence a search.",
+          "Location can help find local results. You can name an area in the prompt, and ChatGPT may also estimate a general area from your IP address.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "If you run an accounting firm, a bookkeeping practice or a small business and want to be found in ChatGPT search, the three factors map to ordinary good practice.",
+        "Relevance: one specific page for each service and each place you serve, not one general \"we do accounting\" page. Recency: keep the dates on a page honest, and update the page when something real changes, not to touch the date. Intent: match the page to the question. A step-by-step guide answers \"how do I\" questions. A clear contact or booking page answers \"who can do this near me\".",
+        "Location can shape results, so say where you work in plain words on the page. And because other search providers can influence the Sources panel, classic search still matters.",
+        "We try to build our own pages this way, with a page for each service, such as [AI accounting](/services/ai-accounting), and a page for each [area we serve](/locations), without claiming any ranking result. Our post on [which accounting software AI recommends](/blog/ai-recommends-quickbooks-first) looks at the other side: which names AI answers bring up.",
+      ],
+    },
+    forYou: [
+      "Accounting firm: give each service and each area you serve its own clear page, so a specific question finds a specific answer.",
+      "Bookkeeper or small business owner: say where you work in plain words, and keep a simple contact or booking page.",
+      "Anyone writing web pages: match the page to the question, and change the date only when the content really changes.",
+    ],
+    source: {
+      publisher: "OpenAI Help Center",
+      title: "ChatGPT search recommendation, ranking, and personalization",
+      note: "OpenAI Help Center document, updated Dec. 24, 2026, with a report from Search Engine Roundtable. The term \"fan-out queries\" is Search Engine Roundtable's, not OpenAI's.",
+      links: [
+        {
+          href: "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+          label: "Read the OpenAI Help Center document",
+        },
+        {
+          href: "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+          label: "Read the Search Engine Roundtable report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/locations",
+        label: "Areas we serve",
+        text: "Los Angeles area cities we work with, remote-first.",
+      },
+      {
+        href: "/blog/ai-recommends-quickbooks-first",
+        label: "Which accounting software does AI recommend?",
+        text: "A post: AI names QuickBooks first, so use it as a shortlist.",
+      },
+      {
+        href: "/blog/chatgpt-for-accounting-launch",
+        label: "ChatGPT for Accounting: what to do",
+        text: "A post: what the launch means for owners and accountants.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What does ChatGPT search use to rank web results?",
+        answer:
+          "According to OpenAI's help-center document, several factors can influence which results appear and how prominently: relevance (how closely a page matches the subject of the search), recency (how up to date the information is) and intent (how well a result addresses what the person is trying to do). The document describes this in general terms and does not promise any site a place in the answer.",
+      },
+      {
+        question: "Does Memory change what ChatGPT search looks for?",
+        answer:
+          "It can. In OpenAI's example, asked \"What should I cook tonight?\" with Memory on and a remembered vegetarian preference, it might search \"vegetarian dinner recipes\", and with Memory off \"dinner recipes\". With Memory off, earlier messages in the same chat, custom instructions, connected apps and location can still influence a search.",
+      },
+      {
+        question: "Does classic search still matter for ChatGPT search?",
+        answer:
+          "OpenAI says ChatGPT search may work with other search providers, and their ranking systems can influence the order of related links in the Sources panel. In my opinion, that means classic search still matters for a business that wants to be found.",
+      },
+    ],
+    cta: {
+      title: "Want to talk about AI for your accounting work?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at your invoices, bank feeds and reports, and where AI helps, with a person reviewing. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/chatgpt-search-ranking-sources-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A glowing question orb splitting into three beams of light that reach a stack of floating source cards, one card lifted and edged in ember light, on a dark background",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "the-three-ranking-factors",
+        image: {
+          src: "/images/blog/chatgpt-search-ranking-sources-factors.webp",
+          width: 1600,
+          height: 900,
+          alt: "Three glowing pillars of light of different heights, each linked to one central card, on a dark background",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "irs-form-w-9-transition-period-electronic-signatures",
     title: "The IRS gives businesses more time to switch Form W-9 versions, and accepts e-signatures in any form.",
     seoTitle: "IRS Form W-9 Transition Period and Electronic Signatures",
@@ -100,7 +244,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     lead: "Form W-9 is the form you collect from a vendor or contractor to get their taxpayer identification number, or TIN. On Tuesday, Dec. 8, 2026, the IRS announced two changes to how businesses can accept it. Here is what changed, what to check before January, and where [AI accounting](/services/ai-accounting) can help. This is not tax or legal advice.",
     glance: [
       "IRS Announcement 2026-20 applies to Forms W-9 submitted on or after Dec. 7, 2026.",
@@ -224,10 +368,10 @@ export const POSTS: Post[] = [
     },
     images: {
       hero: {
-        src: "/images/blog/ai-agents-spending-money-trust-human-approval-hero.webp",
+        src: "/images/blog/irs-form-w-9-transition-period-hero.webp",
         width: 1600,
         height: 900,
-        alt: "A business owner at a desk at night tapping an approve check on a tablet while a glowing ember AI figure beside her holds a stack of forms",
+        alt: "An abstract glowing document card with a signature line of light and a small ember checkmark on a dark background",
         caption: "An AI-generated illustration of the idea, not a photo of real people.",
       },
       inline: {
@@ -251,7 +395,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     lead: "Employees using unapproved AI tools at work is common, according to a survey reported by the Journal of Accountancy. If you run a small business, some of your bookkeeping and customer data may already be pasted into personal AI accounts. Here is what the survey found, and calm, practical steps to take. This is not legal advice.",
     glance: [
       "In a survey of 1,002 respondents by nexos.AI, an enterprise AI company, 59% reported using AI tools at work not approved by their employer in the last 12 months.",
@@ -361,10 +505,10 @@ export const POSTS: Post[] = [
     },
     images: {
       hero: {
-        src: "/images/blog/accounting-firms-ai-adoption-no-policy-hero.webp",
+        src: "/images/blog/employees-unapproved-ai-tools-hero.webp",
         width: 1600,
         height: 900,
-        alt: "A man in a dim office at night reading a printed page beside a laptop glowing with ember light",
+        alt: "An abstract row of glowing app windows with one unlit window set apart in ember light on a dark background",
         caption: "An AI-generated illustration of the idea, not a photo of real people.",
       },
       inline: {
@@ -3267,7 +3411,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-21",
-    dateModified: "2026-12-22",
+    dateModified: "2026-12-25",
     lead: "Which accounting software does AI recommend? If you ask ChatGPT or Google AI, the answer is often QuickBooks. A study reported by Accounting Today on 19 November 2026 puts numbers on it. Here is what it found, and how to use the answer.",
     glance: [
       "QuickBooks was named in 75.7% of AI answers to questions that did not name a brand, and it came first 48.1% of the time.",
@@ -3363,6 +3507,11 @@ export const POSTS: Post[] = [
         text: "A post: Claude proposes ledger changes, the owner approves them.",
       },
       {
+        href: "/blog/chatgpt-search-ranking-relevance-recency-intent",
+        label: "How ChatGPT search ranks web results",
+        text: "A post: OpenAI says relevance, recency and intent shape which results appear.",
+      },
+      {
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
@@ -3423,7 +3572,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-20",
-    dateModified: "2026-12-22",
+    dateModified: "2026-12-25",
     lead: "OpenAI launched ChatGPT for Accounting on 18 November 2026. It is a free Accounting plugin, plus partner plugins for QuickBooks, Xero, NetSuite and more. It prepares drafts, and a person approves every change. Here is what it does, and what to do with it.",
     glance: [
       "ChatGPT for Accounting combines a free Accounting plugin from OpenAI with partner plugins for QuickBooks Online, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet and Campfire.",
@@ -3536,6 +3685,11 @@ export const POSTS: Post[] = [
         href: "/blog/quickbooks-in-claude-ledger-access-approval",
         label: "QuickBooks in Claude can now edit your ledger",
         text: "A post: Claude proposes ledger changes, the owner approves them.",
+      },
+      {
+        href: "/blog/chatgpt-search-ranking-relevance-recency-intent",
+        label: "How ChatGPT search ranks web results",
+        text: "A post: OpenAI says relevance, recency and intent shape which results appear.",
       },
       {
         href: "/blog",
