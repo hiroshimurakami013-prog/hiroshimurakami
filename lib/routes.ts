@@ -261,6 +261,12 @@ const growthPages24 = new Set([
 // The AI recommends QuickBooks and ChatGPT for Accounting posts gained a
 // "Keep reading" link to it, and the W-9 and unapproved AI tools posts got
 // new hero images; all four take 2026-12-25 from their own dateModified.
+// Batch 29 (2026-12-26) adds one post, the Form 1099-NEC threshold of $2,000
+// for payments made in 2026, and changes no service, use case or city page,
+// so it has no set here either. The new post takes its dates from
+// content/posts.ts, and /, /blog and the home page follow the newest post.
+// The W-9 transition period and IRS Advisory Council AI guidance posts gained
+// a "Keep reading" link to it and take 2026-12-26 from their own dateModified.
 /** The last edit to the home page's own copy (it also shows the newest posts). */
 const HOME_EDITED = GROWTH_BATCH_24;
 // Newest batch first: a page takes the date of the latest batch it is in.

@@ -92,6 +92,159 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "form-1099-nec-2000-threshold-2026-payments",
+    title: "For payments made in 2026, businesses file Form 1099-NEC only for contractors paid $2,000 or more.",
+    seoTitle: "1099-NEC threshold rises to $2,000 for 2026 payments",
+    description:
+      "For payments made in 2026, Form 1099-NEC is filed for contractors paid at least $2,000, up from $600. What small business owners should check in January.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    lead: "For payments made in 2026, you file Form 1099-NEC for a contractor only if you paid them at least $2,000 during the year, up from $600. So the forms due in January 2027 use the new number. This is not tax advice, confirm with your tax professional.",
+    glance: [
+      "For 2026 payments, the Form 1099-NEC line is $2,000 for nonemployee services and attorneys' fees.",
+      "Royalties ($10) and attorney gross proceeds ($600) keep their lower amounts, and backup withholding means a form at any amount.",
+      "Fewer forms, but you still need totals per vendor, each vendor's status and a W-9 on file.",
+    ],
+    sections: [
+      {
+        id: "what-changed",
+        title: "What changed",
+        paragraphs: [
+          "The IRS instructions (12/2026 revision) say to file Form 1099-NEC for each person in the course of your business to whom you paid at least $2,000 for services by someone who is not your employee, including parts and materials, or attorneys' fees of $2,000 or more.",
+          "According to CPA Practice Advisor, the One Big Beautiful Bill Act, law on July 4, 2025, raised the threshold from $600 to $2,000 for tax year 2026 (section 70433), with inflation adjustments from 2027. The same report says it returned the 1099-K threshold to $20,000 and 200 transactions.",
+          "Payments made in 2025 and earlier still used $600. The total paid to a contractor across the calendar year decides it, not a single invoice.",
+        ],
+      },
+      {
+        id: "who-gets-a-1099-nec",
+        title: "Who still gets a 1099-NEC, and who does not",
+        paragraphs: [
+          "Generally, payments to a corporation, including an LLC taxed as a C or S corporation, do not need a 1099-NEC. Attorneys and law firms are the exception: reportable even if they are corporations. Payments for merchandise, telephone, freight, storage and similar items are generally not reportable.",
+        ],
+      },
+      {
+        id: "amounts-that-did-not-change",
+        title: "The amounts that did not change, and backup withholding",
+        paragraphs: [
+          "Form 1099-MISC now lists $2,000 for rents, prizes and awards, other income, medical and health care payments and a few others. Royalties of at least $10 and gross proceeds paid to an attorney of at least $600 keep their lower amounts.",
+          "If you withheld federal income tax under the backup withholding rules, you must file regardless of the amount. You may use Form W-9 to get a recipient's TIN, and must backup withhold if it is not provided.",
+        ],
+      },
+      {
+        id: "what-to-check-before-january",
+        title: "What to check before January",
+        paragraphs: [
+          "The instructions give January 31 to furnish statements. January 31, 2027 is a Sunday, so under the usual weekend rule the practical due date is likely Monday, February 1, 2027. Confirm the date for your situation. Reporting sales of $5,000 or more of consumer products for resale on Form 1099-NEC? File by January 31.",
+          "Our post on the [Form W-9 transition period](/blog/irs-form-w-9-transition-period-electronic-signatures) covers getting a W-9 on file before 1099 season.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "A higher threshold means fewer forms, not less record keeping. You still need the total paid to each vendor, whether each is a person, a sole proprietor or a corporation, and a W-9 on file.",
+        "Worth doing this week: run a 2026 vendor payments report in your accounting software and sort by total paid. Flag anyone at $2,000 or more who is not a corporation. Check each has a W-9 and a TIN. Corporations are generally excluded, attorneys are not.",
+        "AI can help with the sorting and flagging, not much more. A person should confirm each vendor's status and amount before any form goes out. That is how we approach [AI accounting](/services/ai-accounting) for businesses across the [Los Angeles area](/locations).",
+      ],
+    },
+    forYou: [
+      "Small business owner: run a 2026 vendor payments report, flag non-corporate vendors at $2,000 or more, and check each has a W-9.",
+      "Bookkeeper or accounting firm: move client checklists to $2,000 for 2026 payments, keeping the royalty, attorney proceeds and backup withholding rules.",
+      "Freelancer or contractor: a client who paid you under $2,000 in 2026 may not send a 1099-NEC, so keep your own record.",
+    ],
+    source: {
+      publisher: "Internal Revenue Service",
+      title: "Instructions for Forms 1099-MISC and 1099-NEC (12/2026)",
+      note: "IRS instructions, 12/2026 revision, with background from CPA Practice Advisor (July 30, 2025) on the One Big Beautiful Bill Act. This is not tax advice, confirm with your tax professional.",
+      links: [
+        {
+          href: "https://www.irs.gov/instructions/i1099mec",
+          label: "Read the IRS instructions for Forms 1099-MISC and 1099-NEC",
+        },
+        {
+          href: "https://www.cpapracticeadvisor.com/2025/07/30/one-big-beautiful-bill-act-changes-1099-thresholds/165863/",
+          label: "Read the CPA Practice Advisor report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/blog/irs-form-w-9-transition-period-electronic-signatures",
+        label: "IRS Form W-9 transition period and e-signatures",
+        text: "A post: what Announcement 2026-20 changes for businesses that collect W-9s.",
+      },
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/use-cases/ai-year-end-bookkeeping-cleanup-checklist",
+        label: "AI year-end bookkeeping cleanup checklist",
+        text: "A use case: what to clean up in the books before the year closes.",
+      },
+      {
+        href: "/blog/byron-ai-1040-preparation-cpa-firms",
+        label: "AI tax preparation for CPA firms",
+        text: "A post: Byron opens AI preparation of complex 1040s to every firm.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the 1099-NEC threshold for 2026?",
+        answer:
+          "For payments made in 2026, the IRS instructions say to file Form 1099-NEC for each person to whom you paid at least $2,000 for services by someone who is not your employee, or attorneys' fees of $2,000 or more. Payments made in 2025 and earlier used $600. The total paid across the calendar year decides it, not a single invoice.",
+      },
+      {
+        question: "Do I send a 1099 to a corporation?",
+        answer:
+          "Generally no. The IRS instructions say payments to a corporation, including an LLC taxed as a C or S corporation, generally do not need a 1099-NEC. Payments to attorneys and law firms are reportable even if they are corporations.",
+      },
+      {
+        question: "Do payments I made in 2025 follow the new number?",
+        answer:
+          "No. Payments made in 2025 and earlier still used the $600 threshold. The $2,000 amount applies to payments made in 2026, reported on the forms due in early 2027.",
+      },
+      {
+        question: "What happens if I have no W-9?",
+        answer:
+          "The IRS instructions say you may use Form W-9 to get a recipient's TIN, and that you must backup withhold if the TIN is not provided. If you withheld under the backup withholding rules, you must file a form regardless of the amount. This is not tax advice, confirm with your tax professional.",
+      },
+    ],
+    cta: {
+      title: "Want your vendor payments sorted before 1099 season?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at your vendor records, where W-9s live today, and what a person should review. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/form-1099-nec-2000-threshold-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A row of glowing translucent form cards moving toward a lit ember doorway between two columns, its gate of light slightly lifted, on a dark background",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "what-changed",
+        image: {
+          src: "/images/blog/form-1099-nec-2000-threshold-bars.webp",
+          width: 1600,
+          height: 900,
+          alt: "A short teal bar beside a tall ember bar, with small paper cards passing under and larger cards stacking above, on a dark background",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "chatgpt-search-ranking-relevance-recency-intent",
     title: "OpenAI explains how ChatGPT search ranks web results: relevance, recency and intent.",
     seoTitle: "ChatGPT search ranking: relevance, recency and intent",
@@ -244,7 +397,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-26",
     lead: "Form W-9 is the form you collect from a vendor or contractor to get their taxpayer identification number, or TIN. On Tuesday, Dec. 8, 2026, the IRS announced two changes to how businesses can accept it. Here is what changed, what to check before January, and where [AI accounting](/services/ai-accounting) can help. This is not tax or legal advice.",
     glance: [
       "IRS Announcement 2026-20 applies to Forms W-9 submitted on or after Dec. 7, 2026.",
@@ -333,6 +486,11 @@ export const POSTS: Post[] = [
         href: "/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
         label: "Employees using unapproved AI tools",
         text: "A post: a vendor survey on personal AI tools at work, and how to keep bookkeeping data out of them.",
+      },
+      {
+        href: "/blog/form-1099-nec-2000-threshold-2026-payments",
+        label: "1099-NEC threshold rises to $2,000",
+        text: "A post: for payments made in 2026, Form 1099-NEC is filed for contractors paid $2,000 or more.",
       },
       {
         href: "/blog",
@@ -1923,7 +2081,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-26",
     lead: "The IRS Advisory Council, called IRSAC, says IRS AI guidance for tax preparers needs a rethink. In its annual report, released Wednesday, Nov. 18, 2026, it told the IRS to revisit and expand its AI guidance for tax practitioners, and to close a gap on AI vendors and data security. These are recommendations, not new rules. This is not legal advice.",
     glance: [
       "IRSAC recommended that the IRS revisit and expand its AI guidance, and extend it to all PTIN holders.",
@@ -2018,6 +2176,11 @@ export const POSTS: Post[] = [
         href: "/blog/irs-form-w-9-transition-period-electronic-signatures",
         label: "IRS Form W-9 transition period and e-signatures",
         text: "A post: what Announcement 2026-20 changes for businesses that collect W-9s.",
+      },
+      {
+        href: "/blog/form-1099-nec-2000-threshold-2026-payments",
+        label: "1099-NEC threshold rises to $2,000",
+        text: "A post: for payments made in 2026, Form 1099-NEC is filed for contractors paid $2,000 or more.",
       },
       {
         href: "/blog",
