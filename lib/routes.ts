@@ -267,6 +267,12 @@ const growthPages24 = new Set([
 // content/posts.ts, and /, /blog and the home page follow the newest post.
 // The W-9 transition period and IRS Advisory Council AI guidance posts gained
 // a "Keep reading" link to it and take 2026-12-26 from their own dateModified.
+// Batch 30 (2026-12-27) adds one post, PwC's Wes Bricker on an AI agent
+// register, and changes no service, use case or city page, so it has no set
+// here either. The new post takes its dates from content/posts.ts, and /,
+// /blog and the home page follow the newest post. The unapproved AI tools and
+// AI agents human approval posts gained a "Keep reading" link to it and take
+// 2026-12-27 from their own dateModified.
 /** The last edit to the home page's own copy (it also shows the newest posts). */
 const HOME_EDITED = GROWTH_BATCH_24;
 // Newest batch first: a page takes the date of the latest batch it is in.

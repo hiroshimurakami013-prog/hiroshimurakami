@@ -92,6 +92,154 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "ai-agent-register-pwc-bricker-digital-workforce-ledger",
+    title: "PwC's Wes Bricker says companies are onboarding AI agents nobody keeps a ledger for, and proposes an agent register.",
+    seoTitle: "AI agent register: PwC's Wes Bricker on a missing ledger",
+    description:
+      "PwC's Wes Bricker says AI agents arrive with no count, owner, approval limit or unit cost, and proposes an agent register. What it means for small firms.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-27",
+    dateModified: "2026-12-27",
+    lead: "In a speech excerpted in the Journal of Accountancy, PwC's Wes Bricker says organizations are onboarding AI agents almost no one keeps a ledger for, and proposes an agent register. This is not legal or financial advice.",
+    glance: [
+      "Bricker says most organizations have no count of their AI agents, no named owners, no approval limits and no unit cost.",
+      "He proposes a register of every agent that can act: owner, authority, cost and record of action.",
+      "The speech is about large organizations and standard setters, not a rule for small businesses.",
+    ],
+    sections: [
+      {
+        id: "the-gap",
+        title: "The gap: a workforce with no ledger",
+        paragraphs: [
+          "Wes Bricker, Global Vice Chair and Global Chief Risk and Regulatory Officer at PwC, spoke in November at the World Congress of Accountants in Seoul. His claim: organizations are onboarding a workforce almost none keep a ledger for.",
+          "He cites figures we have not verified: 79% of senior executives say AI agents are already being adopted in their companies, and 23% of organizations have scaled agents in at least one function. Gartner, he says, expects about 40% of enterprise applications to ship with task-specific agents by the end of 2026, up from under 5% a year earlier. Most will arrive inside software already owned, switched on by a vendor release note.",
+          "One example: a procurement agent releasing payment inside a tolerance nobody re-approved in 18 months. Most agents act under a human's credentials, so that person's limit applies, and segregation of duties can collapse into one account that prepares, reviews and posts.",
+        ],
+      },
+      {
+        id: "the-register",
+        title: "Four questions and a seven field register",
+        paragraphs: [
+          "His four questions: how many AI agents do you have, who is accountable for each, what is each allowed to approve, and what does each cost to run.",
+          "The register might have seven fields: identifier, accountable owner, authority, relationships, cost of use, lifecycle and record of action. He says this maps to what accountants already have, such as the delegation of authority matrix, chart of accounts and audit trail.",
+        ],
+      },
+      {
+        id: "three-layers",
+        title: "Three layers: record, reporting, assurance",
+        paragraphs: [
+          "The register is the record, the first of three layers. Reporting is what travels outward when dependence is material. Assurance is independent evidence that the record is complete and the controls work.",
+        ],
+      },
+      {
+        id: "what-he-asks",
+        title: "What he asks of CFOs, controllers and risk officers",
+        paragraphs: [
+          "CFOs: put agent run cost beside people cost, with a business case, unit cost and named owner per agent. Controllers: give agents their own identity, not a borrowed human credential, and re-run segregation of duties with agents as actors. Chief risk officers: put agents on the risk register and rehearse the shutdown, who can switch an agent off and how long it takes.",
+          "Assurance, he says, is an opinion on whether an organization knows what its agents are doing, not on whether a model is good.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the source.",
+        "A small business does not need a global standard, but the four questions scale down to a one page list in a shared document. For each AI tool that can act, not just chat: who owns it, what it may do without a person approving (send email, pay a bill, post to the books), its monthly cost and its last review. Give it its own login, not the owner's, where possible, and know how to switch it off.",
+        "See also our posts on [unapproved AI tools](/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data), the [SEC chief accountant on human oversight](/blog/sec-chief-accountant-ai-financial-reporting-human-oversight) and [AI agents and human approval](/blog/ai-agents-spending-money-trust-human-approval). It is how we approach [AI accounting](/services/ai-accounting) across the [Los Angeles area](/locations): AI prepares, a person approves.",
+      ],
+    },
+    forYou: [
+      "Small business owner: list each AI tool that can act, its owner, what it may do alone, its cost and a review date.",
+      "Bookkeeper or accounting firm: check which client tools post or pay under a person's login.",
+      "Founder or operations lead: when a vendor switches on an agent feature, add it to the list.",
+    ],
+    source: {
+      publisher: "Journal of Accountancy",
+      title: "A ledger for the digital workforce",
+      note: "Journal of Accountancy, December 2026 issue. A lightly edited excerpt of a speech by Wes Bricker of PwC at the World Congress of Accountants in Seoul in November. The figures are as cited in the speech. This is not legal or financial advice.",
+      links: [
+        {
+          href: "https://www.journalofaccountancy.com/issues/2026/dec/a-ledger-for-the-digital-workforce/",
+          label: "Read the Journal of Accountancy article",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
+        label: "Employees using unapproved AI tools",
+        text: "A post: how a small business can keep bookkeeping data out of personal AI tools.",
+      },
+      {
+        href: "/blog/ai-agents-spending-money-trust-human-approval",
+        label: "AI agents and human approval",
+        text: "A post: why people want a copilot, not an autopilot, for money decisions.",
+      },
+      {
+        href: "/blog/sec-chief-accountant-ai-financial-reporting-human-oversight",
+        label: "SEC chief accountant on AI and oversight",
+        text: "A post: human oversight of AI in financial reporting.",
+      },
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is an AI agent register?",
+        answer:
+          "In Wes Bricker's proposal, it is a register of every AI agent with authority to act, much like an employee record. He suggests fields such as an identifier, accountable owner, authority, relationships, cost of use, lifecycle and a record of action.",
+      },
+      {
+        question: "Why does an AI agent need an accountable owner?",
+        answer:
+          "Bricker notes that most agents act under a human's credentials, so the limit in force is that person's limit, and segregation of duties can collapse into one account that prepares, reviews and posts. A named owner and the agent's own identity make it clear who answers for what it does.",
+      },
+      {
+        question: "Does a small business need an AI agent register?",
+        answer:
+          "The speech is about large organizations and standard setters, not a rule for small businesses. In my opinion, a one page list is enough: each AI tool that can act, who owns it, what it may do without approval, its monthly cost, when it was last reviewed and how to switch it off.",
+      },
+      {
+        question: "What should an AI agent register include?",
+        answer:
+          "Bricker's seven fields are identifier, accountable owner, authority, relationships, cost of use, lifecycle and record of action. For a small business, in my opinion, the owner, what the tool may do alone, its cost and a review date cover most of it.",
+      },
+    ],
+    cta: {
+      title: "Want to know what your AI tools are allowed to do?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can list the AI tools that touch your books, who owns each, and where a person should approve. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-agent-register-digital-workforce-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A glowing translucent ledger book with small orbs tied to it by thin ember lines, on a dark background",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "the-register",
+        image: {
+          src: "/images/blog/ai-agent-register-digital-workforce-fields.webp",
+          width: 1600,
+          height: 900,
+          alt: "Seven small translucent cards in an arc, each linked by a line of light to one central node, on a dark background",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "form-1099-nec-2000-threshold-2026-payments",
     title: "For payments made in 2026, businesses file Form 1099-NEC only for contractors paid $2,000 or more.",
     seoTitle: "1099-NEC threshold rises to $2,000 for 2026 payments",
@@ -553,7 +701,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-27",
     lead: "Employees using unapproved AI tools at work is common, according to a survey reported by the Journal of Accountancy. If you run a small business, some of your bookkeeping and customer data may already be pasted into personal AI accounts. Here is what the survey found, and calm, practical steps to take. This is not legal advice.",
     glance: [
       "In a survey of 1,002 respondents by nexos.AI, an enterprise AI company, 59% reported using AI tools at work not approved by their employer in the last 12 months.",
@@ -633,6 +781,11 @@ export const POSTS: Post[] = [
         href: "/blog/irs-form-w-9-transition-period-electronic-signatures",
         label: "IRS Form W-9 transition period and e-signatures",
         text: "A post: what Announcement 2026-20 changes for businesses that collect W-9s.",
+      },
+      {
+        href: "/blog/ai-agent-register-pwc-bricker-digital-workforce-ledger",
+        label: "An AI agent register for your business",
+        text: "A post: PwC's Wes Bricker proposes a ledger of AI agents, with an owner, limits and cost for each.",
       },
       {
         href: "/blog",
@@ -2612,7 +2765,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-28",
-    dateModified: "2026-11-28",
+    dateModified: "2026-12-27",
     lead: "AI agents can now buy things and open accounts for people. But most people do not want them acting alone. Accounting Today reports that only 8% would let AI make high-value purchases. The lesson for AI agents, human approval and bookkeeping is simple: let AI prepare the work, and let a person approve it. Here is what the data says, and what it means for your [AI accounting](/services/ai-accounting) tools.",
     glance: [
       "Only 8% of consumers would be happy with AI making high-value purchases for them, and 19% would allow smaller ones.",
@@ -2696,6 +2849,11 @@ export const POSTS: Post[] = [
         href: "/blog/ai-costs-accounting-software-pricing",
         label: "AI costs and accounting software pricing",
         text: "A post: what vendors say and what to check at renewal.",
+      },
+      {
+        href: "/blog/ai-agent-register-pwc-bricker-digital-workforce-ledger",
+        label: "An AI agent register for your business",
+        text: "A post: PwC's Wes Bricker proposes a ledger of AI agents, with an owner, limits and cost for each.",
       },
       {
         href: "/blog",
