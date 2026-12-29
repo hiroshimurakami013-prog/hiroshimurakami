@@ -279,10 +279,26 @@ const growthPages24 = new Set([
 // and /, /blog and the home page follow the newest post. The AI agent register
 // and unapproved AI tools posts gained a "Keep reading" link to it and take
 // 2026-12-28 from their own dateModified.
+// Batch 32 (2026-12-29) adds one post, the Journal of Accountancy feature on
+// preventing AI agent failures (rules first, then a human checkpoint). The new
+// post takes its dates from content/posts.ts, and /, /blog and the home page
+// follow the newest post. The AI agent register and AI spending over budget
+// posts gained a "Keep reading" link to it and take 2026-12-29 from their own
+// dateModified. It also refreshes two use cases: the bank reconciliation
+// pillar (a lead that says rules place the predictable lines, AI proposes the
+// odd ones and a person approves, plus a "Read next" link to the new post)
+// and unanswered quote follow-ups (a lead that answers "AI quote follow up"
+// directly and one FAQ on how it works).
+const GROWTH_BATCH_32 = "2026-12-29";
+const growthPages32 = new Set([
+  "/use-cases/automated-bank-reconciliation",
+  "/use-cases/unanswered-quote-follow-ups",
+]);
 /** The last edit to the home page's own copy (it also shows the newest posts). */
 const HOME_EDITED = GROWTH_BATCH_24;
 // Newest batch first: a page takes the date of the latest batch it is in.
 const BATCHES: [Set<string>, string][] = [
+  [growthPages32, GROWTH_BATCH_32],
   [growthPages24, GROWTH_BATCH_24],
   [growthPages23, GROWTH_BATCH_23],
   [growthPages21, GROWTH_BATCH_21],

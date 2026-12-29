@@ -8,7 +8,7 @@ export const AI_FOLLOW_UPS_DETAILS: Record<string, UseCaseDetail> = {
     seoTitle: "AI Follow-Ups for Unanswered Quotes | Hiroshi Murakami",
     seoDescription:
       "Quotes that never get a reply are followed up on a schedule you set, in your tone, and every answer reaches the right person. An illustrative scenario.",
-    lead: "You visited the site, measured up, wrote a careful quote and sent it. Then silence. This scenario shows how AI follow-ups keep those quotes alive without anyone having to remember to chase.",
+    lead: "An AI quote follow up notices when a customer has gone quiet after a quote, sends a short, polite message in your tone on a schedule you set, and passes any reply to the right person. You approve the message templates and set the rules, such as how many follow-ups go out and how far apart, and the AI never changes prices or terms. This scenario shows how it keeps quotes alive without anyone having to remember to chase.",
     problem: [
       "Picture a landscaping firm, a kitchen fitter, a commercial cleaner or a signage company. Quotes take real effort: a site visit, measurements, pricing materials and writing it up. Once sent, many of them get no reply at all.",
       "Often the customer is still interested. They got busy, wanted to compare, had a question they never asked or simply forgot. A polite nudge at the right moment would bring many of them back. But the owner is out on jobs, the office is busy, and following up feels pushy, so it rarely happens consistently. Quotes sit in the sent folder until they are too old to matter.",
@@ -56,6 +56,13 @@ export const AI_FOLLOW_UPS_DETAILS: Record<string, UseCaseDetail> = {
       "You approve the message templates before anything is sent and can pause follow-ups for any customer. The AI never changes prices or terms. Questions, negotiations and complaints always go to a person.",
     privacy:
       "Customer details stay in your own tools. Messages are sent from your business address, only to customers who requested a quote, with an easy way to opt out. Nothing is used to train public AI models.",
+    faqs: [
+      {
+        question: "How does AI quote follow up work?",
+        answer:
+          "When a quote is sent from your quoting tool, accounting software or email, it goes on a follow-up list. If the customer does not reply, the AI sends short follow-ups in your tone on the schedule you chose, from templates you approved. It stops as soon as the customer replies, accepts or declines, and questions, negotiations and complaints always go to a person.",
+      },
+    ],
   },
 
   "overdue-invoice-reminders": {

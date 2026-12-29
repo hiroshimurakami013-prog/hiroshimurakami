@@ -92,6 +92,155 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "prevent-ai-agent-failures-rules-first-human-checkpoint",
+    title: "AI agents in finance fail more often from weak design and controls than from flawed technology, a Journal of Accountancy feature says.",
+    seoTitle: "Why AI agents fail: rules first, then a human checkpoint",
+    description:
+      "A Journal of Accountancy feature says AI agents fail from weak design and controls, not the technology. Rules first, a human checkpoint, and what it means.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-29",
+    dateModified: "2026-12-29",
+    lead: "AI agents in finance are more likely to fail because design, controls and governance lack rigor than because the technology is flawed, according to a feature in the December 2026 Journal of Accountancy. This is not legal or financial advice.",
+    glance: [
+      "The author says agentic AI fails mostly from weak design, controls and governance, not flawed technology.",
+      "Use rules for steps with clear criteria, and AI only where judgment is needed.",
+      "Any step with financial statement impact needs a mandatory human approval gate.",
+    ],
+    sections: [
+      {
+        id: "why-errors-hide",
+        title: "Why AI agent errors are hard to see",
+        paragraphs: [
+          "The author, who says they have designed and built AI agents for large U.S. financial services organizations, warns that outputs can look complete and correct yet hide errors rooted in bad data, flawed logic, a misconfigured prompt or a hallucination, which can go undetected until an audit or regulatory review.",
+          "The example: an agent that finds and fixes accounts in a chart of accounts that were never connected to the reporting structure. If it misclassifies accounts, errors can flow silently through several reporting cycles before surfacing in a regulatory filing or audit.",
+        ],
+      },
+      {
+        id: "rules-or-ai",
+        title: "Deciding rules or AI, one step at a time",
+        paragraphs: [
+          "Map the current process in full, then ask of each step whether the outcome is rules-based. If someone with the right knowledge would reach the same conclusion from the same inputs every time, and the criteria can be written as clear rules, rules-based automation is usually the better choice: more reliable, easier to audit and more transparent.",
+          "Where a step needs interpretation, judgment or applying guidance to new situations, AI can add value. A third category is pattern-based matching, where a model learns from past examples. The author calls this the step-level AI integration logic (SAIL) framework.",
+        ],
+      },
+      {
+        id: "staged-reconciliation",
+        title: "The staged reconciliation example",
+        paragraphs: [
+          "The article walks through a reconciliation across a bank platform, a subledger and the general ledger. The early stages, comparing aggregate balances, finding the periods driving variances and matching records, use rules.",
+          "Then comes a mandatory human checkpoint: a qualified reviewer evaluates the exceptions and explicitly approves moving on, and the agent cannot advance without it. Only then does AI analyze transaction-level data to explain each variance, with a root cause summary, evidence and a confidence indicator meant for triage, not decisions. After sign-off, the output is archived as an auditable record.",
+        ],
+      },
+      {
+        id: "after-launch",
+        title: "Keeping agents current after launch",
+        paragraphs: [
+          "Guidance changes, and an agent that is not kept current can give wrong results. The author suggests a central registry of deployed agents (prompts, retrieval content, guidance and model versions, last-updated dates), version control, automatic run logs and human review before any change is acted on.",
+          "Accountability stays with the finance professionals who approve the agent's use. The article is written for large, regulated organizations and says nothing directly about small businesses.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the source.",
+        "A small business can use this without any framework. Before using AI for bank matching, list the steps. Matching an amount and a date is a rule, so let a rule do it. Save AI for the odd items that need reading and judgment, as our [comparison of AI, rules and manual reconciliation](/use-cases/ai-vs-rules-vs-manual-bank-reconciliation) explains.",
+        "Put one person's sign-off between the AI's suggestions and anything posted to the books, as in our post on [AI agents and human approval](/blog/ai-agents-spending-money-trust-human-approval). Note which tool and settings produced which entries, a small [AI agent register](/blog/ai-agent-register-pwc-bricker-digital-workforce-ledger), and count review time in [what the tool costs](/blog/ai-spending-over-budget-capgemini-ai-yield-small-business).",
+        "It is how we approach [AI bank reconciliation](/use-cases/automated-bank-reconciliation) and [AI accounting](/services/ai-accounting) across the [Los Angeles area](/locations): rules first, AI for the rest, a person approves.",
+      ],
+    },
+    forYou: [
+      "Small business owner: list which matching steps are simple rules, and who signs off.",
+      "Bookkeeper or accounting firm: put a review step between AI suggestions and client books.",
+      "Founder or operations lead: when a tool or its settings change, note the date and what changed.",
+    ],
+    source: {
+      publisher: "Journal of Accountancy",
+      title: "What CPAs can do to prevent AI agents from failing",
+      note: "Journal of Accountancy, December 2026 issue. A feature by an author who says they have designed and built AI agents for large U.S. financial services organizations, written for finance professionals in large, regulated organizations. This is not legal or financial advice.",
+      links: [
+        {
+          href: "https://www.journalofaccountancy.com/issues/2026/dec/what-cpas-can-do-to-prevent-ai-agents-from-failing/",
+          label: "Read the Journal of Accountancy article",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/use-cases/automated-bank-reconciliation",
+        label: "AI bank reconciliation: how it works",
+        text: "A use case: rules and AI propose matches, a person reviews the exceptions and signs off.",
+      },
+      {
+        href: "/use-cases/ai-vs-rules-vs-manual-bank-reconciliation",
+        label: "AI vs rules vs manual reconciliation",
+        text: "A fair comparison, including when not to use AI.",
+      },
+      {
+        href: "/blog/ai-agent-register-pwc-bricker-digital-workforce-ledger",
+        label: "An AI agent register for your business",
+        text: "A post: PwC's Wes Bricker proposes a ledger of AI agents, with an owner, limits and cost for each.",
+      },
+      {
+        href: "/blog/ai-agents-spending-money-trust-human-approval",
+        label: "AI agents and human approval",
+        text: "A post: why people want a copilot, not an autopilot, for money decisions.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Should AI or rules do bank reconciliation?",
+        answer:
+          "Usually both. The Journal of Accountancy feature suggests rules for steps that can be written as clear criteria, such as matching records, and AI only where interpretation is needed, such as explaining why a variance exists. A qualified person approves the exceptions before the AI analysis starts.",
+      },
+      {
+        question: "What is a human checkpoint in an AI workflow?",
+        answer:
+          "In the article's example, it is a mandatory step where a qualified reviewer evaluates the exceptions and explicitly approves moving on. The agent cannot advance without that approval.",
+      },
+      {
+        question: "Why do AI agents fail?",
+        answer:
+          "According to the article, mostly because design decisions, controls and governance are not developed with enough rigor, not because the technology is flawed. The errors can look correct and go unnoticed until an audit or regulatory review.",
+      },
+      {
+        question: "Does this apply to small businesses?",
+        answer:
+          "The article is written for large, regulated organizations and says nothing directly about small businesses. In my opinion the core idea scales down: rules for the simple matches, AI for the odd items, and one person's sign-off before anything is posted. This is not legal or financial advice.",
+      },
+    ],
+    cta: {
+      title: "Want a reconciliation setup that puts rules first?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can list the steps in your bank matching, which ones a rule can handle, and where a person should approve. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-agents-fail-rules-first-human-checkpoint-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A glowing translucent archway standing across a path of small coloured cubes that leads toward a bright orb, on a dark background",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "staged-reconciliation",
+        image: {
+          src: "/images/blog/ai-agents-fail-rules-first-human-checkpoint-stages.webp",
+          width: 1600,
+          height: 900,
+          alt: "Three translucent platforms rising like steps, rows of small cubes on the first two and a glowing arc between the second and third, on a dark background",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "ai-spending-over-budget-capgemini-ai-yield-small-business",
     title: "Most large companies spent more on AI than planned, and many do not track the full cost, a Capgemini survey finds.",
     seoTitle: "AI spending over budget: Capgemini survey on AI Yield",
@@ -100,7 +249,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    dateModified: "2026-12-29",
     lead: "Most large companies spent more on AI than they expected last year, and many do not track what it really costs, according to Capgemini's annual survey reported by the Journal of Accountancy. This is not legal or financial advice.",
     glance: [
       "About three in five executives said AI spending was significantly higher than expected in the past year.",
@@ -188,6 +337,11 @@ export const POSTS: Post[] = [
         text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
       },
       {
+        href: "/blog/prevent-ai-agent-failures-rules-first-human-checkpoint",
+        label: "Why AI agents fail: rules first, then a checkpoint",
+        text: "A post: a Journal of Accountancy feature on rules where they work, AI where they fall short, and a person who approves.",
+      },
+      {
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
@@ -248,7 +402,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-27",
-    dateModified: "2026-12-28",
+    dateModified: "2026-12-29",
     lead: "In a speech excerpted in the Journal of Accountancy, PwC's Wes Bricker says organizations are onboarding AI agents almost no one keeps a ledger for, and proposes an agent register. This is not legal or financial advice.",
     glance: [
       "Bricker says most organizations have no count of their AI agents, no named owners, no approval limits and no unit cost.",
@@ -339,6 +493,11 @@ export const POSTS: Post[] = [
         href: "/blog/ai-spending-over-budget-capgemini-ai-yield-small-business",
         label: "AI spending over budget and AI Yield",
         text: "A post: a Capgemini survey finds most large companies overspent on AI and many miss the full cost.",
+      },
+      {
+        href: "/blog/prevent-ai-agent-failures-rules-first-human-checkpoint",
+        label: "Why AI agents fail: rules first, then a checkpoint",
+        text: "A post: a Journal of Accountancy feature on rules where they work, AI where they fall short, and a person who approves.",
       },
       {
         href: "/blog",

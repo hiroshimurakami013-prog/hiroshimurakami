@@ -65,7 +65,7 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
     seoTitle: "AI Bank Reconciliation: How It Works | Hiroshi Murakami",
     seoDescription:
       "How AI in bank reconciliation works: it matches bank and card lines to invoices, receipts and payouts, flags exceptions, and a person signs off.",
-    lead: "AI bank reconciliation uses AI to match each bank and card line to the invoice, bill, receipt or payout it belongs to. In practice, AI in bank reconciliation does three jobs: it proposes each match with a short reason, it splits bundled payouts into the payments and fees inside them, and it lists the lines it cannot place for a person. It does not move money or decide unclear lines, and a person you name reviews the exceptions and signs off the reconciliation.",
+    lead: "AI bank reconciliation matches each bank and card line to the invoice, bill, receipt or payout it belongs to: simple rules place the predictable lines, AI proposes a match with a short reason for the odd ones, and a person you name approves. In practice, AI in bank reconciliation also splits bundled payouts into the payments and fees inside them and lists the lines it cannot place for that person. It does not move money or decide unclear lines, and the person who reviews the exceptions signs off the reconciliation.",
     guides: {
       heading: "Which reconciliation guide should you read?",
       items: [
@@ -222,6 +222,11 @@ export const AI_ACCOUNTING_DETAILS: Record<string, UseCaseDetail> = {
         href: "/blog/ai-agents-spending-money-trust-human-approval",
         label: "Why people want an AI copilot for their books",
         text: "From the blog: what a survey on AI agents and human approval means for who signs off your reconciliation.",
+      },
+      {
+        href: "/blog/prevent-ai-agent-failures-rules-first-human-checkpoint",
+        label: "Why AI agents fail: rules first, then a human checkpoint",
+        text: "From the blog: a Journal of Accountancy feature on a staged reconciliation where rules come first and a person approves before AI explains the variances.",
       },
     ],
     contactBlock: true,
