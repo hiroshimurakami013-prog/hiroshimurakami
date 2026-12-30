@@ -235,60 +235,72 @@ const growthPages24 = new Set([
   "/locations/los-angeles",
   "/locations/burbank",
 ]);
+// Date rule (CLAUDE.md): a page's date changes only when its visible content
+// really changed. A post that only gained a "Keep reading" link keeps the
+// dateModified of its last real content change. Batches 25 to 32 first bumped
+// the dates of such link-only posts; those bumps were reverted on 2026-12-30,
+// and the notes below say what each batch really changed.
 // Batch 25 (2026-12-22) adds one post, QuickBooks in Claude, and changes no
 // service, use case or city page, so it has no set here. The new post takes
 // its dates from content/posts.ts, and /, /blog and the home page follow the
 // newest post. The ChatGPT for Accounting and AI recommends QuickBooks posts
-// gained a "Keep reading" link to it and take 2026-12-22 from their own
-// dateModified.
+// gained a "Keep reading" link to it and keep their dates.
 // Batch 26 (2026-12-23) adds one post, the PCAOB staff guidance for auditors
 // on AI in financial reporting, and changes no service, use case or city
 // page, so it has no set here either. The new post takes its dates from
 // content/posts.ts, and /, /blog and the home page follow the newest post.
 // The SEC financial reporting and BDO AI estimates posts gained a "Keep
-// reading" link to it and take 2026-12-23 from their own dateModified.
+// reading" link to it and keep their dates.
 // Batch 27 (2026-12-24) adds two posts, the IRS Form W-9 transition period
 // and electronic signatures, and employees using unapproved AI tools, and
 // changes no service, use case or city page, so it has no set here either.
 // The new posts take their dates from content/posts.ts, and /, /blog and the
 // home page follow the newest post. The IRS Advisory Council AI guidance and
 // accounting firms AI policy posts gained "Keep reading" links to them and
-// take 2026-12-24 from their own dateModified.
+// keep their dates.
 // Batch 28 (2026-12-25) adds one post, how ChatGPT search ranks web results
 // (relevance, recency and intent), and changes no service, use case or city
 // page, so it has no set here either. The new post takes its dates from
 // content/posts.ts, and /, /blog and the home page follow the newest post.
 // The AI recommends QuickBooks and ChatGPT for Accounting posts gained a
-// "Keep reading" link to it, and the W-9 and unapproved AI tools posts got
-// new hero images; all four take 2026-12-25 from their own dateModified.
+// "Keep reading" link to it and keep their dates. The W-9 and unapproved AI
+// tools posts got new hero images with no change to their copy, and keep
+// their 2026-12-24 date.
 // Batch 29 (2026-12-26) adds one post, the Form 1099-NEC threshold of $2,000
 // for payments made in 2026, and changes no service, use case or city page,
 // so it has no set here either. The new post takes its dates from
 // content/posts.ts, and /, /blog and the home page follow the newest post.
 // The W-9 transition period and IRS Advisory Council AI guidance posts gained
-// a "Keep reading" link to it and take 2026-12-26 from their own dateModified.
+// a "Keep reading" link to it and keep their dates.
 // Batch 30 (2026-12-27) adds one post, PwC's Wes Bricker on an AI agent
 // register, and changes no service, use case or city page, so it has no set
 // here either. The new post takes its dates from content/posts.ts, and /,
 // /blog and the home page follow the newest post. The unapproved AI tools and
-// AI agents human approval posts gained a "Keep reading" link to it and take
-// 2026-12-27 from their own dateModified.
+// AI agents human approval posts gained a "Keep reading" link to it and keep
+// their dates.
 // Batch 31 (2026-12-28) adds one post, Capgemini's survey on AI spending over
 // budget and AI Yield, and changes no service, use case or city page, so it
 // has no set here either. The new post takes its dates from content/posts.ts,
 // and /, /blog and the home page follow the newest post. The AI agent register
-// and unapproved AI tools posts gained a "Keep reading" link to it and take
-// 2026-12-28 from their own dateModified.
+// and unapproved AI tools posts gained a "Keep reading" link to it and keep
+// their dates.
 // Batch 32 (2026-12-29) adds one post, the Journal of Accountancy feature on
 // preventing AI agent failures (rules first, then a human checkpoint). The new
 // post takes its dates from content/posts.ts, and /, /blog and the home page
 // follow the newest post. The AI agent register and AI spending over budget
-// posts gained a "Keep reading" link to it and take 2026-12-29 from their own
-// dateModified. It also refreshes two use cases: the bank reconciliation
-// pillar (a lead that says rules place the predictable lines, AI proposes the
-// odd ones and a person approves, plus a "Read next" link to the new post)
-// and unanswered quote follow-ups (a lead that answers "AI quote follow up"
-// directly and one FAQ on how it works).
+// posts gained a "Keep reading" link to it and keep their dates. It also
+// refreshes two use cases, whose copy really changed, so both take
+// 2026-12-29: the bank reconciliation pillar (a lead that says rules place
+// the predictable lines, AI proposes the odd ones and a person approves, plus
+// a "Read next" link to the new post) and unanswered quote follow-ups (a lead
+// that answers "AI quote follow up" directly and one FAQ on how it works).
+// Batch 33 (2026-12-30) adds one post, a Journal of Accountancy Tech Q&A on
+// four AI assistant settings (custom instructions, memory, connectors and
+// single sign-on), and changes no service, use case or city page, so it has
+// no set here. The new post takes its dates from content/posts.ts, and /,
+// /blog and the home page follow the newest post. The unapproved AI tools and
+// AI agent failures posts gained a "Keep reading" link to it and keep their
+// dates.
 const GROWTH_BATCH_32 = "2026-12-29";
 const growthPages32 = new Set([
   "/use-cases/automated-bank-reconciliation",

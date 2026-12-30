@@ -92,6 +92,156 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "ai-assistant-settings-custom-instructions-memory-connectors-sso",
+    title: "Custom instructions, memory, connectors and single sign-on are the AI settings to know, a Journal of Accountancy Q&A says.",
+    seoTitle: "Four AI settings to check in Claude, ChatGPT and Copilot",
+    description:
+      "A Journal of Accountancy Q&A explains four settings in Claude, ChatGPT and Copilot: custom instructions, memory, connectors and single sign-on.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-30",
+    dateModified: "2026-12-30",
+    lead: "Check four settings in Claude, ChatGPT or Copilot: custom instructions, memory, connectors and, at organization level, single sign-on, according to a Tech Q&A in the December 2026 Journal of Accountancy. This is not legal or financial advice.",
+    glance: [
+      "Custom instructions give the AI a baseline: who you are, how to answer, its role and your defaults.",
+      "Review what memory has stored, and check what each connector can read or write.",
+      "Single sign-on is set at organization level and is best set up by an IT professional.",
+    ],
+    sections: [
+      {
+        id: "custom-instructions",
+        title: "Custom instructions: the baseline",
+        paragraphs: [
+          "The Q&A answers a reader asking which settings make generative AI software work better. The author, Wesley Hartman, founder of Automata Practice Development, mainly uses Claude, also holds ChatGPT and Microsoft Copilot licenses, and shows where each setting lives. Users control most; one is organization level.",
+          "Custom instructions are the baseline the AI works from. In Claude they are \"Instructions for Claude\" under Settings, General; in ChatGPT, \"Custom Instructions\" under Personalization; in Copilot, Chat Settings, Personalization, \"Edit Instructions\".",
+          "His example has four parts: biography (who you are and what you do), responding (for example short and direct), role (guiding, redirecting, sanity checking or executing, by task) and defaults, such as pros, cons and a recommendation when giving options, and clarifying questions instead of guessing.",
+        ],
+      },
+      {
+        id: "memory",
+        title: "Memory: skim it, then correct it",
+        paragraphs: [
+          "Claude summarizes what it learns from your interactions into memory, such as your business, staff and projects. The author suggests skimming it for what to add or remove, asking the AI to update it, then checking again. Claude: Settings, Capabilities, View and manage memory. ChatGPT: Personalize, Memory Summary. Copilot: Chat Settings, Personalize.",
+        ],
+      },
+      {
+        id: "connectors",
+        title: "Connectors: what the AI can read and write",
+        paragraphs: [
+          "Connectors link the AI to tools such as Outlook, Teams, SharePoint, Gmail, Drive and CRMs, so it can request and enter data there. What it can do depends on the app publisher: the Microsoft connector only searches, while a CRM like Pipedrive can create contacts.",
+          "The author installs connectors only from trusted vendors and checks that the vendor's own website publishes the connector. ChatGPT calls them apps (Plugins directory); Copilot calls them Sources (Chat Settings, Sources).",
+        ],
+      },
+      {
+        id: "single-sign-on",
+        title: "Single sign-on: the organization-level setting",
+        paragraphs: [
+          "Single sign-on (SSO) ties staff logins to their Microsoft credentials: convenient, and more importantly governance, because you control access to your organization's AI accounts. Setup (domain verification, identity provider configuration in Claude, Microsoft Entra, Google Workspace and others) is best left to an IT professional. ChatGPT: Settings, Identity and Access. Copilot, a Microsoft product, has it built in.",
+          "The author's closing view: these are baselines practitioners should know and use in every generative AI implementation.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the source.",
+        "The settings that matter most for a small business are the ones that carry your books' data. Before asking bookkeeping questions, check what memory holds about clients and vendors.",
+        "Add a connector only when you know who can use it and what it can write, and keep an approval step as in [QuickBooks in Claude](/blog/quickbooks-in-claude-ledger-access-approval) and a person signing off, as in [rules first, then a human checkpoint](/blog/prevent-ai-agent-failures-rules-first-human-checkpoint).",
+        "Do not paste bank or payroll data into a personal account the business does not control. One business login per tool beats five personal ones, and closes the gap behind [unapproved AI tools](/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data). Keep a one line note of which tool connects to what, a small [AI agent register](/blog/ai-agent-register-pwc-bricker-digital-workforce-ledger).",
+        "It is how we approach [AI accounting](/services/ai-accounting) across the [Los Angeles area](/locations): business accounts, known connections, a person approves.",
+      ],
+    },
+    forYou: [
+      "Small business owner: check each AI tool's memory for client or vendor details that do not belong there.",
+      "Bookkeeper or accounting firm: write custom instructions for client work; keep bank and payroll data in business accounts.",
+      "Founder or operations lead: list which tool is connected to what, and ask IT whether single sign-on fits.",
+    ],
+    source: {
+      publisher: "Journal of Accountancy",
+      title: "Settings to optimize Claude, ChatGPT, and Copilot AI",
+      note: "Journal of Accountancy, December 2026 issue. A Tech Q&A by Wesley Hartman, founder of Automata Practice Development. We have not tested these products for this post. This is not legal or financial advice.",
+      links: [
+        {
+          href: "https://www.journalofaccountancy.com/issues/2026/dec/settings-to-optimize-claude-chatgpt-and-copilot-ai/",
+          label: "Read the Journal of Accountancy Q&A",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
+        label: "Employees using unapproved AI tools",
+        text: "A post: how a small business can keep bookkeeping data out of personal AI tools.",
+      },
+      {
+        href: "/blog/ai-agent-register-pwc-bricker-digital-workforce-ledger",
+        label: "An AI agent register for your business",
+        text: "A post: PwC's Wes Bricker proposes a ledger of AI agents, with an owner, limits and cost for each.",
+      },
+      {
+        href: "/blog/quickbooks-in-claude-ledger-access-approval",
+        label: "QuickBooks in Claude",
+        text: "A post: ledger read and write access, with the owner approving changes before they are saved.",
+      },
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Which settings should I check in an AI tool?",
+        answer:
+          "Start with custom instructions, memory and connectors, which each user controls, and single sign-on, which is set for the whole organization. The Journal of Accountancy Q&A shows where each lives in Claude, ChatGPT and Copilot.",
+      },
+      {
+        question: "What is a connector?",
+        answer:
+          "A link between the AI and an outside tool such as Outlook, Gmail, Drive or a CRM, so it can request data from that app and enter data into it. What it can do depends on what the app publisher allows. ChatGPT calls them apps and Copilot calls them Sources.",
+      },
+      {
+        question: "Why does AI memory matter for bookkeeping?",
+        answer:
+          "Memory summarizes what the AI has learned from your chats, such as your business, staff and projects, and it shapes later answers. In my opinion, check what it holds about clients and vendors before asking bookkeeping questions. This is not legal or financial advice.",
+      },
+      {
+        question: "Does a small business need single sign-on?",
+        answer:
+          "The Q&A presents it as governance: it ties staff logins to their Microsoft credentials so you control access to AI accounts. Setup involves domain verification and identity provider configuration, best handled by an IT professional. In my opinion, at minimum use one business login per tool.",
+      },
+    ],
+    cta: {
+      title: "Want your AI tools set up around your books?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can go through your AI tools' memory, connectors and logins, and decide what each one should be allowed to touch. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-assistant-settings-custom-instructions-memory-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A dark control panel with three glowing sliders and a large button, beside a row of coloured cubes with one cube lifted above the rest, under an aurora",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "connectors",
+        image: {
+          src: "/images/blog/ai-assistant-settings-custom-instructions-memory-access.webp",
+          width: 1600,
+          height: 900,
+          alt: "A glowing doorway of light with a ring key at its centre, linked by thin lines to three small orbs, on a dark shore under an aurora",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "prevent-ai-agent-failures-rules-first-human-checkpoint",
     title: "AI agents in finance fail more often from weak design and controls than from flawed technology, a Journal of Accountancy feature says.",
     seoTitle: "Why AI agents fail: rules first, then a human checkpoint",
@@ -189,6 +339,11 @@ export const POSTS: Post[] = [
         text: "A post: why people want a copilot, not an autopilot, for money decisions.",
       },
       {
+        href: "/blog/ai-assistant-settings-custom-instructions-memory-connectors-sso",
+        label: "Four AI assistant settings to check",
+        text: "A post: custom instructions, memory, connectors and single sign-on in Claude, ChatGPT and Copilot.",
+      },
+      {
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
@@ -249,7 +404,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-28",
-    dateModified: "2026-12-29",
+    dateModified: "2026-12-28",
     lead: "Most large companies spent more on AI than they expected last year, and many do not track what it really costs, according to Capgemini's annual survey reported by the Journal of Accountancy. This is not legal or financial advice.",
     glance: [
       "About three in five executives said AI spending was significantly higher than expected in the past year.",
@@ -402,7 +557,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-27",
-    dateModified: "2026-12-29",
+    dateModified: "2026-12-27",
     lead: "In a speech excerpted in the Journal of Accountancy, PwC's Wes Bricker says organizations are onboarding AI agents almost no one keeps a ledger for, and proposes an agent register. This is not legal or financial advice.",
     glance: [
       "Bricker says most organizations have no count of their AI agents, no named owners, no approval limits and no unit cost.",
@@ -857,7 +1012,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-24",
     lead: "Form W-9 is the form you collect from a vendor or contractor to get their taxpayer identification number, or TIN. On Tuesday, Dec. 8, 2026, the IRS announced two changes to how businesses can accept it. Here is what changed, what to check before January, and where [AI accounting](/services/ai-accounting) can help. This is not tax or legal advice.",
     glance: [
       "IRS Announcement 2026-20 applies to Forms W-9 submitted on or after Dec. 7, 2026.",
@@ -1013,7 +1168,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-28",
+    dateModified: "2026-12-24",
     lead: "Employees using unapproved AI tools at work is common, according to a survey reported by the Journal of Accountancy. If you run a small business, some of your bookkeeping and customer data may already be pasted into personal AI accounts. Here is what the survey found, and calm, practical steps to take. This is not legal advice.",
     glance: [
       "In a survey of 1,002 respondents by nexos.AI, an enterprise AI company, 59% reported using AI tools at work not approved by their employer in the last 12 months.",
@@ -1103,6 +1258,11 @@ export const POSTS: Post[] = [
         href: "/blog/ai-spending-over-budget-capgemini-ai-yield-small-business",
         label: "AI spending over budget and AI Yield",
         text: "A post: a Capgemini survey finds most large companies overspent on AI and many miss the full cost.",
+      },
+      {
+        href: "/blog/ai-assistant-settings-custom-instructions-memory-connectors-sso",
+        label: "Four AI assistant settings to check",
+        text: "A post: custom instructions, memory, connectors and single sign-on in Claude, ChatGPT and Copilot.",
       },
       {
         href: "/blog",
@@ -1949,7 +2109,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-06",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-17",
     lead: "AI in financial reporting just got a clear message from a regulator. On Dec. 3, 2026, the SEC's Chief Accountant, Kurt Hohl, said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers.",
     glance: [
       "SEC Chief Accountant Kurt Hohl says companies must keep human oversight of financial reporting as AI moves closer to the financial statements.",
@@ -2241,7 +2401,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-04",
     lead: "An AI financial estimates audit is now normal. BDO's 2026 Audit Innovation Survey found that 99% of surveyed finance leaders use AI to inform at least one financial estimate their external auditor reviews. Only 49% can fully document and explain all of it. The firms are large, but every business may hear the question: how did you get this number?",
     glance: [
       "99% of surveyed finance leaders use AI to generate or inform at least one estimate their auditor reviews.",
@@ -2551,7 +2711,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-12",
     lead: "The IRS Advisory Council, called IRSAC, says IRS AI guidance for tax preparers needs a rethink. In its annual report, released Wednesday, Nov. 18, 2026, it told the IRS to revisit and expand its AI guidance for tax practitioners, and to close a gap on AI vendors and data security. These are recommendations, not new rules. This is not legal advice.",
     glance: [
       "IRSAC recommended that the IRS revisit and expand its AI guidance, and extend it to all PTIN holders.",
@@ -3082,7 +3242,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-28",
-    dateModified: "2026-12-27",
+    dateModified: "2026-11-28",
     lead: "AI agents can now buy things and open accounts for people. But most people do not want them acting alone. Accounting Today reports that only 8% would let AI make high-value purchases. The lesson for AI agents, human approval and bookkeeping is simple: let AI prepare the work, and let a person approve it. Here is what the data says, and what it means for your [AI accounting](/services/ai-accounting) tools.",
     glance: [
       "Only 8% of consumers would be happy with AI making high-value purchases for them, and 19% would allow smaller ones.",
@@ -4049,7 +4209,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-21",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-01",
     lead: "Which accounting software does AI recommend? If you ask ChatGPT or Google AI, the answer is often QuickBooks. A study reported by Accounting Today on 19 November 2026 puts numbers on it. Here is what it found, and how to use the answer.",
     glance: [
       "QuickBooks was named in 75.7% of AI answers to questions that did not name a brand, and it came first 48.1% of the time.",
@@ -4210,7 +4370,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-20",
-    dateModified: "2026-12-25",
+    dateModified: "2026-11-30",
     lead: "OpenAI launched ChatGPT for Accounting on 18 November 2026. It is a free Accounting plugin, plus partner plugins for QuickBooks, Xero, NetSuite and more. It prepares drafts, and a person approves every change. Here is what it does, and what to do with it.",
     glance: [
       "ChatGPT for Accounting combines a free Accounting plugin from OpenAI with partner plugins for QuickBooks Online, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet and Campfire.",
@@ -4546,7 +4706,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-18",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-10",
     lead: "A new Rightworks survey says 71% of accounting and tax firms now use or test AI, up from 40% in 2024. But 63% of the firms using AI have no formal AI policy. If your accountant uses AI on your [books](/services/ai-accounting), here is what the survey found, what to ask, and why an AI policy for accounting firms should fit on one page.",
     glance: [
       "Rightworks says 71% of accounting and tax firms use or test AI, up from 40% in 2024.",

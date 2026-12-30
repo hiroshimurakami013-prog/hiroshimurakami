@@ -32,6 +32,7 @@ Copy lives in typed modules under `content/`, rendered by shared templates. Edit
 - `content/images.ts`: scene image paths, sizes and alt text.
 - `content/case-studies.ts`: client case studies (`CaseStudy`), rendered by `app/case-studies/[slug]/page.tsx`. Only `published: true` entries reach `lib/routes.ts`, the sitemap and links; drafts are 404 in production builds and noindex in dev. `assertPublishable()` fails the build if a published entry has placeholder text, no real before and after number, no source or an unapproved quote. See README "Case studies".
 - `lib/routes.ts`: every public page and its last content date (feeds the sitemap and the checker). Add new pages here.
+- Only change a page's date (dateModified, lastmod) when its visible content really changed. Adding a keep-reading link does not count.
 - `lib/site.ts`: `SITE_URL`, `INDEXABLE`, contact links, `pageMetadata()`. `lib/schema.ts`: JSON-LD builders (no address, rating or review markup).
 
 ## Design direction (owner feedback, still binding)

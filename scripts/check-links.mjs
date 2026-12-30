@@ -38,7 +38,8 @@
 //   (counted without the [anchor text](/path) link markup); at least three
 //   inline internal links in its body, one of them to another post, each
 //   target linked once and no markup left unparsed; it is linked from at
-//   least two other pages; every
+//   least two other pages; its dateModified is not before datePublished and
+//   neither is after today; every
 //   post has a hero and an inline image, 1600 by 900 WebP files under
 //   public/images/blog with clean alt text, the inline one after a real section
 // - every <img> has alt, width and height and an existing file; pages with
@@ -560,6 +561,21 @@ for (const p of POSTS) {
   const path = `/blog/${p.slug}`;
   const from = linkedFrom.get(path)?.size ?? 0;
   if (from < 2) fail(path, `linked from ${from} other page(s) (min 2)`);
+}
+
+// Post dates: real ISO dates, modified never before published or after today
+// (UTC). The checker cannot tell a link-only bump from a real edit, so the
+// date rule in CLAUDE.md still applies by hand.
+const TODAY = new Date().toISOString().slice(0, 10);
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+for (const p of POSTS) {
+  const where = `content/posts.ts (${p.slug})`;
+  const modified = p.dateModified ?? p.datePublished;
+  if (!ISO_DATE.test(p.datePublished)) fail(where, `datePublished "${p.datePublished}" is not YYYY-MM-DD`);
+  if (!ISO_DATE.test(modified)) fail(where, `dateModified "${modified}" is not YYYY-MM-DD`);
+  if (modified < p.datePublished) fail(where, `dateModified ${modified} is before datePublished ${p.datePublished}`);
+  if (modified > TODAY) fail(where, `dateModified ${modified} is after today (${TODAY})`);
+  if (p.datePublished > TODAY) fail(where, `datePublished ${p.datePublished} is after today (${TODAY})`);
 }
 
 // City pages: enough copy of their own, no shared passages, a sensible
