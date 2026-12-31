@@ -228,13 +228,16 @@ const growthPages23 = new Set([
 // /locations/burbank (Burbank also lists Culver City as a neighbour), one
 // sentence with two use case links on the home page (see HOME_EDITED), and
 // "Keep reading" links on the SEC, Digits, AI accounting benchmark and Xero
-// JAX posts, which take 2026-12-17 from their own dateModified.
+// JAX posts. Under the date rule below, none of those city pages or posts
+// changed visible copy (only links), so on 2026-12-31 (batch 34) they went
+// back to their last real content change: Pasadena 2026-12-10 (week 1), Los
+// Angeles 2026-12-12 (batch 21), Burbank 2026-12-16 (batch 23), and in
+// content/posts.ts the SEC, Digits and AI accounting benchmark posts
+// 2026-12-15 (batch 22) and the Xero JAX post 2026-12-12 (batch 21). The set
+// is kept empty so the history stays readable. The home page sentence with
+// two use case links is copy, so HOME_EDITED keeps 2026-12-17.
 const GROWTH_BATCH_24 = "2026-12-17";
-const growthPages24 = new Set([
-  "/locations/pasadena",
-  "/locations/los-angeles",
-  "/locations/burbank",
-]);
+const growthPages24 = new Set<string>([]);
 // Date rule (CLAUDE.md): a page's date changes only when its visible content
 // really changed. A post that only gained a "Keep reading" link keeps the
 // dateModified of its last real content change. Batches 25 to 32 first bumped
@@ -301,6 +304,13 @@ const growthPages24 = new Set([
 // /blog and the home page follow the newest post. The unapproved AI tools and
 // AI agent failures posts gained a "Keep reading" link to it and keep their
 // dates.
+// Batch 34 (2026-12-31) adds one post, the IRS Office of Professional
+// Responsibility on more guidance about AI and practitioner fees, and changes
+// no service, use case or city page, so it has no set here. The new post takes
+// its dates from content/posts.ts, and /, /blog and the home page follow the
+// newest post. The IRS Advisory Council AI guidance and unapproved AI tools
+// posts gained a "Keep reading" link to it and keep their dates. It also
+// applies the date rule to batch 24: see growthPages24 above.
 const GROWTH_BATCH_32 = "2026-12-29";
 const growthPages32 = new Set([
   "/use-cases/automated-bank-reconciliation",

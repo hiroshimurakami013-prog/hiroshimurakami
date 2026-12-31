@@ -92,6 +92,163 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "irs-opr-ai-fees-guidance-practitioners-small-business",
+    title: "The IRS Office of Professional Responsibility says more guidance on AI and practitioner fees is coming, and it is not telling preparers to cut fees.",
+    seoTitle: "IRS OPR plans more guidance on AI and tax preparer fees",
+    description:
+      "The IRS OPR plans more guidance on AI and practitioner fees, and says preparers need not cut fees because AI saves time. What it means if you hire one.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2026-12-31",
+    dateModified: "2026-12-31",
+    lead: "The IRS Office of Professional Responsibility (OPR) will issue more guidance on AI and practitioner fees in the coming months, and its director says it is not asking preparers to cut fees simply because AI saves time, the Journal of Accountancy reports. If you hire a preparer or CPA, nothing changes yet. This is not tax, legal or financial advice.",
+    glance: [
+      "The OPR director said more guidance on AI and fees is due in the next couple of months.",
+      "The OPR is not suggesting practitioners must cut fees simply because AI makes some tasks faster, he said.",
+      "The session also urged caution before entering tax return information into public AI tools.",
+    ],
+    sections: [
+      {
+        id: "what-opr-said-about-fees",
+        title: "What the OPR said about fees",
+        paragraphs: [
+          "The OPR will issue additional guidance on AI and practitioner fees after several organizations, including the AICPA, raised concerns about language in earlier guidance. Director Thomas Curtin said so at the National Tax Conference, noting he spoke in a personal capacity and not on behalf of the IRS.",
+          "He said the OPR was \"not suggesting that practitioners must reduce fees simply because AI allows you to complete certain tasks more effectively.\" The guidance is meant to address transparency and unconscionable fee concerns. He compared AI to earlier tools such as tax software and document scanning, and said \"they're just guidelines\", not new authority.",
+        ],
+      },
+      {
+        id: "june-alert-aicpa-objection",
+        title: "The June alert and the AICPA objection",
+        paragraphs: [
+          "The June 2026 alert, Issue Number 2026-19, cited the Treasury Circular 230 prohibition on charging unconscionable fees. It said practitioners using generative AI should pass along efficiencies through billing practices that reflect reduced research and drafting time.",
+          "In September the AICPA told the OPR that this language does not appear to allow a value-pricing model and overlooks the costs and risks of implementing the technology.",
+        ],
+      },
+      {
+        id: "the-cost-side",
+        title: "The cost side, from a firm partner",
+        paragraphs: [
+          "Ryan Corcoran, a partner at RSM, said AI economics are more complicated than time saved, because firms keep paying implementation, governance, security and training costs. \"What time savings? It's just more volume.\" Still, he appreciated the guidance as \"not very heavy-handed\".",
+        ],
+      },
+      {
+        id: "data-and-client-ai-work",
+        title: "Your data, and AI work clients bring in",
+        paragraphs: [
+          "The session warned taxpayers and practitioners to be cautious about entering tax return information into public AI tools, because of confidentiality and Sec. 7216 concerns. Curtin said AI is not a \"person\" under Circular 230, so practitioners cannot rely on AI-generated work the way they can rely on another professional's.",
+          "Corcoran raised \"shadow AI\", employees using unapproved tools. Many practitioners now receive AI-generated tax analyses from clients, which they must review with the same professional judgment they apply to other client-provided information.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the sources.",
+        "Fees are between you and your preparer. This rule is about practitioners, not owners, and the final guidance is not out yet, so do not assume your fee will fall or rise.",
+        "What you can do today: ask your preparer or CPA how they use AI on your return, and whether your data goes into a public tool or an approved one, the vendor question the [IRS Advisory Council](/blog/irs-advisory-council-ai-guidance-tax-preparers) raised. Do not paste your own tax or bank records into a public AI tool, and watch for staff using [unapproved AI tools](/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data).",
+        "If you bring an AI-written tax summary to your preparer, say so. They must still review it. Clean records, such as a [W-9](/blog/irs-form-w-9-transition-period-electronic-signatures) on file for each vendor, make that review easier.",
+        "It is how we approach [AI accounting](/services/ai-accounting) across the [Los Angeles area](/locations): AI can sort and flag, a person signs.",
+      ],
+    },
+    forYou: [
+      "Small business owner: ask your preparer how AI touches your return and where your data goes.",
+      "Bookkeeper or accounting firm: list the AI tools staff use, and review client AI summaries like any client document.",
+      "Founder or operations lead: keep tax and bank records out of public AI tools, and say when a summary came from AI.",
+    ],
+    source: {
+      publisher: "Journal of Accountancy",
+      title: "IRS official signals additional guidance on AI, practitioner fees",
+      note: "Journal of Accountancy (Martha Waggoner), November 2026, reporting remarks at the National Tax Conference. Curtin spoke in a personal capacity, not on behalf of the IRS. Also OPR Issue Number 2026-19 (June 2026) and the Journal of Accountancy report on the AICPA response (September 2026). This is not tax, legal or financial advice.",
+      links: [
+        {
+          href: "https://www.journalofaccountancy.com/news/2026/nov/irs-official-signals-additional-guidance-on-ai-practitioner-fees/",
+          label: "Read the Journal of Accountancy report",
+        },
+        {
+          href: "https://www.irs.gov/pub/opr-taxpros/issue-number-2026-19-introductory-guidelines-for-responsible-ai-use-in-federal-tax-practice.pdf",
+          label: "Read OPR Issue Number 2026-19 (PDF)",
+        },
+        {
+          href: "https://www.journalofaccountancy.com/news/2026/sep/aicpa-seeks-irs-clarity-on-ai-guidelines-cpa-fees/",
+          label: "Read the report on the AICPA response",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/blog/irs-advisory-council-ai-guidance-tax-preparers",
+        label: "IRS AI guidance for tax preparers",
+        text: "A post: the IRS Advisory Council asks for broader AI guidance and flags an AI vendor and data security gap.",
+      },
+      {
+        href: "/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data",
+        label: "Employees using unapproved AI tools",
+        text: "A post: how a small business can keep bookkeeping data out of personal AI tools.",
+      },
+      {
+        href: "/blog/irs-form-w-9-transition-period-electronic-signatures",
+        label: "IRS Form W-9 transition period and e-signatures",
+        text: "A post: what Announcement 2026-20 changes for businesses that collect W-9s.",
+      },
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is the IRS OPR requiring tax preparers to cut fees because of AI?",
+        answer:
+          "No. The OPR director said the office is not suggesting practitioners must reduce fees simply because AI lets them complete certain tasks more effectively. More guidance on AI and fees is expected in the coming months, so the final wording is not out yet.",
+      },
+      {
+        question: "Is the OPR guidance on AI a law?",
+        answer:
+          "No. The OPR director called it \"just guidelines\", not new authority. The June 2026 alert does point to an existing rule, the Circular 230 prohibition on unconscionable fees. This is not tax or legal advice.",
+      },
+      {
+        question: "Can I put my tax records into ChatGPT?",
+        answer:
+          "The session urged taxpayers and practitioners to be cautious about entering tax return information into public AI tools, because of confidentiality and Sec. 7216 concerns. In my opinion, keep tax and bank records out of public AI tools. This is not tax or legal advice.",
+      },
+      {
+        question: "Should I ask my CPA if they use AI?",
+        answer:
+          "In my opinion, yes. Ask how AI is used on your return and whether your data goes into a public tool or an approved one. Per the session, AI is not a \"person\" under Circular 230, so your CPA cannot rely on AI work the way they would on another professional's.",
+      },
+    ],
+    cta: {
+      title: "Want AI in your books with a person signing off?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at which AI tools touch your financial records, where the data goes, and who reviews the result. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/irs-opr-ai-guidance-practitioner-fees-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A glowing balance scale held level, with a circuit cube on one pan and a coin on the other, above dark water under an aurora",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "data-and-client-ai-work",
+        image: {
+          src: "/images/blog/irs-opr-ai-guidance-practitioner-fees-person.webp",
+          width: 1600,
+          height: 900,
+          alt: "A faceless glowing silhouette behind a frosted glass panel, with a separate glowing orb resting beside the panel, on a dark shore under an aurora",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "ai-assistant-settings-custom-instructions-memory-connectors-sso",
     title: "Custom instructions, memory, connectors and single sign-on are the AI settings to know, a Journal of Accountancy Q&A says.",
     seoTitle: "Four AI settings to check in Claude, ChatGPT and Copilot",
@@ -1265,6 +1422,11 @@ export const POSTS: Post[] = [
         text: "A post: custom instructions, memory, connectors and single sign-on in Claude, ChatGPT and Copilot.",
       },
       {
+        href: "/blog/irs-opr-ai-fees-guidance-practitioners-small-business",
+        label: "OPR on AI and practitioner fees",
+        text: "A post: the OPR plans more guidance on AI and fees, and warns about tax data in public AI tools.",
+      },
+      {
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
@@ -1770,7 +1932,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-08",
-    dateModified: "2026-12-17",
+    dateModified: "2026-12-15",
     lead: "[AI accounting agents](/services/ai-accounting) are no longer just a pitch. On Dec. 7, 2026, Digits, an AI-native accounting platform, released what it says are the first ledger-harnessed accounting agents for small and medium-sized businesses. They are built into its Agentic General Ledger. CPA Practice Advisor reported it.",
     glance: [
       "Digits says its agents do reconciliations, payroll, accruals and closes, and accountants sign off.",
@@ -2109,7 +2271,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-06",
-    dateModified: "2026-12-17",
+    dateModified: "2026-12-15",
     lead: "AI in financial reporting just got a clear message from a regulator. On Dec. 3, 2026, the SEC's Chief Accountant, Kurt Hohl, said companies must keep human oversight as AI moves into processes that feed directly into financial statements. In his words, a human must always stand behind the numbers.",
     glance: [
       "SEC Chief Accountant Kurt Hohl says companies must keep human oversight of financial reporting as AI moves closer to the financial statements.",
@@ -2553,7 +2715,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-04",
-    dateModified: "2026-12-17",
+    dateModified: "2026-12-15",
     lead: "AI accounting accuracy is getting better. Accounting Today reports that generalist AI models have gone from a C+ in accounting near the start of the year to a B- toward the end. That is just the class average. The grades come from the DualEntry Accounting AI Benchmark. Better is not perfect.",
     glance: [
       "Generalist AI models went from a C+ to a B- in accounting over the year, as a class average.",
@@ -2813,6 +2975,11 @@ export const POSTS: Post[] = [
         text: "A post: for payments made in 2026, Form 1099-NEC is filed for contractors paid $2,000 or more.",
       },
       {
+        href: "/blog/irs-opr-ai-fees-guidance-practitioners-small-business",
+        label: "OPR on AI and practitioner fees",
+        text: "A post: the OPR says more guidance on AI and fees is coming, and is not telling preparers to cut fees.",
+      },
+      {
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
@@ -2893,7 +3060,7 @@ export const POSTS: Post[] = [
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-11-30",
-    dateModified: "2026-12-17",
+    dateModified: "2026-12-12",
     lead: "Xero has laid out its \"Everyday AI\" push, built on what it calls \"accountable intelligence\". For Xero AI bookkeeping, the idea is simple. AI does \"the first pass and heavy lifting\", and you \"review and approve it\". Its AI, called JAX, reconciles bank transactions, captures receipts and chases overdue invoices. Here is what was reported, and what to do.",
     glance: [
       "Xero JAX reconciles bank transactions, captures receipts and runs collections plans for overdue invoices. A person approves.",
