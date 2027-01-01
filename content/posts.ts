@@ -92,6 +92,155 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "taxpayer-assistance-service-act-irs-modernization-small-business",
+    title: "Congress approved the Taxpayer Assistance and Service Act, about 60 IRS modernization and taxpayer rights provisions, and sent it to the President.",
+    seoTitle: "TAS Act passes Congress: IRS changes for small business",
+    description:
+      "Congress passed the Taxpayer Assistance and Service Act, about 60 IRS modernization and taxpayer rights provisions. What small businesses should watch.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    lead: "Congress approved the Taxpayer Assistance and Service (TAS) Act, about 60 provisions to modernize the IRS and strengthen taxpayer rights, and as of the Journal of Accountancy report it awaits the President's signature. For a small business owner nothing changes overnight, but online access to IRS records and penalty reviews are set to change. This is not tax, legal or financial advice.",
+    glance: [
+      "The Senate approved the bipartisan package by unanimous consent in December 2026. It heads to the President.",
+      "Businesses would get expanded electronic access to their IRS information within 36 months after enactment.",
+      "Certain penalties would need an individualized review and written supervisory approval before the IRS assesses them.",
+    ],
+    sections: [
+      {
+        id: "what-passed-and-where-it-sits",
+        title: "What passed and where it sits",
+        paragraphs: [
+          "The Senate approved the TAS Act reforms by unanimous consent on a Wednesday in December 2026. Most of the package was included in H.R. 11373, the SECURE 2.0 Technical Corrections Act of 2026, a larger House bill that also incorporated S. 5944 and H.R. 8873, the Recover COVID Unemployment Fraud in Banks Act.",
+          "The source reports that it now heads to President Donald Trump for his signature. It is not law until signed, so check whether it was.",
+        ],
+      },
+      {
+        id: "electronic-access-and-digital-records",
+        title: "Electronic access and digital records",
+        paragraphs: [
+          "The legislation aims to modernize the IRS and improve its ability to administer the Internal Revenue Code. The AICPA has long supported measures to expand electronic access to taxpayer information, digitize correspondence and returns, and improve online account functionality.",
+          "Section 2103 gives the IRS 36 months after enactment to expand electronic access for business taxpayers, longer than the Senate version allowed. The earlier deadline stays for individuals, trusts and estates.",
+        ],
+      },
+      {
+        id: "penalty-review-and-refund-checks",
+        title: "Penalty review and the refund-check penalties",
+        paragraphs: [
+          "Section 2112 requires individualized, case-specific review and written supervisory approval before the IRS assesses certain penalties, rather than simply written approval by an immediate supervisor or another official directly responsible for the decision.",
+          "Section 2503 keeps the penalty for improperly endorsing or negotiating a taxpayer's refund check and raises it from $500 to $650. The Senate version would have eliminated it. Both versions create a separate penalty for preparers who misappropriate taxpayer refunds.",
+        ],
+      },
+      {
+        id: "what-the-aicpa-and-advocate-said",
+        title: "What the AICPA and the taxpayer advocate said",
+        paragraphs: [
+          "AICPA president and CEO Mark Koziel called it \"a meaningful step toward transforming tax administration, strengthening taxpayer protections, and improving the efficiency and responsiveness of the IRS.\" The AICPA called it \"an important victory\" for taxpayers and tax professionals.",
+          "National Taxpayer Advocate Erin Collins said the passage \"sends an important message to America's taxpayers: Congress recognizes that taxpayer rights matter, taxpayer service matters, and when the tax system falls short, taxpayers deserve solutions.\" Sen. Mike Crapo, the Senate Finance chairman, said it covers \"modernizing IRS services and protecting victims of fraud\".",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the source.",
+        "The business access deadline is 36 months after enactment, so do not wait for it. Keep your records organised and digital, keep your IRS online account login working, and keep a copy of every IRS notice.",
+        "Ask your preparer or bookkeeper how they would use expanded online access. Clean files help today too, from a [W-9](/blog/irs-form-w-9-transition-period-electronic-signatures) for each vendor to knowing how your preparer uses AI, as in the [OPR guidance on AI and fees](/blog/irs-opr-ai-fees-guidance-practitioners-small-business) and the [IRS Advisory Council's AI guidance](/blog/irs-advisory-council-ai-guidance-tax-preparers).",
+        "That is how we approach [AI accounting](/services/ai-accounting) across the [Los Angeles area](/locations): AI can sort and flag documents, a person reviews and signs.",
+      ],
+    },
+    forYou: [
+      "Small business owner: check whether the TAS Act was signed, keep your IRS login working and file every notice.",
+      "Bookkeeper or accounting firm: plan how you would use expanded business access to IRS records once it arrives.",
+      "Founder or operations lead: keep tax records digital and in one place, so a person can find them fast.",
+    ],
+    source: {
+      publisher: "Journal of Accountancy",
+      title: "Congress approves Taxpayer Assistance and Service Act",
+      note: "Journal of Accountancy (Martha Waggoner), December 2026. As of that report the bill heads to the President for his signature; check whether it has been signed. This is not tax, legal or financial advice.",
+      links: [
+        {
+          href: "https://www.journalofaccountancy.com/news/2026/dec/congress-approves-taxpayer-assistance-and-service-act/",
+          label: "Read the Journal of Accountancy report",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/blog/irs-opr-ai-fees-guidance-practitioners-small-business",
+        label: "OPR on AI and practitioner fees",
+        text: "A post: the OPR plans more guidance on AI and fees, and warns about tax data in public AI tools.",
+      },
+      {
+        href: "/blog/irs-form-w-9-transition-period-electronic-signatures",
+        label: "IRS Form W-9 transition period and e-signatures",
+        text: "A post: what Announcement 2026-20 changes for businesses that collect W-9s.",
+      },
+      {
+        href: "/blog/irs-advisory-council-ai-guidance-tax-preparers",
+        label: "IRS AI guidance for tax preparers",
+        text: "A post: the IRS Advisory Council asks for broader AI guidance and flags an AI vendor and data security gap.",
+      },
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is the TAS Act law yet?",
+        answer:
+          "Not as of the Journal of Accountancy report. Congress approved it and it heads to President Donald Trump for his signature. It becomes law only once signed, so check whether it has been.",
+      },
+      {
+        question: "What does the TAS Act change for small businesses?",
+        answer:
+          "It has about 60 provisions to modernize the IRS and strengthen taxpayer rights. For businesses, it would expand electronic access to their IRS information, require individualized review and written supervisory approval before certain penalties, and raise the refund-check endorsement penalty from $500 to $650. This is not tax or legal advice.",
+      },
+      {
+        question: "When will businesses get expanded electronic access to IRS information?",
+        answer:
+          "Section 2103 gives the IRS 36 months after enactment for business taxpayers. The earlier deadline in the Senate version stays for individuals, trusts and estates.",
+      },
+      {
+        question: "Does it change what I should do with my records now?",
+        answer:
+          "Nothing in it applies overnight. In my opinion, keep records organised and digital, keep your IRS online account login working, keep copies of IRS notices, and ask your preparer or bookkeeper how they would use expanded access.",
+      },
+    ],
+    cta: {
+      title: "Want your tax records organised, with a person signing off?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can look at where your records and IRS notices live today, what AI could sort and flag, and who reviews it. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/taxpayer-assistance-service-act-irs-modernization-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A glowing doorway on a dark shore with a path of light leading toward a softly lit shield under an aurora",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "electronic-access-and-digital-records",
+        image: {
+          src: "/images/blog/taxpayer-assistance-service-act-irs-modernization-digital.webp",
+          width: 1600,
+          height: 900,
+          alt: "Paper document sheets turning into a stream of light that flows into a tidy glowing folder cube on a dark background",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
     slug: "irs-opr-ai-fees-guidance-practitioners-small-business",
     title: "The IRS Office of Professional Responsibility says more guidance on AI and practitioner fees is coming, and it is not telling preparers to cut fees.",
     seoTitle: "IRS OPR plans more guidance on AI and tax preparer fees",
@@ -195,6 +344,11 @@ export const POSTS: Post[] = [
         href: "/services/ai-accounting",
         label: "AI Accounting",
         text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog/taxpayer-assistance-service-act-irs-modernization-small-business",
+        label: "The TAS Act passes Congress",
+        text: "A post: about 60 IRS modernization and taxpayer rights provisions, awaiting the President's signature.",
       },
       {
         href: "/blog",
@@ -1265,6 +1419,11 @@ export const POSTS: Post[] = [
         text: "A post: for payments made in 2026, Form 1099-NEC is filed for contractors paid $2,000 or more.",
       },
       {
+        href: "/blog/taxpayer-assistance-service-act-irs-modernization-small-business",
+        label: "The TAS Act passes Congress",
+        text: "A post: about 60 IRS modernization and taxpayer rights provisions, awaiting the President's signature.",
+      },
+      {
         href: "/blog",
         label: "All posts",
         text: "Every post on the blog, newest first.",
@@ -1476,13 +1635,13 @@ export const POSTS: Post[] = [
   {
     slug: "pcaob-staff-guidance-auditors-ai-financial-reporting",
     title: "The PCAOB published staff guidance for auditors when companies use AI in financial reporting.",
-    seoTitle: "PCAOB Guidance for Auditors on AI in Financial Reporting",
+    seoTitle: "PCAOB AI guidance for auditors: 5 topics, not a new standard",
     description:
-      "On Dec. 17, 2026 the PCAOB published staff guidance for auditors of companies using AI in financial reporting. The five topics, and what owners can take.",
+      "The PCAOB's Dec. 17, 2026 staff guidance covers five audit topics when a company uses AI in financial reporting. Not a new standard. What owners can use.",
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2027-01-01",
     lead: "On Dec. 17, 2026, the PCAOB, the US audit regulator, published staff guidance for auditors when a company uses AI in financial reporting. Here is what it covers, and what it means for [AI accounting](/services/ai-accounting) in a smaller business.",
     glance: [
       "The PCAOB published staff guidance on Dec. 17, 2026 for auditors when a company uses AI, in the regulator's wording \"Super Intelligence\" (SI), in financial reporting.",

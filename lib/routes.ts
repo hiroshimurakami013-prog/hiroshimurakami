@@ -311,6 +311,14 @@ const growthPages24 = new Set<string>([]);
 // newest post. The IRS Advisory Council AI guidance and unapproved AI tools
 // posts gained a "Keep reading" link to it and keep their dates. It also
 // applies the date rule to batch 24: see growthPages24 above.
+// Batch 35 (2027-01-01) adds one post, Congress approving the Taxpayer
+// Assistance and Service (TAS) Act, and changes no service, use case or city
+// page, so it has no set here. The new post takes its dates from
+// content/posts.ts, and /, /blog and the home page follow the newest post.
+// The IRS OPR AI and fees and Form W-9 transition period posts gained a "Keep
+// reading" link to it and keep their dates. The PCAOB staff guidance post got
+// a new page title and meta description (visible in search results and on
+// /blog), so its dateModified in content/posts.ts moves to 2027-01-01.
 const GROWTH_BATCH_32 = "2026-12-29";
 const growthPages32 = new Set([
   "/use-cases/automated-bank-reconciliation",
