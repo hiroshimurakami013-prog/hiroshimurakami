@@ -319,6 +319,16 @@ const growthPages24 = new Set<string>([]);
 // reading" link to it and keep their dates. The PCAOB staff guidance post got
 // a new page title and meta description (visible in search results and on
 // /blog), so its dateModified in content/posts.ts moves to 2027-01-01.
+// Batch 36 (2027-01-02) adds one post, AI oversight for small businesses (the
+// intern comparison and the review checklist), and changes no service, use
+// case or city page, so it has no set here. The new post takes its dates from
+// content/posts.ts, and /, /blog and the home page follow the newest post.
+// The TAS Act post was updated because the act was signed into law on
+// December 28, 2026 (new title, lead, sections, FAQ and source), so its
+// dateModified, and with it its date here, moves to 2027-01-02. The AI agent
+// failures and Xero JAX posts gained a "Keep reading" link to the new post,
+// and the IRS OPR and Form W-9 posts had their TAS Act link text corrected;
+// all four keep their dates.
 const GROWTH_BATCH_32 = "2026-12-29";
 const growthPages32 = new Set([
   "/use-cases/automated-bank-reconciliation",

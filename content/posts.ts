@@ -92,20 +92,173 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
-    slug: "taxpayer-assistance-service-act-irs-modernization-small-business",
-    title: "Congress approved the Taxpayer Assistance and Service Act, about 60 IRS modernization and taxpayer rights provisions, and sent it to the President.",
-    seoTitle: "TAS Act passes Congress: IRS changes for small business",
+    slug: "ai-oversight-small-business-intern-review-checklist",
+    title: "AI can reach a small business faster than the oversight to supervise it, so treat it like a very good intern and check its work.",
+    seoTitle: "AI oversight for small business: check it like an intern",
     description:
-      "Congress passed the Taxpayer Assistance and Service Act, about 60 IRS modernization and taxpayer rights provisions. What small businesses should watch.",
+      "AI can reach a small business faster than the oversight it needs. Start narrow, keep a qualified reviewer and make the tool show its work.",
+    author: "Hiroshi Murakami",
+    service: "ai-accounting",
+    datePublished: "2027-01-02",
+    dateModified: "2027-01-02",
+    lead: "AI can enter a small business faster than the oversight needed to supervise it, Thomson Reuters Checkpoint News reports, so start narrow, keep a qualified person reviewing and make the tool show its work. This is not tax, legal or financial advice.",
+    glance: [
+      "Xero US CEO Matan Bar likens AI to \"a very good intern\" whose work you check.",
+      "Start with narrow tasks such as capturing and categorizing bills, not a full tax cycle.",
+      "Review means checking the records and correcting or escalating, not just clicking approve.",
+    ],
+    sections: [
+      {
+        id: "start-narrow-and-earn-trust",
+        title: "Start narrow and earn trust",
+        paragraphs: [
+          "Owners can use AI to categorize expenses or process invoices without the compliance and risk staff larger organizations have. Matan Bar, CEO of software vendor Xero US, compares AI in 2026 to \"a very good intern\": \"It can do a lot, but you need to understand its limits and check what it delivers.\" Capturing and categorizing a bill is a task where AI can be very accurate today, he says, while \"running a full tax cycle with no human involved isn't there yet, maybe not this year and maybe never.\" The Small Business Administration recommends that companies new to AI \"start small\" and test tools before expanding use.",
+        ],
+      },
+      {
+        id: "oversight-is-more-than-approval",
+        title: "Oversight is more than clicking approve",
+        paragraphs: [
+          "Oversight \"has to be more than someone clicking approve\", Bar says. A reviewer should understand what the system was asked to do, what it relied on and what it recommends or changes, compare the result with the underlying records, and correct or escalate.",
+          "The article turns the voluntary NIST AI Risk Management Framework (Govern, Map, Measure, Manage) into four plain questions: what is the AI allowed to do, what data is it using, how will someone know when it is wrong, and what happens when it is uncertain?",
+        ],
+      },
+      {
+        id: "qualified-human-and-the-tool",
+        title: "A qualified human, and the tool's part",
+        paragraphs: [
+          "The challenge is a qualified human in the loop, not just a human. If AI does the entry level work accountants learn from, supervisors may have done it less often themselves, the article says, citing an AICPA and CIMA discussion.",
+          "Bar says a responsible tool shows how it reached a decision and on what information, and below a confidence threshold says it is not sure and brings you in. The IRS Office of Professional Responsibility's June 24 guidelines ([our post](/blog/irs-opr-ai-fees-guidance-practitioners-small-business)) say AI does not remove the duty to review and generative AI can fabricate information.",
+        ],
+      },
+      {
+        id: "ai-agents-and-limits",
+        title: "AI agents and the limits on what to hand over",
+        paragraphs: [
+          "For AI agents, Bar says \"Control stays with the human manager.\" Agents should start in a learning mode and gain independence as trust builds.",
+          "The article's list: automate narrow, repeatable work first, require review while reliability is established, escalate low-confidence results, add review as financial, tax, employment or legal consequences rise, and keep consequential decisions with a qualified person. The FTC has pursued companies over deceptive AI claims; the word \"AI\" alone is not evidence of reliability.",
+        ],
+      },
+    ],
+    take: {
+      id: "my-take",
+      title: "My take",
+      paragraphs: [
+        "This part is my opinion, not a finding of the source.",
+        "Write a one page oversight list. For each AI task, note what it may do, what records it reads, who reviews it, and the confidence or dollar level at which it must stop and ask. A small [rules first, human checkpoint](/blog/prevent-ai-agent-failures-rules-first-human-checkpoint) plan.",
+        "Start with invoice capture and categorizing, as [Xero's JAX](/blog/xero-accountable-intelligence-jax-bookkeeping) does. Keep payments, payroll and tax filing with a person, as in [AI agents and human approval](/blog/ai-agents-spending-money-trust-human-approval), and keep staff off [unapproved AI tools](/blog/employees-using-unapproved-ai-tools-small-business-bookkeeping-data).",
+        "That is how we approach [AI accounting](/services/ai-accounting) across the [Los Angeles area](/locations): AI sorts and proposes, a person reviews and signs.",
+      ],
+    },
+    forYou: [
+      "Small business owner: write the one page list before any new AI task, and keep payments with a person.",
+      "Bookkeeper or accounting firm: give reviewers the source records and have a qualified person check entry level work.",
+      "Founder or operations lead: set the confidence or dollar level at which each AI tool must stop and ask.",
+    ],
+    source: {
+      publisher: "Thomson Reuters Checkpoint News",
+      title: "As AI takes on more small business work, human accountability comes into focus",
+      note: "Thomson Reuters Checkpoint News, November 2026. Matan Bar speaks as CEO of Xero US, a software vendor. We have not tested the tools mentioned. This is not tax, legal or financial advice.",
+      links: [
+        {
+          href: "https://tax.thomsonreuters.com/news/as-ai-takes-on-more-small-business-work-human-accountability-comes-into-focus/",
+          label: "Read the Thomson Reuters Checkpoint News article",
+        },
+      ],
+    },
+    related: [
+      {
+        href: "/blog/prevent-ai-agent-failures-rules-first-human-checkpoint",
+        label: "Why AI agents fail: rules first, then a human checkpoint",
+        text: "A post: rules for the clear steps, AI for judgment, and a mandatory human approval gate.",
+      },
+      {
+        href: "/blog/xero-accountable-intelligence-jax-bookkeeping",
+        label: "Xero AI bookkeeping: JAX and accountable intelligence",
+        text: "A post: JAX does the first pass on bank lines and receipts, and you approve.",
+      },
+      {
+        href: "/blog/ai-agents-spending-money-trust-human-approval",
+        label: "AI agents and human approval",
+        text: "A post: why people want a copilot, not an autopilot, for money decisions.",
+      },
+      {
+        href: "/blog/irs-opr-ai-fees-guidance-practitioners-small-business",
+        label: "OPR on AI and practitioner fees",
+        text: "A post: the OPR plans more guidance on AI and fees, and warns about tax data in public AI tools.",
+      },
+      {
+        href: "/services/ai-accounting",
+        label: "AI Accounting",
+        text: "Invoice capture, bookkeeping, bank reconciliation and reporting, with a person reviewing the results.",
+      },
+      {
+        href: "/blog",
+        label: "All posts",
+        text: "Every post on the blog, newest first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How much should a small business let AI do in its books?",
+        answer:
+          "The article suggests starting with narrow, repeatable work such as capturing and categorizing bills, and requiring review while reliability is established. Bar says a full tax cycle with no human involved \"isn't there yet\". In my opinion, keep payments, payroll and tax filing with a person.",
+      },
+      {
+        question: "What does a human in the loop actually mean?",
+        answer:
+          "Per the article, more than someone clicking approve. The reviewer should understand what the AI was asked to do and what it relied on, compare the result with the underlying records, and be able to correct or escalate. It should be a qualified person, not just any person.",
+      },
+      {
+        question: "What should an owner ask an AI bookkeeping tool before trusting it?",
+        answer:
+          "Use the article's four questions: what is the AI allowed to do, what data is it using, how will someone know when it is wrong, and what happens when it is uncertain. Bar adds that a responsible tool shows how it reached a decision and says when it is not sure.",
+      },
+      {
+        question: "Is there a standard for AI oversight to follow?",
+        answer:
+          "The NIST AI Risk Management Framework is one, and it is voluntary. It organizes AI risk around four functions: Govern, Map, Measure and Manage. This is not legal advice.",
+      },
+    ],
+    cta: {
+      title: "Want a one page oversight list for the AI in your books?",
+      text: "Book a free 30 minute call or send me a message on Instagram. We can list what each AI task may do, what it reads, who reviews it and when it must stop and ask. No obligation.",
+    },
+    images: {
+      hero: {
+        src: "/images/blog/ai-oversight-small-business-intern-review-hero.webp",
+        width: 1600,
+        height: 900,
+        alt: "A glowing helper figure carrying a document toward a glowing ring gate on a dark background",
+        caption: "An AI-generated illustration of the idea, not a photo of real people.",
+      },
+      inline: {
+        afterSectionId: "oversight-is-more-than-approval",
+        image: {
+          src: "/images/blog/ai-oversight-small-business-intern-review-checks.webp",
+          width: 1600,
+          height: 900,
+          alt: "Three glowing checkpoint rings standing along a path of light on a dark background",
+          caption: "An AI-generated illustration of the idea, not a photo of real people.",
+        },
+      },
+    },
+  },
+  {
+    slug: "taxpayer-assistance-service-act-irs-modernization-small-business",
+    title: "The Taxpayer Assistance and Service Act is now law, signed on December 28, 2026, with more than 60 IRS modernization and taxpayer rights provisions.",
+    seoTitle: "TAS Act is now law: IRS changes for small business",
+    description:
+      "The TAS Act was signed into law on Dec. 28, 2026, with more than 60 IRS modernization and taxpayer rights provisions. What small businesses should know.",
     author: "Hiroshi Murakami",
     service: "ai-accounting",
     datePublished: "2027-01-01",
-    dateModified: "2027-01-01",
-    lead: "Congress approved the Taxpayer Assistance and Service (TAS) Act, about 60 provisions to modernize the IRS and strengthen taxpayer rights, and as of the Journal of Accountancy report it awaits the President's signature. For a small business owner nothing changes overnight, but online access to IRS records and penalty reviews are set to change. This is not tax, legal or financial advice.",
+    dateModified: "2027-01-02",
+    lead: "The Taxpayer Assistance and Service (TAS) Act was signed into law on December 28, 2026, the National Taxpayer Advocate reports. For a small business owner nothing changes overnight, but online access to IRS records and penalty reviews are set to change. This is not tax, legal or financial advice.",
     glance: [
-      "The Senate approved the bipartisan package by unanimous consent in December 2026. It heads to the President.",
-      "Businesses would get expanded electronic access to their IRS information within 36 months after enactment.",
-      "Certain penalties would need an individualized review and written supervisory approval before the IRS assesses them.",
+      "President Trump signed the bipartisan TAS Act into law on December 28, 2026.",
+      "Businesses get expanded electronic access to their IRS information within 36 months after enactment.",
+      "Certain penalties need an individualized review and written supervisory approval before the IRS assesses them.",
     ],
     sections: [
       {
@@ -113,14 +266,14 @@ export const POSTS: Post[] = [
         title: "What passed and where it sits",
         paragraphs: [
           "The Senate approved the TAS Act reforms by unanimous consent on a Wednesday in December 2026. Most of the package was included in H.R. 11373, the SECURE 2.0 Technical Corrections Act of 2026, a larger House bill that also incorporated S. 5944 and H.R. 8873, the Recover COVID Unemployment Fraud in Banks Act.",
-          "The source reports that it now heads to President Donald Trump for his signature. It is not law until signed, so check whether it was.",
+          "President Trump signed it into law on December 28, 2026, the National Taxpayer Advocate says, and it has more than 60 provisions.",
         ],
       },
       {
         id: "electronic-access-and-digital-records",
         title: "Electronic access and digital records",
         paragraphs: [
-          "The legislation aims to modernize the IRS and improve its ability to administer the Internal Revenue Code. The AICPA has long supported measures to expand electronic access to taxpayer information, digitize correspondence and returns, and improve online account functionality.",
+          "The law aims to modernize the IRS. The advocate's blog says it requires more transparency about processing backlogs and phone wait times, better online accounts for notices and responses, broader phone callback options and more electronic processing of returns and correspondence. The AICPA has long supported such measures.",
           "Section 2103 gives the IRS 36 months after enactment to expand electronic access for business taxpayers, longer than the Senate version allowed. The earlier deadline stays for individuals, trusts and estates.",
         ],
       },
@@ -146,24 +299,28 @@ export const POSTS: Post[] = [
       title: "My take",
       paragraphs: [
         "This part is my opinion, not a finding of the source.",
-        "The business access deadline is 36 months after enactment, so do not wait for it. Keep your records organised and digital, keep your IRS online account login working, and keep a copy of every IRS notice.",
+        "It is law now, but the business access deadline is 36 months after enactment, so do not wait for it. Keep your records organised and digital, keep your IRS online account login working, and keep a copy of every IRS notice.",
         "Ask your preparer or bookkeeper how they would use expanded online access. Clean files help today too, from a [W-9](/blog/irs-form-w-9-transition-period-electronic-signatures) for each vendor to knowing how your preparer uses AI, as in the [OPR guidance on AI and fees](/blog/irs-opr-ai-fees-guidance-practitioners-small-business) and the [IRS Advisory Council's AI guidance](/blog/irs-advisory-council-ai-guidance-tax-preparers).",
         "That is how we approach [AI accounting](/services/ai-accounting) across the [Los Angeles area](/locations): AI can sort and flag documents, a person reviews and signs.",
       ],
     },
     forYou: [
-      "Small business owner: check whether the TAS Act was signed, keep your IRS login working and file every notice.",
+      "Small business owner: the TAS Act is law, so keep your IRS login working and file every notice.",
       "Bookkeeper or accounting firm: plan how you would use expanded business access to IRS records once it arrives.",
       "Founder or operations lead: keep tax records digital and in one place, so a person can find them fast.",
     ],
     source: {
-      publisher: "Journal of Accountancy",
+      publisher: "Journal of Accountancy and the National Taxpayer Advocate",
       title: "Congress approves Taxpayer Assistance and Service Act",
-      note: "Journal of Accountancy (Martha Waggoner), December 2026. As of that report the bill heads to the President for his signature; check whether it has been signed. This is not tax, legal or financial advice.",
+      note: "Journal of Accountancy (Martha Waggoner), December 2026, on the bill passing Congress. Also the National Taxpayer Advocate blog, \"A New Chapter for Taxpayers: The TAS Act Is Now Law\", on the signing on December 28, 2026. This is not tax, legal or financial advice.",
       links: [
         {
           href: "https://www.journalofaccountancy.com/news/2026/dec/congress-approves-taxpayer-assistance-and-service-act/",
           label: "Read the Journal of Accountancy report",
+        },
+        {
+          href: "https://www.taxpayeradvocate.irs.gov/news/nta-blog/new-chapter-taxpayers-tas-act-is-now-law/",
+          label: "Read the National Taxpayer Advocate blog",
         },
       ],
     },
@@ -198,12 +355,12 @@ export const POSTS: Post[] = [
       {
         question: "Is the TAS Act law yet?",
         answer:
-          "Not as of the Journal of Accountancy report. Congress approved it and it heads to President Donald Trump for his signature. It becomes law only once signed, so check whether it has been.",
+          "Yes. President Trump signed it into law on December 28, 2026, according to the National Taxpayer Advocate.",
       },
       {
         question: "What does the TAS Act change for small businesses?",
         answer:
-          "It has about 60 provisions to modernize the IRS and strengthen taxpayer rights. For businesses, it would expand electronic access to their IRS information, require individualized review and written supervisory approval before certain penalties, and raise the refund-check endorsement penalty from $500 to $650. This is not tax or legal advice.",
+          "It has more than 60 provisions to modernize the IRS and strengthen taxpayer rights. For businesses, it expands electronic access to their IRS information, requires individualized review and written supervisory approval before certain penalties, and raises the refund-check endorsement penalty from $500 to $650. This is not tax or legal advice.",
       },
       {
         question: "When will businesses get expanded electronic access to IRS information?",
@@ -347,8 +504,8 @@ export const POSTS: Post[] = [
       },
       {
         href: "/blog/taxpayer-assistance-service-act-irs-modernization-small-business",
-        label: "The TAS Act passes Congress",
-        text: "A post: about 60 IRS modernization and taxpayer rights provisions, awaiting the President's signature.",
+        label: "The TAS Act is now law",
+        text: "A post: more than 60 IRS modernization and taxpayer rights provisions, signed into law on December 28, 2026.",
       },
       {
         href: "/blog",
@@ -653,6 +810,11 @@ export const POSTS: Post[] = [
         href: "/blog/ai-assistant-settings-custom-instructions-memory-connectors-sso",
         label: "Four AI assistant settings to check",
         text: "A post: custom instructions, memory, connectors and single sign-on in Claude, ChatGPT and Copilot.",
+      },
+      {
+        href: "/blog/ai-oversight-small-business-intern-review-checklist",
+        label: "AI oversight for small business",
+        text: "A post: treat AI like a very good intern, start narrow and keep a qualified person reviewing.",
       },
       {
         href: "/blog",
@@ -1420,8 +1582,8 @@ export const POSTS: Post[] = [
       },
       {
         href: "/blog/taxpayer-assistance-service-act-irs-modernization-small-business",
-        label: "The TAS Act passes Congress",
-        text: "A post: about 60 IRS modernization and taxpayer rights provisions, awaiting the President's signature.",
+        label: "The TAS Act is now law",
+        text: "A post: more than 60 IRS modernization and taxpayer rights provisions, signed into law on December 28, 2026.",
       },
       {
         href: "/blog",
@@ -3323,6 +3485,11 @@ export const POSTS: Post[] = [
         href: "/use-cases/ai-reconciliation-tool-evaluation-checklist",
         label: "How to evaluate an AI reconciliation tool",
         text: "Use case: a buyer checklist, including a one-month trial on a month you already closed.",
+      },
+      {
+        href: "/blog/ai-oversight-small-business-intern-review-checklist",
+        label: "AI oversight for small business",
+        text: "A post: treat AI like a very good intern, start narrow and keep a qualified person reviewing.",
       },
       {
         href: "/blog",
